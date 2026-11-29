@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:20",
+ "generated_at": "2026-11-29T00:34",
  "model": {
   "params": {
    "k": 2,
@@ -132,20 +132,20 @@
      0.12,
      0.48
     ],
-    "mean_model_p": 0.23863199999999998
+    "mean_model_p": 0.23864000000000002
    },
    {
     "tier": "11-25",
-    "n": 40,
-    "w": 12,
+    "n": 41,
+    "w": 13,
     "l": 28,
     "t": 0,
-    "win_rate": 0.3,
+    "win_rate": 0.3170731707317073,
     "ci": [
-     0.175,
-     0.45
+     0.1951219512195122,
+     0.4634146341463415
     ],
-    "mean_model_p": 0.3274
+    "mean_model_p": 0.3326512195121951
    },
    {
     "tier": "26+",
@@ -158,11 +158,11 @@
      0.3304794520547945,
      0.4400684931506849
     ],
-    "mean_model_p": 0.43480684931506847
+    "mean_model_p": 0.4348044520547945
    }
   ],
-  "overall_m2_win_rate": 0.3436754176610978,
-  "n": 419,
+  "overall_m2_win_rate": 0.34523809523809523,
+  "n": 420,
   "seasons": "2021-22 to 2026-27",
   "min_m1_gp": 5
  },
@@ -200,10 +200,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -2.059,
-   "strength_gap": -1.081,
+   "margin_m2": -2.06,
+   "strength_gap": -1.082,
    "rank_source": "current",
-   "p_m2": 0.2492,
+   "p_m2": 0.2491,
    "surprise_bits": 2.005,
    "osu": true,
    "ohio_series": true,
@@ -242,10 +242,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -1.831,
-   "strength_gap": -0.853,
+   "margin_m2": -1.832,
+   "strength_gap": -0.854,
    "rank_source": "current",
-   "p_m2": 0.2736,
+   "p_m2": 0.2735,
    "surprise_bits": 1.87,
    "osu": true,
    "ohio_series": true,
@@ -326,10 +326,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 8,
-   "margin_m2": 0.82,
-   "strength_gap": 1.798,
+   "margin_m2": 0.821,
+   "strength_gap": 1.799,
    "rank_source": "current",
-   "p_m2": 0.6063,
+   "p_m2": 0.6064,
    "surprise_bits": 0.722,
    "osu": true,
    "ohio_series": false,
@@ -347,10 +347,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 8,
-   "margin_m2": 1.163,
-   "strength_gap": 2.141,
+   "margin_m2": 1.164,
+   "strength_gap": 2.142,
    "rank_source": "current",
-   "p_m2": 0.6489,
+   "p_m2": 0.649,
    "surprise_bits": 0.624,
    "osu": true,
    "ohio_series": false,
@@ -431,8 +431,8 @@
    "ot": false,
    "result": "W",
    "m1_rank": 20,
-   "margin_m2": 2.18,
-   "strength_gap": 3.158,
+   "margin_m2": 2.181,
+   "strength_gap": 3.159,
    "rank_source": "current",
    "p_m2": 0.7633,
    "surprise_bits": 0.39,
@@ -451,10 +451,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 8,
-   "margin_m2": 0.82,
-   "strength_gap": 1.798,
+   "margin_m2": 0.821,
+   "strength_gap": 1.799,
    "rank_source": "current",
-   "p_m2": 0.6063,
+   "p_m2": 0.6064,
    "surprise_bits": 0.722,
    "osu": true,
    "ohio_series": false,
@@ -472,10 +472,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 8,
-   "margin_m2": 1.163,
-   "strength_gap": 2.141,
+   "margin_m2": 1.164,
+   "strength_gap": 2.142,
    "rank_source": "current",
-   "p_m2": 0.6489,
+   "p_m2": 0.649,
    "surprise_bits": 0.624,
    "osu": true,
    "ohio_series": false,
@@ -493,10 +493,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -2.059,
-   "strength_gap": -1.081,
+   "margin_m2": -2.06,
+   "strength_gap": -1.082,
    "rank_source": "current",
-   "p_m2": 0.2492,
+   "p_m2": 0.2491,
    "surprise_bits": 2.005,
    "osu": true,
    "ohio_series": true,
@@ -514,10 +514,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -1.831,
-   "strength_gap": -0.853,
+   "margin_m2": -1.832,
+   "strength_gap": -0.854,
    "rank_source": "current",
-   "p_m2": 0.2736,
+   "p_m2": 0.2735,
    "surprise_bits": 1.87,
    "osu": true,
    "ohio_series": true,
@@ -564,7 +564,7 @@
    "ohio_series": false
   }
  ],
- "p_osu_perfect_vs_m1": 0.003905538160359026,
+ "p_osu_perfect_vs_m1": 0.0039037892138699846,
  "series": [
   {
    "id": "31985",
@@ -628,7 +628,7 @@
    "osu_home": false,
    "venue": "Bird Arena (OH)",
    "attendance": 1250,
-   "p_osu": 0.2492,
+   "p_osu": 0.2491,
    "result": "W",
    "m1_rank": 3,
    "expected_ga_at_season_sv": 2.61,
@@ -703,7 +703,7 @@
    "osu_home": false,
    "venue": "Bird Arena (OH)",
    "attendance": 1250,
-   "p_osu": 0.2736,
+   "p_osu": 0.2735,
    "result": "W",
    "m1_rank": 3,
    "expected_ga_at_season_sv": 2.46,
@@ -737,25 +737,25 @@
   }
  },
  "standing": {
-  "osu_strength": 7.638078376888883,
+  "osu_strength": 7.650199998993402,
   "m1_scale_rank": 5,
   "m1_teams": 81,
   "m1_top": [
    {
     "team": "Drury",
-    "strength": 8.55
+    "strength": 8.54
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.08
+    "strength": 8.05
    },
    {
     "team": "Ohio",
-    "strength": 8.04
+    "strength": 8.03
    },
    {
     "team": "Minot State",
-    "strength": 7.86
+    "strength": 7.84
    },
    {
     "team": "Liberty",
@@ -763,11 +763,11 @@
    },
    {
     "team": "Niagara",
-    "strength": 7.56
+    "strength": 7.55
    },
    {
     "team": "Jamestown",
-    "strength": 7.05
+    "strength": 7.04
    },
    {
     "team": "Calvin",
@@ -775,11 +775,11 @@
    },
    {
     "team": "Utah",
-    "strength": 6.83
+    "strength": 6.79
    },
    {
     "team": "Adrian",
-    "strength": 6.66
+    "strength": 6.65
    }
   ],
   "guest_rank": 1,
@@ -791,5 +791,5 @@
   ],
   "ohio_official_rank": 3
  },
- "all_m1_m2_games": 421
+ "all_m1_m2_games": 422
 }

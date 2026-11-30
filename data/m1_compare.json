@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T11:17",
+ "generated_at": "2026-11-30T15:33",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.646345766910745,
+  "strength": 7.652466541126494,
   "gp": 19
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 10,
   "p025": 1,
   "p975": 13,
-  "p_top10": 0.9,
+  "p_top10": 0.90225,
   "top": [
    {
     "team": "Drury",
@@ -25,7 +25,7 @@
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.04,
+    "strength": 8.05,
     "m1_rank": 2
    },
    {
@@ -35,7 +35,7 @@
    },
    {
     "team": "Minot State",
-    "strength": 7.83,
+    "strength": 7.84,
     "m1_rank": 3
    },
    {
@@ -377,12 +377,12 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.144945936541427,
-   "m2_mean": 0.3175777311467617,
-   "gap": 3.477368205394665,
-   "top25_gap": 2.1349931884404865,
+   "m1_mean": 3.1465011419956626,
+   "m2_mean": 0.31020482805017985,
+   "gap": 3.486296313945483,
+   "top25_gap": 2.1305634487125658,
    "m1_teams": 81,
-   "m2_teams": 182,
+   "m2_teams": 183,
    "games": 52,
    "m2_w": 20,
    "m2_l": 32,
@@ -404,7 +404,7 @@
    "rank": 2,
    "team": "Nevada-Las Vegas",
    "div": 1,
-   "strength": 8.04,
+   "strength": 8.05,
    "gp": 17,
    "div_rank": 2
   },
@@ -420,7 +420,7 @@
    "rank": 4,
    "team": "Minot State",
    "div": 1,
-   "strength": 7.83,
+   "strength": 7.84,
    "gp": 18,
    "div_rank": 3
   },
@@ -486,7 +486,7 @@
    "rank": 12,
    "team": "Maryville",
    "div": 1,
-   "strength": 6.63,
+   "strength": 6.64,
    "gp": 14,
    "div_rank": 10
   },
@@ -526,7 +526,7 @@
    "rank": 17,
    "team": "Lindenwood",
    "div": 2,
-   "strength": 5.68,
+   "strength": 5.69,
    "gp": 20,
    "region": "Central",
    "div_rank": 1,
@@ -536,7 +536,7 @@
    "rank": 18,
    "team": "Arizona",
    "div": 1,
-   "strength": 5.65,
+   "strength": 5.66,
    "gp": 13,
    "div_rank": 16
   },
@@ -576,7 +576,7 @@
    "rank": 23,
    "team": "Missouri State",
    "div": 1,
-   "strength": 5.37,
+   "strength": 5.38,
    "gp": 20,
    "div_rank": 21
   },
@@ -592,7 +592,7 @@
    "rank": 25,
    "team": "Grand Canyon",
    "div": 1,
-   "strength": 5.1,
+   "strength": 5.11,
    "gp": 16,
    "div_rank": 20
   }

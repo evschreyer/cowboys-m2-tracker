@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:17",
+ "generated_at": "2026-11-30T15:33",
  "model": {
   "params": {
    "k": 2,
@@ -145,7 +145,7 @@
      0.1951219512195122,
      0.4634146341463415
     ],
-    "mean_model_p": 0.3326390243902439
+    "mean_model_p": 0.33265365853658535
    },
    {
     "tier": "26+",
@@ -158,7 +158,7 @@
      0.3304794520547945,
      0.4400684931506849
     ],
-    "mean_model_p": 0.43479212328767125
+    "mean_model_p": 0.4348311643835616
    }
   ],
   "overall_m2_win_rate": 0.34523809523809523,
@@ -737,7 +737,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.646345766910745,
+  "osu_strength": 7.652466541126494,
   "m1_scale_rank": 5,
   "m1_teams": 81,
   "m1_top": [
@@ -747,7 +747,7 @@
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.04
+    "strength": 8.05
    },
    {
     "team": "Ohio",
@@ -755,7 +755,7 @@
    },
    {
     "team": "Minot State",
-    "strength": 7.83
+    "strength": 7.84
    },
    {
     "team": "Liberty",

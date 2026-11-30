@@ -16,7 +16,7 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+sys.path[:0] = [ROOT, os.path.join(ROOT, "scripts")]
 
 from engine.engine import (FINAL_STATUSES, FORFEIT_STATUSES, components, forfeit_penalties, games_from_feed,  # noqa: E402
                            load_feed, m2_name, rank, solve, to_dict)
@@ -97,7 +97,11 @@ def main():
     through = args.through or "9999-12-31"
 
     games, forfeits = games_from_feed(feed, through, ov)
-    teams = solve(games)
+    # Anchor on ACHA's latest official release (data/official/<season>/manifest.json): its numbers cover the
+    # games through its cutoff, the feed only the games after it. See engine.py _solve_anchored.
+    from official import load_anchor
+    anchor = load_anchor(SEASON, min(through, now.strftime("%Y-%m-%d")), list(regions))
+    teams = solve(games, anchor=anchor)
     # every team in the region map appears, even before its first game
     pen = forfeit_penalties(forfeits)
     pen.update(ov.get("penalties", {}))
@@ -186,7 +190,7 @@ def main():
     snap = dict(
         season=SEASON, generated_at=now.isoformat(timespec="minutes"), through=args.through,
         last_game_date=max((g.date for g in games), default=None),
-        engine=dict(cap=7, start=7.0, ot_adj=0.5, awp_weight=0.8), model=None, priors=priors(), strengths=strengths(),
+        engine=dict(cap=7, start=7.0, ot_adj=0.5, awp_weight=0.8, anchored=bool(anchor)), anchor=anchor, model=None, priors=priors(), strengths=strengths(),
         config=cfg, teams=team_rows, games=counted, upcoming=sorted(upcoming, key=lambda x: x['date']), focus_games=focus_all, eligibility=eligibility,
         forfeits=forfeits, suggested_penalties=forfeit_penalties(forfeits), schedule_conflicts=conflicts,
         overrides_notes=ov.get("notes", []),

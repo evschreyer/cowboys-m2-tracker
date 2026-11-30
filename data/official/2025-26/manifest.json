@@ -1,0 +1,53 @@
+{
+  "_help": "Official ACHA M2 releases for 2025-26 (backtest reference).",
+  "releases": [
+    {
+      "label": "R1",
+      "thru": "2025-11-09",
+      "raw": "R1_raw.pdf",
+      "full": "R1_full.pdf"
+    },
+    {
+      "label": "R2",
+      "thru": "2025-11-16",
+      "raw": "R2_raw.pdf"
+    },
+    {
+      "label": "R3",
+      "thru": "2025-11-24",
+      "raw": "R3_raw.pdf"
+    },
+    {
+      "label": "R4",
+      "thru": "2025-12-07",
+      "raw": "R4_raw.pdf"
+    },
+    {
+      "label": "R5",
+      "thru": "2025-12-14",
+      "raw": "R5_raw.pdf"
+    },
+    {
+      "label": "R6",
+      "thru": "2026-01-18",
+      "raw": "R6_raw.pdf",
+      "full": "R6_full.xlsx"
+    },
+    {
+      "label": "R7",
+      "thru": "2026-01-25",
+      "raw": "R7_raw.pdf"
+    },
+    {
+      "label": "R8",
+      "thru": "2026-02-01",
+      "raw": "R8_raw.pdf"
+    },
+    {
+      "label": "R9",
+      "thru": "2026-02-08",
+      "raw": "R9_raw.pdf",
+      "full": "R9_full.xlsx"
+    }
+  ]
+}

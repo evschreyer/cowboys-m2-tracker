@@ -47,7 +47,7 @@ jobs:
         run: echo "hash=$(python3 -c "import json;print(json.load(open('data/snapshots/latest.json')).get('data_hash',''))" 2>/dev/null)" >> "$GITHUB_OUTPUT"
       - name: Fetch scores and rebuild snapshot
         run: |
-          pip install --quiet numpy
+          pip install --quiet numpy pypdf
           for i in 1 2; do python3 scripts/build_snapshot.py && break; echo "retrying in 60s"; sleep 60; done
           test -s data/snapshots/latest.json
       - name: Sanity check
@@ -67,7 +67,7 @@ jobs:
           PY
       - name: Update box scores, the Ohio case study and the vs-M1 comparison
         run: |
-          pip install --quiet numpy
+          pip install --quiet numpy pypdf
           python3 scripts/fetch_game_stats.py --seasons 2026-27
           python3 scripts/build_case_study.py
           python3 scripts/build_m1_compare.py

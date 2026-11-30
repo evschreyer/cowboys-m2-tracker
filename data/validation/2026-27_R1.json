@@ -1,0 +1,2954 @@
+{
+ "season": "2026-27",
+ "label": "R1",
+ "thru": "2026-11-08",
+ "validated_at": "2026-11-29T23:14",
+ "overall": "FAIL",
+ "raw": "data/official/2026-27/R1_raw.docx",
+ "full": "data/official/2026-27/R1_full.pdf",
+ "games_counted": 968,
+ "dashboard": {
+  "snapshot": "2026-11-11.json",
+  "generated_at": "2026-11-11T10:24",
+  "last_game": "2026-11-08"
+ },
+ "checks": [
+  {
+   "n": 1,
+   "title": "Files parsed",
+   "status": "PASS",
+   "summary": "raw PDF 193 teams (R1_raw.docx), full rankings 190 teams (R1_full.pdf)",
+   "details": []
+  },
+  {
+   "n": 2,
+   "title": "Formula unchanged",
+   "status": "WARN",
+   "summary": "2 AWP/Final/Raw inconsistencies, 0 OTAdj != 0.5*OTL/GP, GP-weighted mean of Total-OTAdj = 6.999 (expect 7.000)",
+   "details": [
+    {
+     "team": "University of Minnesota-Duluth",
+     "AWP": 2.7,
+     "AWP_expected": 0.0,
+     "Final": 3.02,
+     "Final_expected": 3.02
+    },
+    {
+     "team": "Gonzaga University",
+     "issue": "raw-data Total differs from full-rankings Raw",
+     "Total": 2.52,
+     "Raw": -1.24
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Team names",
+   "status": "FAIL",
+   "summary": "192/193 official names mapped one-to-one; unmatched ['East Carolina University']",
+   "details": [
+    {
+     "official": "East Carolina University",
+     "feed": "UNMATCHED"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Team set",
+   "status": "WARN",
+   "summary": "we rate 190, ACHA lists 192; ours-only 0, ACHA-only 2",
+   "details": [
+    {
+     "acha_only": "Baylor University"
+    },
+    {
+     "acha_only": "College of The Holy Cross"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Regions",
+   "status": "PASS",
+   "summary": "0 region assignments differ",
+   "details": []
+  },
+  {
+   "n": 6,
+   "title": "Records (W-L-T)",
+   "status": "PASS",
+   "summary": "123/192 teams (64%) have the same W-L-T (2025-26 baseline: 63% at R1, 71% at R5, 72% at the final); exact incl. OT flags 118. ACHA has fewer games: 34, ACHA has more games: 33, OT flags only: 5, different results: 2; 89 specific suspect games",
+   "details": [
+    {
+     "team": "Bentley University",
+     "official": "8-2-0-0-0",
+     "ours": "9-2-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of Massachusetts-Amherst",
+     "official": "7-3-0-0-1",
+     "ours": "8-3-0-0-1",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Niagara University",
+     "official": "8-1-0-1-0",
+     "ours": "9-1-0-1-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Northeastern University",
+     "official": "3-4-0-0-0",
+     "ours": "4-4-0-1-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of New Hampshire",
+     "official": "1-3-0-0-1",
+     "ours": "1-6-0-1-2",
+     "gp_diff": -3,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Boston College",
+     "official": "6-2-0-0-0",
+     "ours": "7-3-0-0-1",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "SUNY-Cortland",
+     "official": "3-2-0-1-0",
+     "ours": "2-6-0-0-2",
+     "gp_diff": -3,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Binghamton University",
+     "official": "7-2-0-1-0",
+     "ours": "8-2-0-2-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Brockport State University",
+     "official": "4-4-0-1-0",
+     "ours": "4-5-0-1-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Quinnipiac University",
+     "official": "5-6-0-0-0",
+     "ours": "5-7-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Saint Anselm College",
+     "official": "2-4-0-1-1",
+     "ours": "4-5-0-1-1",
+     "gp_diff": -3,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Central Connecticut State University",
+     "official": "3-5-0-1-1",
+     "ours": "3-6-0-1-1",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Union College",
+     "official": "0-1-0-0-0",
+     "ours": "0-2-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of South Carolina",
+     "official": "9-2-0-1-0",
+     "ours": "11-2-0-1-0",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Indiana University",
+     "official": "10-3-0-1-0",
+     "ours": "12-3-0-1-0",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Ohio University",
+     "official": "6-6-0-0-0",
+     "ours": "6-7-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Florida Atlantic University",
+     "official": "1-4-0-0-0",
+     "ours": "1-4-1-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of Georgia",
+     "official": "5-8-0-0-0",
+     "ours": "6-8-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of Mississippi",
+     "official": "4-8-0-0-1",
+     "ours": "6-8-0-1-1",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Saint Thomas University",
+     "official": "9-2-0-1-0",
+     "ours": "9-2-1-1-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "James Madison University",
+     "official": "4-4-0-1-0",
+     "ours": "5-4-0-2-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of Alabama",
+     "official": "1-4-0-0-0",
+     "ours": "4-9-0-0-2",
+     "gp_diff": -8,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Misericordia University",
+     "official": "4-6-0-0-1",
+     "ours": "5-6-0-0-1",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Georgia Tech",
+     "official": "3-4-0-0-0",
+     "ours": "3-5-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Adrian College",
+     "official": "8-1-0-0-0",
+     "ours": "9-1-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Purdue University Northwest",
+     "official": "6-3-0-0-1",
+     "ours": "6-4-0-0-1",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "DePaul University",
+     "official": "7-7-0-2-1",
+     "ours": "8-8-0-2-1",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Augustana University",
+     "official": "4-2-0-1-0",
+     "ours": "6-2-0-1-0",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Michigan Technological University",
+     "official": "7-4-0-0-2",
+     "ours": "9-4-0-0-3",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Indiana Tech",
+     "official": "0-3-0-0-0",
+     "ours": "0-4-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of Minnesota-Duluth",
+     "official": "0-7-0-0-0",
+     "ours": "0-11-0-0-0",
+     "gp_diff": -4,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Loyola Marymount University",
+     "official": "5-4-0-1-1",
+     "ours": "6-4-0-1-1",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of California-Los Angeles",
+     "official": "1-1-0-0-0",
+     "ours": "2-2-0-0-0",
+     "gp_diff": -2,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "University of California-San Diego",
+     "official": "0-5-0-0-0",
+     "ours": "0-6-0-0-0",
+     "gp_diff": -1,
+     "kind": "ACHA has fewer games"
+    },
+    {
+     "team": "Merrimack College",
+     "official": "7-5-0-0-0",
+     "ours": "2-3-0-0-0",
+     "gp_diff": 7,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Connecticut College",
+     "official": "9-3-0-0-1",
+     "ours": "8-3-0-0-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Southern New Hampshire University",
+     "official": "6-1-0-1-0",
+     "ours": "5-1-0-1-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Keene State College",
+     "official": "1-8-0-0-1",
+     "ours": "1-7-0-0-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Westfield State University",
+     "official": "1-8-0-0-1",
+     "ours": "1-7-0-0-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "College of The Holy Cross",
+     "official": "0-1-0-0-0",
+     "ours": "0-0-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Florida",
+     "official": "9-3-0-2-0",
+     "ours": "7-3-0-2-0",
+     "gp_diff": 2,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Delaware",
+     "official": "9-7-0-0-1",
+     "ours": "8-7-0-0-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Louisville",
+     "official": "3-6-0-0-1",
+     "ours": "1-6-0-0-1",
+     "gp_diff": 2,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Auburn University",
+     "official": "2-12-0-0-1",
+     "ours": "2-11-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Georgetown University",
+     "official": "4-2-0-0-0",
+     "ours": "3-0-0-0-0",
+     "gp_diff": 3,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "George Mason University",
+     "official": "5-5-0-1-0",
+     "ours": "5-3-0-1-0",
+     "gp_diff": 2,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Richmond",
+     "official": "5-4-0-0-0",
+     "ours": "2-4-0-0-1",
+     "gp_diff": 3,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Kutztown University",
+     "official": "6-3-0-2-0",
+     "ours": "5-3-0-3-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Virginia",
+     "official": "4-5-0-0-0",
+     "ours": "2-5-0-0-1",
+     "gp_diff": 2,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Elon University",
+     "official": "1-8-0-0-0",
+     "ours": "1-7-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "George Washington University",
+     "official": "3-4-0-0-0",
+     "ours": "1-2-0-0-0",
+     "gp_diff": 4,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Iowa",
+     "official": "8-4-0-1-1",
+     "ours": "7-4-0-1-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Saint Norbert College",
+     "official": "12-4-0-2-1",
+     "ours": "11-4-0-2-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Milwaukee School of Engineering",
+     "official": "8-12-0-1-1",
+     "ours": "8-11-0-1-1",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Saint John's University",
+     "official": "2-4-0-0-0",
+     "ours": "1-4-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Southern Illinois University-Edwardsville",
+     "official": "1-11-0-0-0",
+     "ours": "1-9-0-0-0",
+     "gp_diff": 2,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Lewis & Clark Community College",
+     "official": "1-5-0-0-0",
+     "ours": "1-4-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Minnesota State University-Moorhead",
+     "official": "0-5-0-0-0",
+     "ours": "0-4-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Utah State University",
+     "official": "9-7-0-1-2",
+     "ours": "8-7-0-1-2",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Texas Christian University",
+     "official": "7-2-0-0-0",
+     "ours": "4-2-0-0-0",
+     "gp_diff": 3,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Texas",
+     "official": "11-3-0-1-1",
+     "ours": "8-3-0-1-1",
+     "gp_diff": 3,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Texas A&M University",
+     "official": "9-8-0-0-1",
+     "ours": "7-6-0-0-1",
+     "gp_diff": 4,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Southern Methodist University",
+     "official": "3-4-0-1-1",
+     "ours": "1-4-0-1-1",
+     "gp_diff": 2,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of Texas-San Antonio",
+     "official": "4-10-0-0-3",
+     "ours": "4-7-0-0-2",
+     "gp_diff": 3,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "University of North Texas",
+     "official": "3-7-0-1-0",
+     "ours": "1-5-0-0-0",
+     "gp_diff": 4,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Baylor University",
+     "official": "0-6-0-0-0",
+     "ours": "0-0-0-0-0",
+     "gp_diff": 6,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Utah Valley University",
+     "official": "0-10-0-0-0",
+     "ours": "0-9-0-0-0",
+     "gp_diff": 1,
+     "kind": "ACHA has more games"
+    },
+    {
+     "team": "Roger Williams University",
+     "official": "5-5-0-3-0",
+     "ours": "5-5-0-2-0",
+     "gp_diff": 0,
+     "kind": "OT flags only"
+    },
+    {
+     "team": "Rider University",
+     "official": "5-10-0-1-2",
+     "ours": "5-10-0-2-2",
+     "gp_diff": 0,
+     "kind": "OT flags only"
+    },
+    {
+     "team": "Neumann University",
+     "official": "5-4-0-0-0",
+     "ours": "5-4-0-0-1",
+     "gp_diff": 0,
+     "kind": "OT flags only"
+    },
+    {
+     "team": "University of North Carolina-Charlotte",
+     "official": "6-4-0-0-0",
+     "ours": "6-4-0-1-0",
+     "gp_diff": 0,
+     "kind": "OT flags only"
+    },
+    {
+     "team": "University of Wisconsin-Oshkosh",
+     "official": "4-5-0-1-0",
+     "ours": "4-5-0-2-0",
+     "gp_diff": 0,
+     "kind": "OT flags only"
+    },
+    {
+     "team": "University at Buffalo",
+     "official": "3-5-0-0-1",
+     "ours": "5-3-0-1-0",
+     "gp_diff": 0,
+     "kind": "different results"
+    },
+    {
+     "team": "Bryant University",
+     "official": "2-5-0-0-0",
+     "ours": "3-4-0-0-0",
+     "gp_diff": 0,
+     "kind": "different results"
+    },
+    {
+     "id": "37974",
+     "date": "2026-09-11",
+     "game": "University of Mississippi 3 at University of Alabama 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33556",
+     "date": "2026-09-11",
+     "game": "University of Georgia 1 at University of South Carolina 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37975",
+     "date": "2026-09-12",
+     "game": "University of Mississippi 8 at University of Alabama 1",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37976",
+     "date": "2026-09-18",
+     "game": "DePaul University 4 at University of Alabama 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37971",
+     "date": "2026-09-19",
+     "game": "Misericordia University 7 at Union College 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37977",
+     "date": "2026-09-20",
+     "game": "DePaul University 2 at University of Alabama 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37960",
+     "date": "2026-09-25",
+     "game": "Bentley University 8 at Saint Anselm College 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37978",
+     "date": "2026-09-25",
+     "game": "University of South Carolina 7 at University of Alabama 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "36644",
+     "date": "2026-09-25",
+     "game": "Misericordia University 5 at Binghamton University 6",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "35246",
+     "date": "2026-09-25",
+     "game": "Saint Thomas University 8 at Georgia Tech 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "38004",
+     "date": "2026-09-25",
+     "game": "Michigan Technological University 6 at University of Minnesota-Duluth 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "38005",
+     "date": "2026-09-26",
+     "game": "Michigan Technological University 3 at University of Minnesota-Duluth 0",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "34179",
+     "date": "2026-09-26",
+     "game": "Central Connecticut State University 5 at Misericordia University 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "35247",
+     "date": "2026-09-26",
+     "game": "Saint Thomas University 7 at Georgia Tech 1",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37979",
+     "date": "2026-09-27",
+     "game": "University of South Carolina 7 at University of Alabama 1",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33960",
+     "date": "2026-09-27",
+     "game": "Brockport State University 2 at Niagara University 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33615",
+     "date": "2026-09-27",
+     "game": "Boston College 2 at Bentley University 8",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "35181",
+     "date": "2026-10-02",
+     "game": "Saint Thomas University 2 at Florida Atlantic University 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37892",
+     "date": "2026-10-02",
+     "game": "Ohio University 4 at Indiana University 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "35248",
+     "date": "2026-10-02",
+     "game": "University of Alabama 6 at Georgia Tech 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37893",
+     "date": "2026-10-03",
+     "game": "Ohio University 1 at Indiana University 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "35943",
+     "date": "2026-10-03",
+     "game": "Florida Atlantic University 4 at Saint Thomas University 0",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37988",
+     "date": "2026-10-03",
+     "game": "Georgia Tech 3 at University of Alabama 8",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37955",
+     "date": "2026-10-09",
+     "game": "Niagara University 8 at SUNY-Cortland 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37981",
+     "date": "2026-10-09",
+     "game": "University of Georgia 4 at University of Alabama 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37990",
+     "date": "2026-10-10",
+     "game": "Northeastern University 3 at University of New Hampshire 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33963",
+     "date": "2026-10-16",
+     "game": "Ohio University 1 at Niagara University 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37198",
+     "date": "2026-10-16",
+     "game": "Adrian College 6 at Indiana Tech 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37894",
+     "date": "2026-10-16",
+     "game": "Purdue University Northwest 3 at Indiana University 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37961",
+     "date": "2026-10-16",
+     "game": "Central Connecticut State University 2 at Saint Anselm College 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "34414",
+     "date": "2026-10-17",
+     "game": "Bentley University 5 at University of Massachusetts-Amherst 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "36834",
+     "date": "2026-10-17",
+     "game": "Indiana Tech 1 at Adrian College 10",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "36777",
+     "date": "2026-10-17",
+     "game": "Indiana University 4 at Purdue University Northwest 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33964",
+     "date": "2026-10-17",
+     "game": "Ohio University 4 at Niagara University 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37617",
+     "date": "2026-10-17",
+     "game": "University of California-Los Angeles 10 at University of California-San Diego 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "34415",
+     "date": "2026-10-18",
+     "game": "Bentley University 3 at University of Massachusetts-Amherst 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "36883",
+     "date": "2026-10-23",
+     "game": "Boston College 7 at University of Georgia 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "36646",
+     "date": "2026-10-23",
+     "game": "SUNY-Cortland 2 at Binghamton University 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37837",
+     "date": "2026-10-23",
+     "game": "Bentley University 7 at Northeastern University 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "38008",
+     "date": "2026-10-23",
+     "game": "Augustana University 6 at University of Minnesota-Duluth 1",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37998",
+     "date": "2026-10-23",
+     "game": "Loyola Marymount University 14 at University of California-Los Angeles 6",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "38009",
+     "date": "2026-10-24",
+     "game": "Augustana University 9 at University of Minnesota-Duluth 0",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "34416",
+     "date": "2026-10-24",
+     "game": "Northeastern University 1 at University of Massachusetts-Amherst 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33192",
+     "date": "2026-10-24",
+     "game": "University of California-Los Angeles 4 at Loyola Marymount University 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33617",
+     "date": "2026-10-25",
+     "game": "University of New Hampshire 2 at Bentley University 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "36884",
+     "date": "2026-10-25",
+     "game": "Boston College 6 at University of Georgia 10",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37956",
+     "date": "2026-10-25",
+     "game": "Binghamton University 4 at SUNY-Cortland 3",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37447",
+     "date": "2026-10-25",
+     "game": "Quinnipiac University 4 at Central Connecticut State University 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37991",
+     "date": "2026-10-30",
+     "game": "University of Massachusetts-Amherst 5 at University of New Hampshire 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37992",
+     "date": "2026-11-01",
+     "game": "Boston College 4 at University of New Hampshire 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37957",
+     "date": "2026-11-01",
+     "game": "Brockport State University 2 at SUNY-Cortland 4",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33451",
+     "date": "2026-11-05",
+     "game": "University of Georgia 7 at University of Mississippi 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33452",
+     "date": "2026-11-06",
+     "game": "University of Georgia 3 at University of Mississippi 5",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "37963",
+     "date": "2026-11-06",
+     "game": "Binghamton University 5 at Saint Anselm College 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "38040",
+     "date": "2026-11-08",
+     "game": "Saint Thomas University 5 at Misericordia University 2",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "33619",
+     "date": "2026-11-08",
+     "game": "Binghamton University 0 at Bentley University 7",
+     "note": "in the feed, probably not yet reported to ACHA"
+    },
+    {
+     "id": "34267",
+     "date": "2026-09-11",
+     "game": "Baylor University 0 at Texas A&M University 0",
+     "note": "ACHA seems to count it; feed status '7:00 pm CDT'"
+    },
+    {
+     "id": "34754",
+     "date": "2026-09-12",
+     "game": "George Mason University 0 at University of Virginia 0",
+     "note": "ACHA seems to count it; feed status '7:30 pm EDT'"
+    },
+    {
+     "id": "34268",
+     "date": "2026-09-12",
+     "game": "Baylor University 0 at Texas A&M University 0",
+     "note": "ACHA seems to count it; feed status '7:00 pm CDT'"
+    },
+    {
+     "id": "35685",
+     "date": "2026-09-18",
+     "game": "Georgetown University 0 at George Mason University 0",
+     "note": "ACHA seems to count it; feed status '8:10 pm EDT'"
+    },
+    {
+     "id": "34256",
+     "date": "2026-09-18",
+     "game": "University of North Texas 0 at Southern Methodist University 0",
+     "note": "ACHA seems to count it; feed status '7:30 pm CDT'"
+    },
+    {
+     "id": "34279",
+     "date": "2026-09-18",
+     "game": "Baylor University 0 at Texas Christian University 0",
+     "note": "ACHA seems to count it; feed status '8:15 pm CDT'"
+    },
+    {
+     "id": "34257",
+     "date": "2026-09-19",
+     "game": "University of North Texas 0 at Southern Methodist University 0",
+     "note": "ACHA seems to count it; feed status '5:00 pm CDT'"
+    },
+    {
+     "id": "37328",
+     "date": "2026-09-19",
+     "game": "University of Virginia 0 at Georgetown University 0",
+     "note": "ACHA seems to count it; feed status '8:40 pm EDT'"
+    },
+    {
+     "id": "36626",
+     "date": "2026-09-19",
+     "game": "George Mason University 0 at George Washington University 0",
+     "note": "ACHA seems to count it; feed status '9:00 pm EDT'"
+    },
+    {
+     "id": "38059",
+     "date": "2026-09-20",
+     "game": "Merrimack College 0 at College of The Holy Cross 0",
+     "note": "ACHA seems to count it; feed status '5:00 pm EDT'"
+    },
+    {
+     "id": "36442",
+     "date": "2026-09-25",
+     "game": "Westfield State University 0 at Merrimack College 0",
+     "note": "ACHA seems to count it; feed status '6:00 pm EDT'"
+    },
+    {
+     "id": "33481",
+     "date": "2026-09-25",
+     "game": "University of Virginia 0 at University of Richmond 0",
+     "note": "ACHA seems to count it; feed status '6:00 pm EDT'"
+    },
+    {
+     "id": "37329",
+     "date": "2026-09-25",
+     "game": "Kutztown University 0 at Georgetown University 0",
+     "note": "ACHA seems to count it; feed status '9:00 pm EDT'"
+    },
+    {
+     "id": "34320",
+     "date": "2026-09-25",
+     "game": "University of Texas-San Antonio 0 at University of North Texas 0",
+     "note": "ACHA seems to count it; feed status '8:15 pm CDT'"
+    },
+    {
+     "id": "34321",
+     "date": "2026-09-26",
+     "game": "University of Texas-San Antonio 0 at University of North Texas 0",
+     "note": "ACHA seems to count it; feed status '8:45 pm CDT'"
+    },
+    {
+     "id": "34236",
+     "date": "2026-09-30",
+     "game": "Texas Christian University 0 at Baylor University 0",
+     "note": "ACHA seems to count it; feed status '9:00 pm CDT'"
+    },
+    {
+     "id": "34237",
+     "date": "2026-10-02",
+     "game": "University of Texas 0 at Baylor University 0",
+     "note": "ACHA seems to count it; feed status '8:15 pm CDT'"
+    },
+    {
+     "id": "34238",
+     "date": "2026-10-03",
+     "game": "University of Texas 0 at Baylor University 0",
+     "note": "ACHA seems to count it; feed status '1:45 pm CDT'"
+    },
+    {
+     "id": "36936",
+     "date": "2026-10-04",
+     "game": "College of The Holy Cross 0 at Connecticut College 0",
+     "note": "ACHA seems to count it; feed status '3:00 pm EDT'"
+    },
+    {
+     "id": "37611",
+     "date": "2026-10-10",
+     "game": "University of Delaware 0 at Texas A&M University 0",
+     "note": "ACHA seems to count it; feed status '12:00 pm EDT'"
+    },
+    {
+     "id": "35848",
+     "date": "2026-10-10",
+     "game": "Merrimack College 0 at Keene State College 0",
+     "note": "ACHA seems to count it; feed status '4:05 pm EDT'"
+    },
+    {
+     "id": "32788",
+     "date": "2026-10-10",
+     "game": "University of Virginia 0 at Elon University 0",
+     "note": "ACHA seems to count it; feed status '10:15 pm EDT'"
+    },
+    {
+     "id": "36446",
+     "date": "2026-10-11",
+     "game": "Southern New Hampshire University 0 at Merrimack College 0",
+     "note": "ACHA seems to count it; feed status '8:00 pm EDT'"
+    },
+    {
+     "id": "35810",
+     "date": "2026-10-23",
+     "game": "Utah Valley University 0 at Utah State University 23",
+     "note": "ACHA seems to count it; feed status '11:03 3rd'"
+    },
+    {
+     "id": "36628",
+     "date": "2026-10-24",
+     "game": "University of Richmond 0 at George Washington University 0",
+     "note": "ACHA seems to count it; feed status '9:00 pm EDT'"
+    },
+    {
+     "id": "35687",
+     "date": "2026-10-30",
+     "game": "University of Richmond 0 at George Mason University 0",
+     "note": "ACHA seems to count it; feed status '8:10 pm EDT'"
+    },
+    {
+     "id": "37914",
+     "date": "2026-10-30",
+     "game": "Southern Illinois University-Edwardsville 0 at University of Louisville 0",
+     "note": "ACHA seems to count it; feed status '10:00 pm EDT'"
+    },
+    {
+     "id": "37915",
+     "date": "2026-10-31",
+     "game": "Southern Illinois University-Edwardsville 0 at University of Louisville 0",
+     "note": "ACHA seems to count it; feed status '7:00 pm EDT'"
+    },
+    {
+     "id": "34158",
+     "date": "2026-11-03",
+     "game": "Saint Norbert College 0 at Milwaukee School of Engineering 0",
+     "note": "ACHA seems to count it; feed status '8:00 pm CST'"
+    },
+    {
+     "id": "35851",
+     "date": "2026-11-06",
+     "game": "College of The Holy Cross 0 at Keene State College 0",
+     "note": "ACHA seems to count it; feed status '7:30 pm EST'"
+    },
+    {
+     "id": "34304",
+     "date": "2026-11-06",
+     "game": "Texas A&M University 0 at University of Texas 0",
+     "note": "ACHA seems to count it; feed status '8:00 pm CST'"
+    },
+    {
+     "id": "34349",
+     "date": "2026-11-07",
+     "game": "Lewis & Clark Community College 0 at University of Iowa 0",
+     "note": "ACHA seems to count it; feed status '1:30 pm CST'"
+    },
+    {
+     "id": "34313",
+     "date": "2026-11-07",
+     "game": "Texas Christian University 0 at University of Texas-San Antonio 0",
+     "note": "ACHA seems to count it; feed status '7:00 pm CST'"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Rating components",
+   "status": "WARN",
+   "summary": "Total MAE 0.322 (bias +0.081, max 2.15); teams with matching records MAE 0.220. 2025-26 backtest: 0.10-0.24",
+   "details": [
+    {
+     "team": "Princeton University",
+     "records_match": true,
+     "d_gmperf": -1.0,
+     "d_sched": -1.144,
+     "d_otadj": 0.0,
+     "d_total": -2.154
+    },
+    {
+     "team": "George Washington University",
+     "records_match": false,
+     "d_gmperf": 2.933,
+     "d_sched": -0.815,
+     "d_otadj": 0.0,
+     "d_total": 2.129
+    },
+    {
+     "team": "University of Alabama",
+     "records_match": false,
+     "d_gmperf": -0.508,
+     "d_sched": -1.176,
+     "d_otadj": -0.077,
+     "d_total": -1.731
+    },
+    {
+     "team": "Merrimack College",
+     "records_match": false,
+     "d_gmperf": 2.1,
+     "d_sched": -0.505,
+     "d_otadj": 0.0,
+     "d_total": 1.595
+    },
+    {
+     "team": "University of New Hampshire",
+     "records_match": false,
+     "d_gmperf": 0.371,
+     "d_sched": 0.878,
+     "d_otadj": -0.023,
+     "d_total": 1.187
+    },
+    {
+     "team": "Saint Anselm College",
+     "records_match": false,
+     "d_gmperf": -0.967,
+     "d_sched": -0.215,
+     "d_otadj": 0.024,
+     "d_total": -1.137
+    },
+    {
+     "team": "University of California-Los Angeles",
+     "records_match": false,
+     "d_gmperf": 0.0,
+     "d_sched": 1.038,
+     "d_otadj": 0.0,
+     "d_total": 1.078
+    },
+    {
+     "team": "University of Houston",
+     "records_match": true,
+     "d_gmperf": 0.0,
+     "d_sched": -1.056,
+     "d_otadj": 0.0,
+     "d_total": -1.046
+    },
+    {
+     "team": "University of Texas-San Antonio",
+     "records_match": false,
+     "d_gmperf": -0.545,
+     "d_sched": -0.51,
+     "d_otadj": 0.019,
+     "d_total": -1.026
+    },
+    {
+     "team": "Texas A&M University",
+     "records_match": false,
+     "d_gmperf": -0.346,
+     "d_sched": -0.599,
+     "d_otadj": -0.008,
+     "d_total": -0.954
+    },
+    {
+     "team": "Georgetown University",
+     "records_match": false,
+     "d_gmperf": -0.867,
+     "d_sched": -0.091,
+     "d_otadj": 0.0,
+     "d_total": -0.938
+    },
+    {
+     "team": "University of Louisville",
+     "records_match": false,
+     "d_gmperf": 1.757,
+     "d_sched": -0.819,
+     "d_otadj": -0.011,
+     "d_total": 0.917
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Ranked vs unranked",
+   "status": "WARN",
+   "summary": "2 teams ranked by one side only; 0 teams ACHA lists as not in good standing that the dashboard still ranks. Our minimum is 1 GP; ACHA's fewest W+L among ranked teams: 1",
+   "details": [
+    {
+     "team": "College of The Holy Cross",
+     "official": "ranked",
+     "ours": "absent",
+     "official_W_L": "0-1",
+     "our_gp": 0
+    },
+    {
+     "team": "Baylor University",
+     "official": "ranked",
+     "ours": "absent",
+     "official_W_L": "0-6",
+     "our_gp": 0
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Penalties",
+   "status": "WARN",
+   "summary": "3 penalty differences (add confirmed ones to overrides 'penalties')",
+   "details": [
+    {
+     "team": "California State University-Northridge",
+     "official": 0.75,
+     "ours": 0.0,
+     "ours_source": "override"
+    },
+    {
+     "team": "University of Wyoming",
+     "official": 1.0,
+     "ours": 0.75,
+     "ours_source": "override"
+    },
+    {
+     "team": "Baylor University",
+     "official": 1.5,
+     "ours": 1.0,
+     "ours_source": "override"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Regional order",
+   "status": "PASS",
+   "summary": "top 2 8/8, top 16 set 62/64, top 20 set 77/80, exact position (top 20) 39/80",
+   "details": [
+    {
+     "region": "Northeast",
+     "team": "Army (West Point)",
+     "official": 1,
+     "ours": 2
+    },
+    {
+     "region": "Northeast",
+     "team": "Bentley University",
+     "official": 2,
+     "ours": 1
+    },
+    {
+     "region": "Northeast",
+     "team": "Boston College",
+     "official": 7,
+     "ours": 8
+    },
+    {
+     "region": "Northeast",
+     "team": "University of New Hampshire",
+     "official": 8,
+     "ours": 15
+    },
+    {
+     "region": "Northeast",
+     "team": "West Chester University",
+     "official": 9,
+     "ours": 7
+    },
+    {
+     "region": "Northeast",
+     "team": "SUNY-Cortland",
+     "official": 11,
+     "ours": 16
+    },
+    {
+     "region": "Northeast",
+     "team": "University of Connecticut",
+     "official": 12,
+     "ours": 9
+    },
+    {
+     "region": "Northeast",
+     "team": "University at Buffalo",
+     "official": 13,
+     "ours": 11
+    },
+    {
+     "region": "Northeast",
+     "team": "Fairfield University",
+     "official": 14,
+     "ours": 12
+    },
+    {
+     "region": "Northeast",
+     "team": "Binghamton University",
+     "official": 15,
+     "ours": 13
+    },
+    {
+     "region": "Northeast",
+     "team": "Siena University",
+     "official": 16,
+     "ours": 14
+    },
+    {
+     "region": "Northeast",
+     "team": "Merrimack College",
+     "official": 17,
+     "ours": 25
+    },
+    {
+     "region": "Northeast",
+     "team": "Connecticut College",
+     "official": 19,
+     "ours": 17
+    },
+    {
+     "region": "Northeast",
+     "team": "Rensselaer Polytechnic Institute",
+     "official": 20,
+     "ours": 19
+    },
+    {
+     "region": "Southeast",
+     "team": "Ohio University",
+     "official": 10,
+     "ours": 11
+    },
+    {
+     "region": "Southeast",
+     "team": "University of North Carolina-Wilmington",
+     "official": 11,
+     "ours": 10
+    },
+    {
+     "region": "Southeast",
+     "team": "University of Michigan",
+     "official": 15,
+     "ours": 17
+    },
+    {
+     "region": "Southeast",
+     "team": "Florida Atlantic University",
+     "official": 16,
+     "ours": 15
+    },
+    {
+     "region": "Southeast",
+     "team": "Rowan University",
+     "official": 17,
+     "ours": 16
+    },
+    {
+     "region": "Southeast",
+     "team": "University of Delaware",
+     "official": 18,
+     "ours": 19
+    },
+    {
+     "region": "Southeast",
+     "team": "University of Georgia",
+     "official": 19,
+     "ours": 18
+    },
+    {
+     "region": "Southeast",
+     "team": "Wake Forest University",
+     "official": 20,
+     "ours": 21
+    },
+    {
+     "region": "Central",
+     "team": "Calvin University",
+     "official": 4,
+     "ours": 8
+    },
+    {
+     "region": "Central",
+     "team": "University of Arkansas",
+     "official": 6,
+     "ours": 4
+    },
+    {
+     "region": "Central",
+     "team": "Maryville University",
+     "official": 8,
+     "ours": 6
+    },
+    {
+     "region": "Central",
+     "team": "Purdue University Northwest",
+     "official": 14,
+     "ours": 15
+    },
+    {
+     "region": "Central",
+     "team": "Michigan State University",
+     "official": 15,
+     "ours": 16
+    },
+    {
+     "region": "Central",
+     "team": "University of Iowa",
+     "official": 16,
+     "ours": 14
+    },
+    {
+     "region": "Central",
+     "team": "Marian University",
+     "official": 18,
+     "ours": 20
+    },
+    {
+     "region": "Central",
+     "team": "University of Missouri",
+     "official": 20,
+     "ours": 18
+    },
+    {
+     "region": "West",
+     "team": "Weber State University",
+     "official": 4,
+     "ours": 5
+    },
+    {
+     "region": "West",
+     "team": "Utah State University",
+     "official": 5,
+     "ours": 4
+    },
+    {
+     "region": "West",
+     "team": "University of Washington",
+     "official": 6,
+     "ours": 7
+    },
+    {
+     "region": "West",
+     "team": "Grand Canyon University",
+     "official": 7,
+     "ours": 6
+    },
+    {
+     "region": "West",
+     "team": "Western Washington University",
+     "official": 10,
+     "ours": 11
+    },
+    {
+     "region": "West",
+     "team": "University of Utah",
+     "official": 11,
+     "ours": 12
+    },
+    {
+     "region": "West",
+     "team": "Loyola Marymount University",
+     "official": 12,
+     "ours": 10
+    },
+    {
+     "region": "West",
+     "team": "Texas Christian University",
+     "official": 15,
+     "ours": 20
+    },
+    {
+     "region": "West",
+     "team": "University of California-Los Angeles",
+     "official": 17,
+     "ours": 26
+    },
+    {
+     "region": "West",
+     "team": "Arizona State University",
+     "official": 19,
+     "ours": 17
+    },
+    {
+     "region": "West",
+     "team": "East Texas Baptist University",
+     "official": 20,
+     "ours": 15
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Dashboard snapshot",
+   "status": "FAIL",
+   "summary": "2026-11-11.json (games through 2026-11-08): 19/190 ranked teams same rank and Final within 0.25",
+   "details": [
+    {
+     "team": "Army (West Point)",
+     "region": "Northeast",
+     "dashboard_rank": 1,
+     "official_rank": 1,
+     "dashboard_final": 11.573,
+     "official_final": 12.135
+    },
+    {
+     "team": "Florida Gulf Coast University",
+     "region": "Southeast",
+     "dashboard_rank": 3,
+     "official_rank": 2,
+     "dashboard_final": 12.867,
+     "official_final": 13.111
+    },
+    {
+     "team": "University of Colorado",
+     "region": "West",
+     "dashboard_rank": 2,
+     "official_rank": 2,
+     "dashboard_final": 11.259,
+     "official_final": 11.548
+    },
+    {
+     "team": "Bentley University",
+     "region": "Northeast",
+     "dashboard_rank": 2,
+     "official_rank": 2,
+     "dashboard_final": 11.416,
+     "official_final": 12.01
+    },
+    {
+     "team": "University of Wisconsin",
+     "region": "Central",
+     "dashboard_rank": 2,
+     "official_rank": 2,
+     "dashboard_final": 12.524,
+     "official_final": 12.876
+    },
+    {
+     "team": "University of Tennessee",
+     "region": "Southeast",
+     "dashboard_rank": 2,
+     "official_rank": 3,
+     "dashboard_final": 13.161,
+     "official_final": 12.98
+    },
+    {
+     "team": "Montana State University",
+     "region": "West",
+     "dashboard_rank": 3,
+     "official_rank": 3,
+     "dashboard_final": 11.23,
+     "official_final": 11.511
+    },
+    {
+     "team": "University of Massachusetts-Amherst",
+     "region": "Northeast",
+     "dashboard_rank": 4,
+     "official_rank": 3,
+     "dashboard_final": 10.987,
+     "official_final": 11.36
+    },
+    {
+     "team": "Sault College",
+     "region": "Central",
+     "dashboard_rank": 3,
+     "official_rank": 3,
+     "dashboard_final": 11.877,
+     "official_final": 12.18
+    },
+    {
+     "team": "Penn State University",
+     "region": "Southeast",
+     "dashboard_rank": 5,
+     "official_rank": 4,
+     "dashboard_final": 12.308,
+     "official_final": 12.94
+    },
+    {
+     "team": "Weber State University",
+     "region": "West",
+     "dashboard_rank": 4,
+     "official_rank": 4,
+     "dashboard_final": 11.161,
+     "official_final": 11.438
+    },
+    {
+     "team": "Niagara University",
+     "region": "Northeast",
+     "dashboard_rank": 3,
+     "official_rank": 4,
+     "dashboard_final": 11.089,
+     "official_final": 10.741
+    },
+    {
+     "team": "Calvin University",
+     "region": "Central",
+     "dashboard_rank": 8,
+     "official_rank": 4,
+     "dashboard_final": 11.186,
+     "official_final": 11.71
+    },
+    {
+     "team": "University of South Carolina",
+     "region": "Southeast",
+     "dashboard_rank": 4,
+     "official_rank": 5,
+     "dashboard_final": 12.492,
+     "official_final": 12.515
+    },
+    {
+     "team": "Utah State University",
+     "region": "West",
+     "dashboard_rank": 5,
+     "official_rank": 5,
+     "dashboard_final": 10.966,
+     "official_final": 11.32
+    },
+    {
+     "team": "Northeastern University",
+     "region": "Northeast",
+     "dashboard_rank": 5,
+     "official_rank": 5,
+     "dashboard_final": 9.404,
+     "official_final": 9.893
+    },
+    {
+     "team": "Schoolcraft College",
+     "region": "Central",
+     "dashboard_rank": 7,
+     "official_rank": 5,
+     "dashboard_final": 11.341,
+     "official_final": 11.682
+    },
+    {
+     "team": "University of Washington",
+     "region": "West",
+     "dashboard_rank": 6,
+     "official_rank": 6,
+     "dashboard_final": 10.768,
+     "official_final": 11.137
+    },
+    {
+     "team": "Boston University",
+     "region": "Northeast",
+     "dashboard_rank": 8,
+     "official_rank": 6,
+     "dashboard_final": 9.136,
+     "official_final": 9.87
+    },
+    {
+     "team": "University of Arkansas",
+     "region": "Central",
+     "dashboard_rank": 4,
+     "official_rank": 6,
+     "dashboard_final": 11.661,
+     "official_final": 11.489
+    },
+    {
+     "team": "Grand Canyon University",
+     "region": "West",
+     "dashboard_rank": 7,
+     "official_rank": 7,
+     "dashboard_final": 10.737,
+     "official_final": 11.069
+    },
+    {
+     "team": "Boston College",
+     "region": "Northeast",
+     "dashboard_rank": 9,
+     "official_rank": 7,
+     "dashboard_final": 9.065,
+     "official_final": 9.61
+    },
+    {
+     "team": "University of Saint Thomas",
+     "region": "Central",
+     "dashboard_rank": 6,
+     "official_rank": 7,
+     "dashboard_final": 11.349,
+     "official_final": 11.48
+    },
+    {
+     "team": "Ohio State University",
+     "region": "Southeast",
+     "dashboard_rank": 8,
+     "official_rank": 8,
+     "dashboard_final": 10.543,
+     "official_final": 10.982
+    },
+    {
+     "team": "University of Providence",
+     "region": "West",
+     "dashboard_rank": 8,
+     "official_rank": 8,
+     "dashboard_final": 10.066,
+     "official_final": 10.339
+    },
+    {
+     "team": "University of New Hampshire",
+     "region": "Northeast",
+     "dashboard_rank": 15,
+     "official_rank": 8,
+     "dashboard_final": 7.997,
+     "official_final": 9.58
+    },
+    {
+     "team": "Maryville University",
+     "region": "Central",
+     "dashboard_rank": 5,
+     "official_rank": 8,
+     "dashboard_final": 11.358,
+     "official_final": 11.412
+    },
+    {
+     "team": "Indiana University",
+     "region": "Southeast",
+     "dashboard_rank": 9,
+     "official_rank": 9,
+     "dashboard_final": 10.509,
+     "official_final": 10.785
+    },
+    {
+     "team": "University of California-Berkeley",
+     "region": "West",
+     "dashboard_rank": 9,
+     "official_rank": 9,
+     "dashboard_final": 9.993,
+     "official_final": 10.335
+    },
+    {
+     "team": "West Chester University",
+     "region": "Northeast",
+     "dashboard_rank": 6,
+     "official_rank": 9,
+     "dashboard_final": 9.307,
+     "official_final": 9.388
+    },
+    {
+     "team": "Ohio University",
+     "region": "Southeast",
+     "dashboard_rank": 12,
+     "official_rank": 10,
+     "dashboard_final": 9.532,
+     "official_final": 9.98
+    },
+    {
+     "team": "Western Washington University",
+     "region": "West",
+     "dashboard_rank": 11,
+     "official_rank": 10,
+     "dashboard_final": 9.342,
+     "official_final": 9.72
+    },
+    {
+     "team": "St. Bonaventure University",
+     "region": "Northeast",
+     "dashboard_rank": 10,
+     "official_rank": 10,
+     "dashboard_final": 8.882,
+     "official_final": 9.27
+    },
+    {
+     "team": "University of Jamestown",
+     "region": "Central",
+     "dashboard_rank": 12,
+     "official_rank": 10,
+     "dashboard_final": 10.354,
+     "official_final": 10.604
+    },
+    {
+     "team": "University of North Carolina-Wilmington",
+     "region": "Southeast",
+     "dashboard_rank": 10,
+     "official_rank": 11,
+     "dashboard_final": 9.884,
+     "official_final": 9.645
+    },
+    {
+     "team": "University of Utah",
+     "region": "West",
+     "dashboard_rank": 10,
+     "official_rank": 11,
+     "dashboard_final": 9.483,
+     "official_final": 9.546
+    },
+    {
+     "team": "SUNY-Cortland",
+     "region": "Northeast",
+     "dashboard_rank": 20,
+     "official_rank": 11,
+     "dashboard_final": 7.078,
+     "official_final": 9.13
+    },
+    {
+     "team": "University of Minnesota",
+     "region": "Central",
+     "dashboard_rank": 10,
+     "official_rank": 11,
+     "dashboard_final": 10.53,
+     "official_final": 10.48
+    },
+    {
+     "team": "Virginia Tech",
+     "region": "Southeast",
+     "dashboard_rank": 11,
+     "official_rank": 12,
+     "dashboard_final": 9.679,
+     "official_final": 9.53
+    },
+    {
+     "team": "University of Connecticut",
+     "region": "Northeast",
+     "dashboard_rank": 14,
+     "official_rank": 12,
+     "dashboard_final": 7.999,
+     "official_final": 9.093
+    },
+    {
+     "team": "University of Minnesota-Crookston",
+     "region": "Central",
+     "dashboard_rank": 11,
+     "official_rank": 12,
+     "dashboard_final": 10.481,
+     "official_final": 10.45
+    },
+    {
+     "team": "University of Florida",
+     "region": "Southeast",
+     "dashboard_rank": 14,
+     "official_rank": 13,
+     "dashboard_final": 8.835,
+     "official_final": 9.12
+    },
+    {
+     "team": "University of Montana",
+     "region": "West",
+     "dashboard_rank": 13,
+     "official_rank": 13,
+     "dashboard_final": 8.816,
+     "official_final": 9.101
+    },
+    {
+     "team": "University at Buffalo",
+     "region": "Northeast",
+     "dashboard_rank": 11,
+     "official_rank": 13,
+     "dashboard_final": 8.845,
+     "official_final": 8.67
+    },
+    {
+     "team": "Adrian College",
+     "region": "Central",
+     "dashboard_rank": 13,
+     "official_rank": 13,
+     "dashboard_final": 9.876,
+     "official_final": 10.281
+    },
+    {
+     "team": "University of Maryland",
+     "region": "Southeast",
+     "dashboard_rank": 13,
+     "official_rank": 14,
+     "dashboard_final": 9.343,
+     "official_final": 9.081
+    },
+    {
+     "team": "University of Denver",
+     "region": "West",
+     "dashboard_rank": 15,
+     "official_rank": 14,
+     "dashboard_final": 8.204,
+     "official_final": 8.667
+    },
+    {
+     "team": "Fairfield University",
+     "region": "Northeast",
+     "dashboard_rank": 7,
+     "official_rank": 14,
+     "dashboard_final": 9.286,
+     "official_final": 8.593
+    },
+    {
+     "team": "Purdue University Northwest",
+     "region": "Central",
+     "dashboard_rank": 15,
+     "official_rank": 14,
+     "dashboard_final": 9.082,
+     "official_final": 9.453
+    },
+    {
+     "team": "University of Michigan",
+     "region": "Southeast",
+     "dashboard_rank": 16,
+     "official_rank": 15,
+     "dashboard_final": 8.3,
+     "official_final": 8.657
+    },
+    {
+     "team": "Texas Christian University",
+     "region": "West",
+     "dashboard_rank": 19,
+     "official_rank": 15,
+     "dashboard_final": 7.494,
+     "official_final": 8.522
+    },
+    {
+     "team": "Binghamton University",
+     "region": "Northeast",
+     "dashboard_rank": 13,
+     "official_rank": 15,
+     "dashboard_final": 8.2,
+     "official_final": 8.582
+    },
+    {
+     "team": "Michigan State University",
+     "region": "Central",
+     "dashboard_rank": 16,
+     "official_rank": 15,
+     "dashboard_final": 8.952,
+     "official_final": 8.99
+    },
+    {
+     "team": "Florida Atlantic University",
+     "region": "Southeast",
+     "dashboard_rank": 17,
+     "official_rank": 16,
+     "dashboard_final": 8.185,
+     "official_final": 8.54
+    },
+    {
+     "team": "Northern Arizona University",
+     "region": "West",
+     "dashboard_rank": 17,
+     "official_rank": 16,
+     "dashboard_final": 7.756,
+     "official_final": 8.313
+    },
+    {
+     "team": "Siena University",
+     "region": "Northeast",
+     "dashboard_rank": 12,
+     "official_rank": 16,
+     "dashboard_final": 8.466,
+     "official_final": 8.523
+    },
+    {
+     "team": "University of Iowa",
+     "region": "Central",
+     "dashboard_rank": 14,
+     "official_rank": 16,
+     "dashboard_final": 9.227,
+     "official_final": 8.973
+    },
+    {
+     "team": "Rowan University",
+     "region": "Southeast",
+     "dashboard_rank": 18,
+     "official_rank": 17,
+     "dashboard_final": 8.113,
+     "official_final": 8.343
+    },
+    {
+     "team": "Merrimack College",
+     "region": "Northeast",
+     "dashboard_rank": 25,
+     "official_rank": 17,
+     "dashboard_final": 6.072,
+     "official_final": 8.167
+    },
+    {
+     "team": "Lake Superior State University",
+     "region": "Central",
+     "dashboard_rank": 19,
+     "official_rank": 17,
+     "dashboard_final": 8.408,
+     "official_final": 8.787
+    },
+    {
+     "team": "University of California-Los Angeles",
+     "region": "West",
+     "dashboard_rank": null,
+     "official_rank": 17,
+     "dashboard_final": 0,
+     "official_final": 8.24
+    },
+    {
+     "team": "University of Delaware",
+     "region": "Southeast",
+     "dashboard_rank": 19,
+     "official_rank": 18,
+     "dashboard_final": 7.917,
+     "official_final": 8.06
+    },
+    {
+     "team": "Washington State University",
+     "region": "West",
+     "dashboard_rank": 16,
+     "official_rank": 18,
+     "dashboard_final": 7.767,
+     "official_final": 8.139
+    },
+    {
+     "team": "Brockport State University",
+     "region": "Northeast",
+     "dashboard_rank": 16,
+     "official_rank": 18,
+     "dashboard_final": 7.513,
+     "official_final": 8.04
+    },
+    {
+     "team": "Marian University",
+     "region": "Central",
+     "dashboard_rank": 20,
+     "official_rank": 18,
+     "dashboard_final": 8.257,
+     "official_final": 8.688
+    },
+    {
+     "team": "University of Georgia",
+     "region": "Southeast",
+     "dashboard_rank": 15,
+     "official_rank": 19,
+     "dashboard_final": 8.499,
+     "official_final": 8.018
+    },
+    {
+     "team": "Arizona State University",
+     "region": "West",
+     "dashboard_rank": 18,
+     "official_rank": 19,
+     "dashboard_final": 7.73,
+     "official_final": 8.061
+    },
+    {
+     "team": "Connecticut College",
+     "region": "Northeast",
+     "dashboard_rank": 17,
+     "official_rank": 19,
+     "dashboard_final": 7.505,
+     "official_final": 7.79
+    },
+    {
+     "team": "Illinois State University",
+     "region": "Central",
+     "dashboard_rank": 18,
+     "official_rank": 19,
+     "dashboard_final": 8.419,
+     "official_final": 8.619
+    },
+    {
+     "team": "Wake Forest University",
+     "region": "Southeast",
+     "dashboard_rank": 22,
+     "official_rank": 20,
+     "dashboard_final": 7.308,
+     "official_final": 7.93
+    },
+    {
+     "team": "East Texas Baptist University",
+     "region": "West",
+     "dashboard_rank": 14,
+     "official_rank": 20,
+     "dashboard_final": 8.219,
+     "official_final": 7.84
+    },
+    {
+     "team": "Rensselaer Polytechnic Institute",
+     "region": "Northeast",
+     "dashboard_rank": 19,
+     "official_rank": 20,
+     "dashboard_final": 7.216,
+     "official_final": 7.628
+    },
+    {
+     "team": "University of Missouri",
+     "region": "Central",
+     "dashboard_rank": 17,
+     "official_rank": 20,
+     "dashboard_final": 8.455,
+     "official_final": 8.503
+    },
+    {
+     "team": "University of Southern California",
+     "region": "West",
+     "dashboard_rank": 21,
+     "official_rank": 21,
+     "dashboard_final": 7.248,
+     "official_final": 7.65
+    },
+    {
+     "team": "University of Vermont",
+     "region": "Northeast",
+     "dashboard_rank": 18,
+     "official_rank": 21,
+     "dashboard_final": 7.499,
+     "official_final": 7.443
+    },
+    {
+     "team": "University of Mississippi",
+     "region": "Southeast",
+     "dashboard_rank": 20,
+     "official_rank": 22,
+     "dashboard_final": 7.822,
+     "official_final": 7.277
+    },
+    {
+     "team": "Eastern Washington University",
+     "region": "West",
+     "dashboard_rank": 22,
+     "official_rank": 22,
+     "dashboard_final": 7.103,
+     "official_final": 7.46
+    },
+    {
+     "team": "Quinnipiac University",
+     "region": "Northeast",
+     "dashboard_rank": 21,
+     "official_rank": 22,
+     "dashboard_final": 6.776,
+     "official_final": 6.794
+    },
+    {
+     "team": "DePaul University",
+     "region": "Central",
+     "dashboard_rank": 24,
+     "official_rank": 22,
+     "dashboard_final": 7.459,
+     "official_final": 8.29
+    },
+    {
+     "team": "Colorado State University",
+     "region": "West",
+     "dashboard_rank": 25,
+     "official_rank": 23,
+     "dashboard_final": 6.573,
+     "official_final": 7.404
+    },
+    {
+     "team": "Marist University",
+     "region": "Northeast",
+     "dashboard_rank": 22,
+     "official_rank": 23,
+     "dashboard_final": 6.499,
+     "official_final": 6.59
+    },
+    {
+     "team": "University of Louisville",
+     "region": "Southeast",
+     "dashboard_rank": 26,
+     "official_rank": 24,
+     "dashboard_final": 5.762,
+     "official_final": 6.817
+    },
+    {
+     "team": "Metropolitan State University-Denver",
+     "region": "West",
+     "dashboard_rank": 23,
+     "official_rank": 24,
+     "dashboard_final": 6.957,
+     "official_final": 7.207
+    },
+    {
+     "team": "Southern New Hampshire University",
+     "region": "Northeast",
+     "dashboard_rank": 28,
+     "official_rank": 24,
+     "dashboard_final": 5.619,
+     "official_final": 6.446
+    },
+    {
+     "team": "Minnesota State University-Mankato",
+     "region": "Central",
+     "dashboard_rank": 28,
+     "official_rank": 24,
+     "dashboard_final": 7.079,
+     "official_final": 7.92
+    },
+    {
+     "team": "Denison University",
+     "region": "Southeast",
+     "dashboard_rank": 24,
+     "official_rank": 25,
+     "dashboard_final": 5.968,
+     "official_final": 5.929
+    },
+    {
+     "team": "University of Texas",
+     "region": "West",
+     "dashboard_rank": 24,
+     "official_rank": 25,
+     "dashboard_final": 6.9,
+     "official_final": 7.059
+    },
+    {
+     "team": "Roger Williams University",
+     "region": "Northeast",
+     "dashboard_rank": 26,
+     "official_rank": 25,
+     "dashboard_final": 5.927,
+     "official_final": 6.33
+    },
+    {
+     "team": "University of Nebraska",
+     "region": "Central",
+     "dashboard_rank": 22,
+     "official_rank": 25,
+     "dashboard_final": 7.945,
+     "official_final": 7.863
+    },
+    {
+     "team": "Saint Josephs University",
+     "region": "Southeast",
+     "dashboard_rank": 27,
+     "official_rank": 26,
+     "dashboard_final": 5.638,
+     "official_final": 5.68
+    },
+    {
+     "team": "Texas A&M University",
+     "region": "West",
+     "dashboard_rank": 20,
+     "official_rank": 26,
+     "dashboard_final": 7.424,
+     "official_final": 6.854
+    },
+    {
+     "team": "Montclair State University",
+     "region": "Northeast",
+     "dashboard_rank": 24,
+     "official_rank": 26,
+     "dashboard_final": 6.218,
+     "official_final": 6.16
+    },
+    {
+     "team": "Concordia University of Wisconsin",
+     "region": "Central",
+     "dashboard_rank": 25,
+     "official_rank": 26,
+     "dashboard_final": 7.215,
+     "official_final": 7.591
+    },
+    {
+     "team": "West Virginia University",
+     "region": "Southeast",
+     "dashboard_rank": 28,
+     "official_rank": 27,
+     "dashboard_final": 5.612,
+     "official_final": 5.543
+    },
+    {
+     "team": "Boise State University",
+     "region": "West",
+     "dashboard_rank": 27,
+     "official_rank": 27,
+     "dashboard_final": 6.207,
+     "official_final": 6.62
+    },
+    {
+     "team": "University of Illinois",
+     "region": "Central",
+     "dashboard_rank": 26,
+     "official_rank": 27,
+     "dashboard_final": 7.179,
+     "official_final": 7.58
+    },
+    {
+     "team": "University of Dayton",
+     "region": "Southeast",
+     "dashboard_rank": 30,
+     "official_rank": 28,
+     "dashboard_final": 5.14,
+     "official_final": 5.42
+    },
+    {
+     "team": "California State University-Northridge",
+     "region": "West",
+     "dashboard_rank": 26,
+     "official_rank": 28,
+     "dashboard_final": 6.562,
+     "official_final": 6.44
+    },
+    {
+     "team": "Saint Anselm College",
+     "region": "Northeast",
+     "dashboard_rank": 23,
+     "official_rank": 28,
+     "dashboard_final": 6.262,
+     "official_final": 5.567
+    },
+    {
+     "team": "Saint Norbert College",
+     "region": "Central",
+     "dashboard_rank": 27,
+     "official_rank": 28,
+     "dashboard_final": 7.164,
+     "official_final": 7.55
+    },
+    {
+     "team": "James Madison University",
+     "region": "Southeast",
+     "dashboard_rank": 25,
+     "official_rank": 29,
+     "dashboard_final": 5.844,
+     "official_final": 5.37
+    },
+    {
+     "team": "University of New Mexico",
+     "region": "West",
+     "dashboard_rank": 29,
+     "official_rank": 29,
+     "dashboard_final": 5.709,
+     "official_final": 6.076
+    },
+    {
+     "team": "Marquette University",
+     "region": "Central",
+     "dashboard_rank": 30,
+     "official_rank": 29,
+     "dashboard_final": 6.944,
+     "official_final": 7.266
+    },
+    {
+     "team": "Auburn University",
+     "region": "Southeast",
+     "dashboard_rank": 29,
+     "official_rank": 30,
+     "dashboard_final": 5.353,
+     "official_final": 4.894
+    },
+    {
+     "team": "Montana Tech",
+     "region": "West",
+     "dashboard_rank": 30,
+     "official_rank": 30,
+     "dashboard_final": 5.035,
+     "official_final": 5.44
+    },
+    {
+     "team": "Lewis University",
+     "region": "Central",
+     "dashboard_rank": 31,
+     "official_rank": 30,
+     "dashboard_final": 6.803,
+     "official_final": 7.121
+    },
+    {
+     "team": "Bowling Green State University",
+     "region": "Southeast",
+     "dashboard_rank": 34,
+     "official_rank": 31,
+     "dashboard_final": 4.144,
+     "official_final": 4.49
+    },
+    {
+     "team": "Southern Methodist University",
+     "region": "West",
+     "dashboard_rank": 34,
+     "official_rank": 31,
+     "dashboard_final": 3.88,
+     "official_final": 5.163
+    },
+    {
+     "team": "University of Scranton",
+     "region": "Northeast",
+     "dashboard_rank": 33,
+     "official_rank": 31,
+     "dashboard_final": 4.997,
+     "official_final": 5.39
+    },
+    {
+     "team": "Lake Region State College",
+     "region": "Central",
+     "dashboard_rank": 29,
+     "official_rank": 31,
+     "dashboard_final": 7.064,
+     "official_final": 7.067
+    },
+    {
+     "team": "Georgetown University",
+     "region": "Southeast",
+     "dashboard_rank": null,
+     "official_rank": 32,
+     "dashboard_final": 5.843,
+     "official_final": 4.353
+    },
+    {
+     "team": "Providence College",
+     "region": "Northeast",
+     "dashboard_rank": 34,
+     "official_rank": 32,
+     "dashboard_final": 4.901,
+     "official_final": 5.308
+    },
+    {
+     "team": "Michigan Technological University",
+     "region": "Central",
+     "dashboard_rank": 32,
+     "official_rank": 32,
+     "dashboard_final": 6.237,
+     "official_final": 6.839
+    },
+    {
+     "team": "University of Alabama",
+     "region": "Southeast",
+     "dashboard_rank": 31,
+     "official_rank": 33,
+     "dashboard_final": 5.11,
+     "official_final": 3.99
+    },
+    {
+     "team": "Rider University",
+     "region": "Southeast",
+     "dashboard_rank": 32,
+     "official_rank": 33,
+     "dashboard_final": 4.904,
+     "official_final": 5.087
+    },
+    {
+     "team": "University of Wyoming",
+     "region": "West",
+     "dashboard_rank": 28,
+     "official_rank": 33,
+     "dashboard_final": 6.042,
+     "official_final": 4.21
+    },
+    {
+     "team": "Bethel University",
+     "region": "Central",
+     "dashboard_rank": 33,
+     "official_rank": 33,
+     "dashboard_final": 6.182,
+     "official_final": 6.63
+    },
+    {
+     "team": "Misericordia University",
+     "region": "Southeast",
+     "dashboard_rank": 36,
+     "official_rank": 34,
+     "dashboard_final": 3.292,
+     "official_final": 3.97
+    },
+    {
+     "team": "University of Texas-San Antonio",
+     "region": "West",
+     "dashboard_rank": 31,
+     "official_rank": 34,
+     "dashboard_final": 4.912,
+     "official_final": 4.149
+    },
+    {
+     "team": "Clarkson University",
+     "region": "Northeast",
+     "dashboard_rank": 32,
+     "official_rank": 34,
+     "dashboard_final": 5.024,
+     "official_final": 5.039
+    },
+    {
+     "team": "George Mason University",
+     "region": "Southeast",
+     "dashboard_rank": 33,
+     "official_rank": 35,
+     "dashboard_final": 4.774,
+     "official_final": 3.65
+    },
+    {
+     "team": "University of North Texas",
+     "region": "West",
+     "dashboard_rank": 33,
+     "official_rank": 35,
+     "dashboard_final": 4.263,
+     "official_final": 4.07
+    },
+    {
+     "team": "Aurora University",
+     "region": "Central",
+     "dashboard_rank": 37,
+     "official_rank": 35,
+     "dashboard_final": 5.323,
+     "official_final": 5.796
+    },
+    {
+     "team": "University of Richmond",
+     "region": "Southeast",
+     "dashboard_rank": 39,
+     "official_rank": 36,
+     "dashboard_final": 2.483,
+     "official_final": 3.544
+    },
+    {
+     "team": "San Jose State University",
+     "region": "West",
+     "dashboard_rank": 36,
+     "official_rank": 36,
+     "dashboard_final": 3.452,
+     "official_final": 3.78
+    },
+    {
+     "team": "Bryant University",
+     "region": "Northeast",
+     "dashboard_rank": 31,
+     "official_rank": 36,
+     "dashboard_final": 5.101,
+     "official_final": 4.559
+    },
+    {
+     "team": "Davenport University",
+     "region": "Central",
+     "dashboard_rank": 36,
+     "official_rank": 36,
+     "dashboard_final": 5.357,
+     "official_final": 5.77
+    },
+    {
+     "team": "Georgia Tech",
+     "region": "Southeast",
+     "dashboard_rank": 41,
+     "official_rank": 37,
+     "dashboard_final": 1.569,
+     "official_final": 3.413
+    },
+    {
+     "team": "Texas State University",
+     "region": "West",
+     "dashboard_rank": 35,
+     "official_rank": 37,
+     "dashboard_final": 3.481,
+     "official_final": 3.66
+    },
+    {
+     "team": "University of Massachusetts-Lowell",
+     "region": "Northeast",
+     "dashboard_rank": 39,
+     "official_rank": 37,
+     "dashboard_final": 3.665,
+     "official_final": 4.557
+    },
+    {
+     "team": "University of Wisconsin-LaCrosse",
+     "region": "Central",
+     "dashboard_rank": null,
+     "official_rank": 37,
+     "dashboard_final": 2.823,
+     "official_final": 5.53
+    },
+    {
+     "team": "University of North Carolina-Charlotte",
+     "region": "Southeast",
+     "dashboard_rank": null,
+     "official_rank": 38,
+     "dashboard_final": 2.715,
+     "official_final": 3.05
+    },
+    {
+     "team": "University of Houston",
+     "region": "West",
+     "dashboard_rank": null,
+     "official_rank": 38,
+     "dashboard_final": 3.392,
+     "official_final": 2.71
+    },
+    {
+     "team": "Central Connecticut State University",
+     "region": "Northeast",
+     "dashboard_rank": 37,
+     "official_rank": 38,
+     "dashboard_final": 3.944,
+     "official_final": 4.26
+    },
+    {
+     "team": "Waldorf University",
+     "region": "Central",
+     "dashboard_rank": 35,
+     "official_rank": 38,
+     "dashboard_final": 5.642,
+     "official_final": 5.353
+    },
+    {
+     "team": "Kutztown University",
+     "region": "Southeast",
+     "dashboard_rank": 38,
+     "official_rank": 39,
+     "dashboard_final": 2.517,
+     "official_final": 2.993
+    },
+    {
+     "team": "Utah Valley University",
+     "region": "West",
+     "dashboard_rank": 39,
+     "official_rank": 39,
+     "dashboard_final": 0.735,
+     "official_final": 1.32
+    },
+    {
+     "team": "Bridgewater State University",
+     "region": "Northeast",
+     "dashboard_rank": 38,
+     "official_rank": 39,
+     "dashboard_final": 3.791,
+     "official_final": 4.218
+    },
+    {
+     "team": "Milwaukee School of Engineering",
+     "region": "Central",
+     "dashboard_rank": 38,
+     "official_rank": 39,
+     "dashboard_final": 4.811,
+     "official_final": 5.02
+    },
+    {
+     "team": "University of Virginia",
+     "region": "Southeast",
+     "dashboard_rank": 37,
+     "official_rank": 40,
+     "dashboard_final": 3.209,
+     "official_final": 2.786
+    },
+    {
+     "team": "Stockton University",
+     "region": "Northeast",
+     "dashboard_rank": 36,
+     "official_rank": 40,
+     "dashboard_final": 3.967,
+     "official_final": 4.023
+    },
+    {
+     "team": "University of Wisconsin-Oshkosh",
+     "region": "Central",
+     "dashboard_rank": 39,
+     "official_rank": 40,
+     "dashboard_final": 4.703,
+     "official_final": 4.946
+    },
+    {
+     "team": "Baylor University",
+     "region": "West",
+     "dashboard_rank": null,
+     "official_rank": 40,
+     "dashboard_final": 0,
+     "official_final": 0.9
+    },
+    {
+     "team": "Louisiana State University",
+     "region": "Southeast",
+     "dashboard_rank": 35,
+     "official_rank": 41,
+     "dashboard_final": 3.32,
+     "official_final": 2.75
+    },
+    {
+     "team": "University of Idaho",
+     "region": "West",
+     "dashboard_rank": 40,
+     "official_rank": 41,
+     "dashboard_final": -0.587,
+     "official_final": -0.22
+    },
+    {
+     "team": "Westfield State University",
+     "region": "Northeast",
+     "dashboard_rank": 40,
+     "official_rank": 41,
+     "dashboard_final": 3.226,
+     "official_final": 3.279
+    },
+    {
+     "team": "University of North Dakota",
+     "region": "Central",
+     "dashboard_rank": 40,
+     "official_rank": 41,
+     "dashboard_final": 4.441,
+     "official_final": 4.131
+    },
+    {
+     "team": "Elon University",
+     "region": "Southeast",
+     "dashboard_rank": 40,
+     "official_rank": 42,
+     "dashboard_final": 1.642,
+     "official_final": 1.809
+    },
+    {
+     "team": "Gonzaga University",
+     "region": "West",
+     "dashboard_rank": 37,
+     "official_rank": 42,
+     "dashboard_final": 2.399,
+     "official_final": -1.0
+    },
+    {
+     "team": "Gustavus Adolphus College",
+     "region": "Central",
+     "dashboard_rank": null,
+     "official_rank": 42,
+     "dashboard_final": 3.778,
+     "official_final": 3.8
+    },
+    {
+     "team": "College of The Holy Cross",
+     "region": "Northeast",
+     "dashboard_rank": null,
+     "official_rank": 42,
+     "dashboard_final": 0,
+     "official_final": 3.15
+    },
+    {
+     "team": "George Washington University",
+     "region": "Southeast",
+     "dashboard_rank": null,
+     "official_rank": 44,
+     "dashboard_final": -5.033,
+     "official_final": 0.553
+    },
+    {
+     "team": "University of Pennsylvania",
+     "region": "Northeast",
+     "dashboard_rank": 41,
+     "official_rank": 44,
+     "dashboard_final": 1.843,
+     "official_final": 2.009
+    },
+    {
+     "team": "Saint John's University",
+     "region": "Central",
+     "dashboard_rank": null,
+     "official_rank": 44,
+     "dashboard_final": 3.679,
+     "official_final": 3.697
+    },
+    {
+     "team": "Alvernia University",
+     "region": "Southeast",
+     "dashboard_rank": 42,
+     "official_rank": 45,
+     "dashboard_final": 0.613,
+     "official_final": 0.01
+    },
+    {
+     "team": "Lehigh University",
+     "region": "Northeast",
+     "dashboard_rank": 42,
+     "official_rank": 45,
+     "dashboard_final": 1.826,
+     "official_final": 1.909
+    },
+    {
+     "team": "Roosevelt University",
+     "region": "Central",
+     "dashboard_rank": 45,
+     "official_rank": 45,
+     "dashboard_final": 3.265,
+     "official_final": 3.593
+    },
+    {
+     "team": "Princeton University",
+     "region": "Southeast",
+     "dashboard_rank": null,
+     "official_rank": 46,
+     "dashboard_final": -6.612,
+     "official_final": -4.81
+    },
+    {
+     "team": "Norwich University",
+     "region": "Northeast",
+     "dashboard_rank": 43,
+     "official_rank": 46,
+     "dashboard_final": 1.059,
+     "official_final": 1.77
+    },
+    {
+     "team": "Indiana Tech",
+     "region": "Central",
+     "dashboard_rank": 41,
+     "official_rank": 46,
+     "dashboard_final": 4.063,
+     "official_final": 3.52
+    },
+    {
+     "team": "Drexel University",
+     "region": "Northeast",
+     "dashboard_rank": null,
+     "official_rank": 47,
+     "dashboard_final": 0.614,
+     "official_final": 1.2
+    },
+    {
+     "team": "University of Wisconsin-Superior",
+     "region": "Central",
+     "dashboard_rank": 44,
+     "official_rank": 47,
+     "dashboard_final": 3.506,
+     "official_final": 3.52
+    },
+    {
+     "team": "Southern Illinois University-Edwardsville",
+     "region": "Central",
+     "dashboard_rank": 42,
+     "official_rank": 48,
+     "dashboard_final": 3.739,
+     "official_final": 3.417
+    },
+    {
+     "team": "Cornell University",
+     "region": "Northeast",
+     "dashboard_rank": null,
+     "official_rank": 48,
+     "dashboard_final": 0,
+     "official_final": 0.62
+    },
+    {
+     "team": "Union College",
+     "region": "Northeast",
+     "dashboard_rank": null,
+     "official_rank": 49,
+     "dashboard_final": -1.927,
+     "official_final": -1.88
+    },
+    {
+     "team": "University of Minnesota-Duluth",
+     "region": "Central",
+     "dashboard_rank": 50,
+     "official_rank": 49,
+     "dashboard_final": 0.967,
+     "official_final": 3.02
+    },
+    {
+     "team": "Northern Michigan University",
+     "region": "Central",
+     "dashboard_rank": 48,
+     "official_rank": 50,
+     "dashboard_final": 2.041,
+     "official_final": 2.873
+    },
+    {
+     "team": "University of Wisconsin-Milwaukee",
+     "region": "Central",
+     "dashboard_rank": 46,
+     "official_rank": 51,
+     "dashboard_final": 3.161,
+     "official_final": 2.81
+    },
+    {
+     "team": "Lewis & Clark Community College",
+     "region": "Central",
+     "dashboard_rank": 47,
+     "official_rank": 52,
+     "dashboard_final": 2.27,
+     "official_final": 2.783
+    },
+    {
+     "team": "Creighton University",
+     "region": "Central",
+     "dashboard_rank": 49,
+     "official_rank": 53,
+     "dashboard_final": 1.963,
+     "official_final": 2.14
+    },
+    {
+     "team": "Minnesota State University-Moorhead",
+     "region": "Central",
+     "dashboard_rank": 51,
+     "official_rank": 54,
+     "dashboard_final": -0.008,
+     "official_final": -1.21
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Oklahoma State",
+   "status": "PASS",
+   "summary": "official #1 West, Final 14.27 | ours #1, Final 14.226",
+   "details": [
+    {
+     "official": {
+      "rank": 1,
+      "W": 7,
+      "L": 1,
+      "OTL": 0,
+      "GmPerf": 3.7,
+      "Sched": 9.8,
+      "Total": 13.57,
+      "AWP": 0.7,
+      "Penalty": 0.0,
+      "Final": 14.27
+     },
+     "ours": {
+      "rank": 1,
+      "W": 7,
+      "L": 1,
+      "OTL": 0,
+      "GmPerf": 3.75,
+      "Sched": 9.78,
+      "Total": 13.526,
+      "AWP": 0.7,
+      "Penalty": 0.0,
+      "Final": 14.226
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -457,7 +457,7 @@ pre.formula { background: var(--surface-2); border: 1px solid var(--line); borde
   <!-- Method -->
   <section class="tab" id="method" role="tabpanel" aria-labelledby="t-method" hidden>
     <div class="grid-2">
-      <div class="panel prose">
+      <div class="panel prose" style="align-self:start">
         <h2>How ACHA ranks M2</h2>
         <p>Rebuilt from ACHA's own published ranking spreadsheets and raw-data sheets (2024-25 and 2025-26), then checked against all nine 2025-26 releases.</p>
 <pre class="formula">Game GD    = goals for − goals against, capped at ±7
@@ -468,6 +468,8 @@ OT adj     = 0.5 × OT losses ÷ games played
 AWP        = 0.8 × W ÷ (W + L)
 Final      = Rating + OT adj + AWP − penalty
 Ranked by Final within each region</pre>
+        <h3>Anchored to ACHA's latest release</h3>
+        <p>ACHA computes from its own score reports, and those don't match the public HockeyTech feed exactly: some games never get finalized there, some are entered twice, and some arrive late. So once ACHA publishes a ranking, this page takes every team's record, GP and ratings through that ranking's cutoff straight from ACHA's raw-data file. Only games played after the cutoff come from the feed. Changes in opponents' ratings still flow through each team's schedule. Tested on every pair of official releases (2025-26 and 2026-27), this places about 62 of the 80 published top-20 spots exactly, against 46 when rebuilding from the feed alone.</p>
         <h3>Rules from the 2026-27 ACHA Manual</h3>
         <ul>
           <li>Ranked by computer by region, using strength of schedule, win-loss percentage and goal differential (Part Five, Art. IV §1).</li>
@@ -481,16 +483,16 @@ Ranked by Final within each region</pre>
         </ul>
         <h3>What this can't see</h3>
         <ul>
-          <li>Scores that teams have not entered yet. ACHA's own data has the same gap until the Monday reporting deadline.</li>
+          <li>Scores that teams have not entered yet. Games before the anchor cutoff are already in ACHA's numbers. Later games appear once they are final in the feed.</li>
           <li>Penalties for ineligible players and good-standing decisions, until ACHA announces them.</li>
           <li>Ranking Committee decisions, which are final.</li>
         </ul>
       </div>
       <div style="display:grid;gap:18px;align-content:start">
         <div class="panel">
-          <div class="panel-head"><h3>Backtest vs official 2025-26</h3></div>
+          <div class="panel-head"><h3>Backtest vs official releases</h3></div>
           <div class="tablewrap"><table id="bt-table"></table></div>
-          <p class="muted" style="font-size:.82rem;margin-top:8px">Rating error = average gap between our rating and ACHA's. Most of it comes from scores that differ between the public feed and ACHA's file, not from the formula. "Top 2" counts how many of the eight automatic Nationals bids we placed correctly.</p>
+          <p class="muted" style="font-size:.82rem;margin-top:8px">Each row starts from the earlier official release, adds the feed's games up to the next one, and compares with what ACHA then published. Rating error = average gap between our rating and ACHA's. Exact top 20 = published regional spots (4 × 20) we placed in exactly the right position. With the formula confirmed, nearly all the remaining error comes from games that differ between the feed and ACHA's file.</p>
         </div>
         <div class="panel">
           <div class="panel-head"><h3>Data in this snapshot</h3></div>
@@ -508,10 +510,11 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const REGIONS = ["West", "Central", "Northeast", "Southeast"];
 let MODEL = null; // win-probability model settings from the snapshot (engine/xdiv.py FITTED)
-const BACKTEST = [ // scripts/backtest.py, 2025-26
-  ["R1", "Nov 9", 0.237, "8/8", "62/64"], ["R2", "Nov 16", 0.189, "6/8", "47/48"], ["R3", "Nov 24", 0.169, "8/8", "63/64"],
-  ["R4", "Dec 7", 0.181, "8/8", "62/64"], ["R5", "Dec 14", 0.178, "8/8", "62/64"], ["R6", "Jan 18", 0.161, "8/8", "62/64"],
-  ["R7", "Jan 25", 0.155, "8/8", "62/64"], ["R8", "Feb 1", 0.115, "8/8", "63/64"], ["Final", "Feb 8", 0.101, "8/8", "63/64"]];
+const BACKTEST = [ // scripts/backtest_anchor.py (2026-11-29): predict release B from release A + feed games since
+  // [pair, feed-only rating error, anchored rating error, feed-only exact top-20, anchored exact top-20]
+  ["25-26 R1→R2", 0.191, 0.139, 30, 42], ["25-26 R2→R3", 0.157, 0.105, 55, 67], ["25-26 R3→R4", 0.167, 0.069, 49, 67],
+  ["25-26 R4→R5", 0.163, 0.061, 48, 73], ["25-26 R5→R6", 0.141, 0.047, 36, 62], ["25-26 R6→R7", 0.132, 0.045, 51, 63],
+  ["25-26 R7→R8", 0.115, 0.047, 53, 64], ["25-26 R8→R9", 0.101, 0.098, 55, 50], ["26-27 R1→R2", 0.331, 0.155, 37, 69]];
 
 let S, FOCUS, REG = {}, CUR = {}, PEN = {}, NGS = [], BYREG = {};
 const state = { tab: "osu", region: "West", wiRegion: "West", pjRegion: "West", wiTeam: null, wi: {}, proj: null };
@@ -541,7 +544,7 @@ function init(snap) {
   STR = { s: S.strengths.s, sd: S.strengths.sd };
   BYREG = CUR.byRegion;
   const g = new Date(S.generated_at);
-  $("#stamp").textContent = `Scores through ${S.last_game_date ? dstr(S.last_game_date) : "–"} · updated ${g.toLocaleDateString("en-US", { month: "short", day: "numeric" })} ${g.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`;
+  $("#stamp").textContent = (S.anchor ? `ACHA ${S.anchor.label} (thru ${dstr(S.anchor.through)}) + scores since · ` : "") + `Scores through ${S.last_game_date ? dstr(S.last_game_date) : "–"} · updated ${g.toLocaleDateString("en-US", { month: "short", day: "numeric" })} ${g.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" })}`;
   $("#boot").hidden = true;
   state.wiTeam = state.wiTeam && REG[state.wiTeam] ? state.wiTeam : FOCUS;
   buildSeg("#reg-seg", "region", renderRankings);
@@ -554,7 +557,8 @@ function init(snap) {
 }
 
 function compute(games, opts) {
-  const teams = M2Engine.solve(games, opts);
+  // anchored on ACHA's latest official release when the snapshot carries one (engine.py _solve_anchored)
+  const teams = M2Engine.solve(games, Object.assign({ anchor: S.anchor || null }, opts));
   const byRegion = M2Engine.rank(teams, REG, PEN, NGS);
   return { teams, byRegion };
 }
@@ -1003,7 +1007,7 @@ function hypotheticalGames() {
     const s = state.wi[g.id]; if (!s || s.hg == null || s.ag == null) continue;
     let hg = s.hg, ag = s.ag, ot = false;
     if (hg === ag) { ot = true; if (s.otWinner === "away") ag++; else hg++; }  // shootout winner credited one goal
-    extra.push({ id: g.id, home: g.home, away: g.away, hg, ag, ot, so: false, tie: false });
+    extra.push({ id: g.id, date: g.date, home: g.home, away: g.away, hg, ag, ot, so: false, tie: false });
   }
   return extra;
 }
@@ -1044,7 +1048,7 @@ function runProjection() {
         const m = (s[g.home] ?? 7) - (s[g.away] ?? 7) + MODEL.home_edge + MODEL.game_sd * randn();
         let d = Math.round(m), ot = false;
         if (d === 0) { ot = true; d = Math.random() < 0.5 ? 1 : -1; }
-        games.push({ home: g.home, away: g.away, hg: d > 0 ? d : 0, ag: d < 0 ? -d : 0, ot, so: false, tie: false });
+        games.push({ date: g.date, home: g.home, away: g.away, hg: d > 0 ? d : 0, ag: d < 0 ? -d : 0, ot, so: false, tie: false });
       }
       const res = compute(games, { tol: 1e-6, init });
       for (const reg in res.byRegion) for (const r of res.byRegion[reg]) {
@@ -1087,14 +1091,16 @@ function renderProjOSU() {
 
 // ---------- Method tab ----------
 function renderMethod() {
-  $("#bt-table").innerHTML = `<thead><tr><th>Ranking</th><th>Games thru</th><th class="n">Rating error</th><th class="n">Top 2</th><th class="n">Top 16</th></tr></thead><tbody>` +
-    BACKTEST.map((b) => `<tr><td>${b[0]}</td><td class="num">${b[1]}</td><td class="n">${b[2].toFixed(3)}</td><td class="n">${b[3]}</td><td class="n">${b[4]}</td></tr>`).join("") + `</tbody>`;
+  $("#bt-table").innerHTML = `<thead><tr><th>Releases</th><th class="n">Rating error<br>feed → anchored</th><th class="n">Exact top 20 of 80<br>feed → anchored</th></tr></thead><tbody>` +
+    BACKTEST.map((b) => `<tr><td>${b[0]}</td><td class="n">${b[1].toFixed(3)} → <b>${b[2].toFixed(3)}</b></td><td class="n">${b[3]} → <b>${b[4]}</b></td></tr>`).join("") + `</tbody>`;
   const c = S.counts, u = S.upcoming.filter((g) => g.state === "unreported").length;
   const rows = [["Snapshot built", new Date(S.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short" })],
     ["Latest score", S.last_game_date ? dstr(S.last_game_date) : "–"], ["M2 vs M2 games counted", c.m2_games_counted],
     ["Remaining M2 games through Feb 14", c.m2_games_upcoming - u], ["Past games with no score yet", u],
     ["Forfeits (excluded)", S.forfeits.length], ["Schedule groups (1 = fully linked)", c.groups], ["Teams", c.teams],
     ["Source", "ACHA LeagueStat feed (HockeyTech)"]];
+  if (S.anchor) rows.splice(1, 0, ["Anchored to", `ACHA ${S.anchor.label}, games through ${dstr(S.anchor.through)} (${Object.keys(S.anchor.teams).length} teams)`],
+    ["Feed games after the anchor", S.games.filter((g) => g.date > S.anchor.through).length]);
   if (S.overrides_notes.length) rows.push(["Manual corrections", S.overrides_notes.join("; ")]);
   $("#data-table").innerHTML = `<tbody>` + rows.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n" style="white-space:normal">${esc(v)}</td></tr>`).join("") + `</tbody>`;
 }

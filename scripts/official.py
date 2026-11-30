@@ -1,15 +1,20 @@
-"""Parse ACHA official M2 raw-data PDFs and map their team names to HockeyTech feed names."""
+"""Parse ACHA official M2 releases, map their team names to ours, and load the dashboard anchor."""
 from __future__ import annotations
 
 import difflib
+import json
+import os
 import re
 
 import pypdf
 
 REGIONS = ("Northeast", "Southeast", "Central", "West")
+# 2025-26: "  2,Niagara University____ 23  1  0  2  0,   3.9,   7.5,   0.00 11.37, 12.33 ,  N"
+# 2026-27: "  2,Bentley University____,  9,  2,  0  0  0,   2.4,   9.1,   0.00, 11.45, 12.04 ,  N"
+#          (extra commas, "*" rank for teams not in good standing, underscores sometimes split by a space)
 ROW = re.compile(
-    r"^\s*(-|\d+)\s*,(.+?)_+\s*(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+),\s*(-?\s*[\d.]+),\s*(-?\s*[\d.]+),"
-    r"\s*(-?[\d.]+)\s+(-?[\d.]+),")
+    r"^\s*(-|\*|\d+)\s*,(.+?)_[_ ]*,?\s*(\d+)\s*,?\s*(\d+)\s*,?\s*(\d+)\s+(\d+)\s+(\d+),\s*(-?\s*[\d.]+),\s*(-?\s*[\d.]+),"
+    r"\s*(-?\s*[\d.]+)\s*,?\s*(-?\s*[\d.]+)\s*,")
 
 # Official-name -> feed-name exceptions that fuzzy matching gets wrong.
 MANUAL_ALIASES: dict[str, str] = {
@@ -18,8 +23,26 @@ MANUAL_ALIASES: dict[str, str] = {
 }
 
 
+def raw_text(path: str) -> str:
+    """Text of an ACHA raw-data file: PDF, or DOCX (2026-27 R1 was posted as Word), one line per row."""
+    if path.lower().endswith(".docx"):
+        import html
+        import zipfile
+        xml = zipfile.ZipFile(path).read("word/document.xml").decode("utf-8")
+        paras = re.findall(r"<w:p[ >].*?</w:p>", xml, flags=re.S)
+        lines = []
+        for p in paras:
+            s = "".join(re.findall(r"<w:t(?: [^>]*)?>(.*?)</w:t>", p, flags=re.S))
+            while html.unescape(s) != s:  # ACHA's docx double-escapes: "Texas A&amp;amp;M"
+                s = html.unescape(s)
+            lines.append(s)
+        return "\n".join(lines)
+    return "\n".join(p.extract_text() for p in pypdf.PdfReader(path).pages)
+
+
 def parse_raw_pdf(path: str) -> dict[str, dict]:
-    text = "\n".join(p.extract_text() for p in pypdf.PdfReader(path).pages)
+    """Raw-data file (PDF or DOCX) -> {official name: {region, rank, W, L, T, OTW, OTL, GmPerf, Sched, OTAdj, Total}}."""
+    text = raw_text(path)
     rows, region = {}, None
     for line in text.splitlines():
         s = line.strip()
@@ -31,7 +54,7 @@ def parse_raw_pdf(path: str) -> dict[str, dict]:
             continue
         g = m.groups()
         num = lambda x: float(x.replace(" ", ""))
-        rows[re.sub(r"[\s,_\\]+$", "", g[1])] = dict(region=region, rank=None if g[0] == "-" else int(g[0]),
+        rows[re.sub(r"[\s,_\\]+$", "", g[1])] = dict(region=region, rank=None if g[0] in "-*" else int(g[0]),
                                   W=int(g[2]), L=int(g[3]), T=int(g[4]), OTW=int(g[5]), OTL=int(g[6]),
                                   GmPerf=num(g[7]), Sched=num(g[8]), OTAdj=num(g[9]), Total=num(g[10]))
     return rows
@@ -79,3 +102,112 @@ def parse_m1_computer(path: str) -> dict[str, dict]:
                                                 avg=float(m.group(5)), league=m.group(6).strip(),
                                                 last=None if m.group(7) == "NR" else int(m.group(7)))
     return rows
+
+
+# ----------------------------------------------------------------------------- strict name matching
+EXPAND = {"univ": ["university"], "wisc": ["wisconsin"], "mass": ["massachusetts"], "nc": ["north", "carolina"],
+          "unc": ["north", "carolina"], "csu": ["california", "state"], "cal": ["california"], "st": ["saint"],
+          "ucla": ["california", "los", "angeles"], "uc": ["california"], "tech": ["technological"], "mt": ["mount"],
+          "msu": ["metropolitan", "state"], "suny": ["suny"], "u": []}
+STOP = {"university", "of", "the", "college", "at", "and", "in"}
+
+
+def core(name: str) -> list[str]:
+    s = name.lower().replace("&;", "&").replace("&amp;", "&").replace("&", " and ").replace("'", "").replace("\u2019", "").replace(".", " ")
+    s = re.sub(r"\(.*?\)", " ", s).replace("-", " ").replace(",", " ")
+    out = []
+    for t in s.split():
+        out += EXPAND.get(t, [t])
+    return [t for t in out if t not in STOP]
+
+
+def tok_eq(a: str, b: str) -> bool:
+    return a == b or (min(len(a), len(b)) >= 4 and (a.startswith(b) or b.startswith(a))) or \
+        (min(len(a), len(b)) >= 5 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.8)
+
+
+def covered(xs: list[str], ys: list[str]) -> bool:
+    return all(any(tok_eq(x, y) for y in ys) for x in xs)
+
+
+ALIASES = {"Dakota College": "Dakota College-Bottineau"}  # official -> feed, where word rules can't decide
+
+
+def match_strict(official: list[str], feed: list[str]) -> dict[str, str]:
+    """One-to-one official -> feed mapping. Exact core-token match beats a fuzzy token bijection, which beats a
+    unique subset ('Dakota College' -> 'Dakota College-Bottineau'). Distinctive words must agree, so
+    'Saint Cloud State' never maps to 'Colorado State'."""
+    fc = {f: core(f) for f in feed}
+    # identical names first: core() drops "university"/"college", so "Boston College" and "Boston University"
+    # share the core ["boston"] and would otherwise pair up in whatever order the lists come in
+    cands = [(5, o, o) for o in official if o in fc]
+    cands += [(4, o, ALIASES[o]) for o in official if ALIASES.get(o) in feed]
+    for o in official:
+        oc = core(o)
+        if not oc:
+            continue
+        subs = []
+        for f, c in fc.items():
+            if f == o:
+                continue
+            if sorted(oc) == sorted(c):
+                cands.append((3, o, f))
+            elif covered(oc, c) and covered(c, oc):
+                cands.append((2, o, f))
+            elif covered(oc, c) or covered(c, oc):
+                subs.append(f)
+        if len(subs) == 1:
+            cands.append((1, o, subs[0]))
+    cands.sort(key=lambda x: -x[0])
+    out, used = {}, set()
+    for sc, o, f in cands:
+        if o in out or f in used:
+            continue
+        # a subset/fuzzy match is ambiguous if the same official name has another candidate at that score
+        if sc < 4 and sum(1 for s2, o2, f2 in cands if o2 == o and s2 == sc and f2 not in used) > 1:
+            continue
+        out[o] = f
+        used.add(f)
+    return out
+
+
+
+
+# ----------------------------------------------------------------------------- release registry
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def releases(season: str) -> list[dict]:
+    """data/official/<season>/manifest.json releases, oldest first: [{label, thru, raw, full, ...}]."""
+    p = os.path.join(ROOT, "data/official", season, "manifest.json")
+    if not os.path.exists(p):
+        return []
+    with open(p) as f:
+        return sorted(json.load(f).get("releases", []), key=lambda r: r["thru"])
+
+
+RELEASES = {s: [(r["label"], r["thru"]) for r in releases(s)]
+            for s in sorted(os.listdir(os.path.join(ROOT, "data/official"))) if releases(s)}
+
+
+def raw_file(season: str, label: str) -> str:
+    r = next(x for x in releases(season) if x["label"] == label)
+    return os.path.join(ROOT, "data/official", season, r["raw"])
+
+
+def map_official(rows: dict[str, dict], names: list[str]) -> dict[str, dict]:
+    """{official name: row} -> {our name: row}, dropping names that do not map one-to-one."""
+    nm = match_strict(list(rows), list(names))
+    return {nm[o]: r for o, r in rows.items() if o in nm}
+
+
+def load_anchor(season: str, through: str, names: list[str]) -> dict | None:
+    """Anchor for solve(): the latest official release whose cutoff is on or before `through`."""
+    from engine.engine import anchor_from_official
+    rel = [r for r in releases(season) if r["thru"] <= through]
+    if not rel:
+        return None
+    r = rel[-1]
+    a = anchor_from_official(map_official(parse_raw_pdf(raw_file(season, r["label"])), names), r["label"], r["thru"])
+    a.update(posted=r.get("posted"), source=r.get("source"))
+    return a

@@ -13,6 +13,16 @@ Formula, validated against the official 2025-26 ACHA raw-data and full-ranking f
     FinalRating = RawRating + AWP - Penalty
 Ranked by FinalRating within region. Forfeits are excluded from the math (ACHA Manual Part Five
 Art. IV Sec. 5 applies the penalty post-calculation instead). League-playoff OT games count as ties (Sec. 3C).
+
+Anchored mode (solve(..., anchor=...)), the dashboard default once ACHA has published a release:
+ACHA compiles from its own score reports, which differ from HockeyTech (stuck games, duplicates, late
+entries). So each team's games through the release cutoff are taken from the official raw data, and
+HockeyTech supplies only the games after it:
+    n_i T_i = n_A*T_A  +  c_i * sum_{our games <= cutoff} (T_opp - T_A_opp)  +  GD_new + sum_{new games} T_opp
+    c_i     = n_A / (our games <= cutoff against anchored teams)
+T_A is the official Total - OTAdj. Our pre-cutoff opponent list only carries *changes* in the opponents'
+ratings, scaled to ACHA's game count, so at the cutoff the solution is the official release.
+Backtest (scripts/backtest_anchor.py): exact top-20 positions 46 -> 62 of 80 per release.
 """
 from __future__ import annotations
 
@@ -24,7 +34,7 @@ CAP = 7
 START = 7.0
 OT_ADJ = 0.5
 AWP_WEIGHT = 0.8
-MIN_GP_RANKED = 3
+MIN_GP_RANKED = 1  # 2026-27 official full rankings rank 0-1 and 1-1 teams (UCLA 1-1 was #17 West in R1)
 PENALTY_PER_FORFEIT = 0.25
 
 FINAL_STATUSES = ("Final", "Final OT", "Final OT2", "Final SO", "Unofficial Final")
@@ -71,6 +81,7 @@ class TeamRating:
     region: str | None = None
     rank: int | None = None
     status: str = "ranked"  # ranked | min_games | not_good_standing
+    anchored: bool = False  # games through the anchor cutoff come from the official release
     opponents: list = field(default_factory=list)
 
 
@@ -139,9 +150,12 @@ def games_from_feed(schedule: list[dict], cutoff: str, overrides: dict | None = 
 
 
 def solve(games: list[Game], cap: int = CAP, start: float = START, tol: float = 1e-10,
-          max_iter: int = 100000) -> dict[str, TeamRating]:
+          max_iter: int = 100000, anchor: dict | None = None) -> dict[str, TeamRating]:
     """Compute ratings. Damped Jacobi iteration: same fixed point and same GP-weighted mean
-    as the plain recursion, but it also converges on bipartite (early-season) schedules."""
+    as the plain recursion, but it also converges on bipartite (early-season) schedules.
+    anchor: {"through": date, "teams": {team: {gp, w, l, t, otw, otl, gd, ta}}} (see anchor_from_official)."""
+    if anchor and anchor.get("teams"):
+        return _solve_anchored(games, anchor, cap, start, tol, max_iter)
     teams: dict[str, TeamRating] = {}
     gd_sum = defaultdict(float)
     for g in games:
@@ -179,6 +193,96 @@ def solve(games: list[Game], cap: int = CAP, start: float = START, tol: float = 
         r.total = R[t]
         r.sched = sum(R[o] for o in r.opponents) / r.gp
         r.otadj = OT_ADJ * r.otl / r.gp
+        r.raw = r.total + r.otadj
+        r.awp = AWP_WEIGHT * r.w / (r.w + r.l) if (r.w + r.l) else 0.0
+    return teams
+
+
+def anchor_from_official(rows: dict[str, dict], label: str, through: str) -> dict:
+    """Official raw-data rows already keyed by our team names -> the anchor solve() takes.
+    ta = Total - OTAdj (what opponents' Sched averages); gd = GmPerf * GP (rounded to 0.1 per game by ACHA)."""
+    teams = {}
+    for t, r in rows.items():
+        gp = r["W"] + r["L"] + r["T"]
+        if gp == 0:
+            continue
+        teams[t] = dict(gp=gp, w=r["W"], l=r["L"], t=r["T"], otw=r["OTW"], otl=r["OTL"],
+                        gd=round(r["GmPerf"] * gp, 4), ta=round(r["Total"] - r["OTAdj"], 4))
+    return dict(label=label, through=through, teams=teams)
+
+
+def _solve_anchored(games: list[Game], anchor: dict, cap: int, start: float, tol: float,
+                    max_iter: int) -> dict[str, TeamRating]:
+    A, cut = anchor["teams"], anchor["through"]
+    teams: dict[str, TeamRating] = {}
+    pre, post = defaultdict(list), defaultdict(list)  # opponent lists
+    gd_post, gd_all = defaultdict(float), defaultdict(float)
+    rec = defaultdict(lambda: [0, 0, 0, 0, 0])  # post-cutoff W L T OTW OTL (all games for unanchored teams)
+    for t in A:
+        teams[t] = TeamRating(t, anchored=True)
+    for g in games:
+        d = g.gd_home(cap)
+        is_post = g.date > cut
+        for me, opp, dd, gf, ga in ((g.home, g.away, d, g.hg, g.ag), (g.away, g.home, -d, g.ag, g.hg)):
+            r = teams.setdefault(me, TeamRating(me))
+            r.gf += gf
+            r.ga += ga
+            r.opponents.append(opp)
+            gd_all[me] += dd
+            if is_post:
+                post[me].append(opp)
+                gd_post[me] += dd
+            else:
+                pre[me].append(opp)
+            if is_post or me not in A:
+                x = rec[me]
+                if g.tie or dd == 0:
+                    x[2] += 1
+                elif dd > 0:
+                    x[0] += 1
+                    x[3] += g.ot
+                else:
+                    x[1] += 1
+                    x[4] += g.ot
+    names = sorted(teams)
+    # per-team linear update: R_i <- (const_i + c_i * sum(pre R) + sum(post R)) / n_i
+    rows = {}
+    for t in names:
+        if t in A:
+            a = A[t]
+            pa = [o for o in pre[t] if o in A]
+            c = a["gp"] / len(pa) if pa else 0.0
+            n = a["gp"] + len(post[t])
+            const = a["gp"] * a["ta"] - c * sum(A[o]["ta"] for o in pa) + gd_post[t]
+            rows[t] = (n, const, c, pa, post[t])
+        else:
+            n = len(pre[t]) + len(post[t])
+            rows[t] = (n, gd_all[t], 1.0, pre[t], post[t])
+    R = {t: (A[t]["ta"] if t in A else start) for t in names}
+    wsum = sum(rows[t][0] for t in names)
+    for _ in range(max_iter):
+        new = {}
+        for t in names:
+            n, const, c, pa, po = rows[t]
+            target = (const + c * sum(R[o] for o in pa) + sum(R[o] for o in po)) / n
+            new[t] = 0.5 * R[t] + 0.5 * target
+        shift = start - sum(rows[t][0] * new[t] for t in names) / wsum  # ACHA pins its GP-weighted mean at 7.0
+        delta = 0.0
+        for t in names:
+            v = new[t] + shift
+            delta = max(delta, abs(v - R[t]))
+            R[t] = v
+        if delta < tol:
+            break
+    for t in names:
+        r, n, x = teams[t], rows[t][0], rec[t]
+        a = A.get(t, dict(gp=0, w=0, l=0, t=0, otw=0, otl=0, gd=0.0))
+        r.gp = n
+        r.w, r.l, r.t, r.otw, r.otl = a["w"] + x[0], a["l"] + x[1], a["t"] + x[2], a["otw"] + x[3], a["otl"] + x[4]
+        r.gmperf = (a["gd"] + gd_post[t]) / n if t in A else gd_all[t] / n
+        r.total = R[t]
+        r.sched = r.total - r.gmperf
+        r.otadj = OT_ADJ * r.otl / n
         r.raw = r.total + r.otadj
         r.awp = AWP_WEIGHT * r.w / (r.w + r.l) if (r.w + r.l) else 0.0
     return teams

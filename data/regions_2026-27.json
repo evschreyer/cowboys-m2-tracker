@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "source": "2025-26 final official raw data + defaults for new teams (confirmed by user 2026-10-03)",
+ "source": "2025-26 final official raw data + defaults for new teams (confirmed by user 2026-10-03); Rider University moved to Northeast per official 2026-27 R1 and R2",
  "new_team_defaults": {
   "Alvernia University": "Southeast",
   "Kutztown University": "Southeast",
@@ -109,7 +109,7 @@
   "Purdue University Northwest": "Central",
   "Quinnipiac University": "Northeast",
   "Rensselaer Polytechnic Institute": "Northeast",
-  "Rider University": "Southeast",
+  "Rider University": "Northeast",
   "Roger Williams University": "Northeast",
   "Roosevelt University": "Central",
   "Rowan University": "Southeast",

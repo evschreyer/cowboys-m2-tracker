@@ -39,11 +39,12 @@ sys.path[:0] = [ROOT, os.path.join(ROOT, "scripts")]
 from engine.allgames import MEN_SEASONS  # noqa: E402
 from engine.engine import (MIN_GP_RANKED, forfeit_penalties, games_from_feed, load_feed, rank,  # noqa: E402
                            solve)
-from official import parse_raw_pdf  # noqa: E402
+from official import match_strict, parse_raw_pdf  # noqa: E402
 
 REGIONS = ("Northeast", "Southeast", "Central", "West")
 FOCUS = "Oklahoma State University"
-FULL_ROW = re.compile(r"^(?:(\d+)\s+)?(.+?)\s+(\d+)\s+(\d+)\s+(-?\d*\.\d+)\s+(-?\d*\.\d+)\s+(?:(\d*\.?\d+)\s+)?(-?\d*\.\d+)\s*$")
+# Raw and Final can print as whole numbers ("34 Bryant University * 3 6 0.267 5 5.267")
+FULL_ROW = re.compile(r"^(?:(\d+)\s+)?(.+?)\s+(\d+)\s+(\d+)\s+(-?\d*\.\d+)\s+(-?\d*\.?\d+)\s+(?:(\d*\.?\d+)\s+)?(-?\d*\.?\d+)\s*$")
 
 
 # ----------------------------------------------------------------------------- parsing
@@ -94,18 +95,17 @@ def parse_full(path: str) -> dict[str, dict]:
         return rows
     import pypdf
     text = "\n".join(p.extract_text() for p in pypdf.PdfReader(path).pages)
-    region, below = None, None
+    region = None
     for line in text.splitlines():
         s = line.strip()
         m = re.match(r"^(NORTHEAST|SOUTHEAST|CENTRAL|WEST) REGION", s.upper())
         if m:
-            region, below = m.group(1).title(), None
+            region = m.group(1).title()
             continue
-        if "minimum" in s.lower():
-            below = "min_games"
-            continue
-        if "good acha standing" in s.lower():
-            below = "not_good_standing"
+        # "Did not meet minimum of recorded games" is a header above the unranked rows in 2025-26 and a caption
+        # below them in 2026-27, and "* = Not in good ACHA standing" is only a legend (those teams are ranked
+        # in place, flagged *). In both layouts the rows without a rank are the below-minimum group.
+        if "minimum" in s.lower() or "good acha standing" in s.lower() or "eligible for postseason" in s.lower():
             continue
         m = FULL_ROW.match(s)
         if not m or s.startswith("Rank "):
@@ -113,71 +113,9 @@ def parse_full(path: str) -> dict[str, dict]:
         rk, name, w, l, awp, raw, pen, fin = m.groups()
         name, flags = clean_name(name)
         rows[name] = dict(region=region, rank=int(rk) if rk else None, W=int(w), L=int(l), AWP=float(awp),
-                          Raw=float(raw), Penalty=float(pen or 0), Final=float(fin), flags=flags, below_min=below, sheet=None)
+                          Raw=float(raw), Penalty=float(pen or 0), Final=float(fin), flags=flags,
+                          below_min=None if rk else "min_games", sheet=None)
     return rows
-
-
-# ----------------------------------------------------------------------------- strict name matching
-EXPAND = {"univ": ["university"], "wisc": ["wisconsin"], "mass": ["massachusetts"], "nc": ["north", "carolina"],
-          "unc": ["north", "carolina"], "csu": ["california", "state"], "cal": ["california"], "st": ["saint"],
-          "ucla": ["california", "los", "angeles"], "uc": ["california"], "tech": ["technological"], "mt": ["mount"],
-          "msu": ["metropolitan", "state"], "suny": ["suny"], "u": []}
-STOP = {"university", "of", "the", "college", "at", "and", "in"}
-
-
-def core(name: str) -> list[str]:
-    s = name.lower().replace("&;", "&").replace("&amp;", "&").replace("&", " and ").replace("'", "").replace("\u2019", "").replace(".", " ")
-    s = re.sub(r"\(.*?\)", " ", s).replace("-", " ").replace(",", " ")
-    out = []
-    for t in s.split():
-        out += EXPAND.get(t, [t])
-    return [t for t in out if t not in STOP]
-
-
-def tok_eq(a: str, b: str) -> bool:
-    import difflib
-    return a == b or (min(len(a), len(b)) >= 4 and (a.startswith(b) or b.startswith(a))) or \
-        (min(len(a), len(b)) >= 5 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.8)
-
-
-def covered(xs: list[str], ys: list[str]) -> bool:
-    return all(any(tok_eq(x, y) for y in ys) for x in xs)
-
-
-ALIASES = {"Dakota College": "Dakota College-Bottineau"}  # official -> feed, where word rules can't decide
-
-
-def match_strict(official: list[str], feed: list[str]) -> dict[str, str]:
-    """One-to-one official -> feed mapping. Exact core-token match beats a fuzzy token bijection, which beats a
-    unique subset ('Dakota College' -> 'Dakota College-Bottineau'). Distinctive words must agree, so
-    'Saint Cloud State' never maps to 'Colorado State'."""
-    fc = {f: core(f) for f in feed}
-    cands = [(4, o, ALIASES[o]) for o in official if ALIASES.get(o) in feed]
-    for o in official:
-        oc = core(o)
-        if not oc:
-            continue
-        subs = []
-        for f, c in fc.items():
-            if sorted(oc) == sorted(c):
-                cands.append((3, o, f))
-            elif covered(oc, c) and covered(c, oc):
-                cands.append((2, o, f))
-            elif covered(oc, c) or covered(c, oc):
-                subs.append(f)
-        if len(subs) == 1:
-            cands.append((1, o, subs[0]))
-    cands.sort(key=lambda x: -x[0])
-    out, used = {}, set()
-    for sc, o, f in cands:
-        if o in out or f in used:
-            continue
-        # a subset/fuzzy match is ambiguous if the same official name has another candidate at that score
-        if sc < 3 and sum(1 for s2, o2, f2 in cands if o2 == o and s2 == sc and f2 not in used) > 1:
-            continue
-        out[o] = f
-        used.add(f)
-    return out
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -199,7 +137,7 @@ def jload(rel, default=None):
 
 
 def find_file(season: str, label: str, kind: str) -> str | None:
-    pats = {"raw": [f"{label}_raw.pdf"], "full": [f"{label}_full.xlsx", f"{label}_full.pdf"]}[kind]
+    pats = {"raw": [f"{label}_raw.pdf", f"{label}_raw.docx"], "full": [f"{label}_full.xlsx", f"{label}_full.pdf"]}[kind]
     for p in pats:
         f = os.path.join(ROOT, "data/official", season, p)
         if os.path.exists(f):

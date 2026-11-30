@@ -17,3 +17,6 @@ research/out/
 
 # local secrets (EliteProspects API key)
 .env
+
+# private case studies (never public)
+private/

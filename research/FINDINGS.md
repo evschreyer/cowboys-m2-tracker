@@ -73,7 +73,8 @@ Context: OSU were the 2026 M2 national runner-up (lost 3-2 in OT to FGCU) and fi
 ## 3. Known gaps / open questions
 1. **Data drift:** at season end, 47/190 teams had a W-L in HockeyTech that differed from ACHA's ranking data by 1-2 games, and a few games had different scores. For example, OSU's GmPerf is about 4 goals lower officially, probably in a Creighton game. ACHA likely compiles from reported scores at the cutoff, and some of today's differences are later corrections.
 2. ~~Penalties~~ **Resolved:** 0.25 per player per game for ineligible-player forfeits or game forfeiture (Manual Part Five Art. IV §5).
-3. **Minimum games to be ranked (display):** not in the manual. A team with 3 GP was ranked in R1 and teams with 1 GP were not. The probable rule is 3. This is separate from the 16/18 **postseason** minimum.
+3. **Minimum games to be ranked (display):** not in the manual. A team with 3 GP was ranked in R1 and teams with 1 GP were not. The probable rule is 3.
+   **Update 2026-11-29:** the 2026-27 full rankings rank every team with at least one game (R1: Holy Cross 0-1 #42, UCLA 1-1 #17 West). The engine minimum is now 1. ACHA still leaves a few teams unranked under "did not meet minimum of recorded games" (R2: Union 0-1, Idaho 0-9), which looks like a reporting rule, not a GP count. In 2026-27 the `*` (not in good standing) teams are ranked in place, not listed separately. This is separate from the 16/18 **postseason** minimum.
 4. **Tiebreakers:** not in the manual. A 2024 ACHA article says close teams were separated by a "third" criterion, Strength of Schedule. The order will be Final Rating, then Raw Rating, then Sched.
 5. **Flags:** `*` = not in good ACHA standing (listed separately), `#` = not eligible for postseason.
 6. **Region assignment:** this is not in HockeyTech. It comes from the official files. The 2026-27 mapping needs to be built.

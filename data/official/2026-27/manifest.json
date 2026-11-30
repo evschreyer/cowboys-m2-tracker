@@ -1,4 +1,23 @@
 {
-  "_help": "Official ACHA M2 releases already downloaded and validated (written by the ranking watcher). Source: https://www.achahockey.org/m2-rankings",
-  "releases": []
+  "_help": "Official ACHA M2 releases (achahockey.org/m2-rankings). raw = raw-data file (GmPerf/Sched/OTAdj/Total), full = full rankings (AWP/penalty/Final). The dashboard anchors to the latest release (engine.solve anchor). The release watcher appends new entries.",
+  "releases": [
+    {
+      "label": "R1",
+      "thru": "2026-11-08",
+      "raw": "R1_raw.docx",
+      "full": "R1_full.pdf",
+      "posted": "2026-11-12",
+      "source": "https://www.achahockey.org/wp-content/uploads/sites/2/2026/11/M2-R1-R.docx",
+      "downloaded": "2026-11-29"
+    },
+    {
+      "label": "R2",
+      "thru": "2026-11-15",
+      "raw": "R2_raw.pdf",
+      "full": "R2_full.pdf",
+      "posted": null,
+      "source": "https://www.achahockey.org/wp-content/uploads/sites/2/2026/11/M2-R2-R.pdf",
+      "downloaded": "2026-11-29"
+    }
+  ]
 }

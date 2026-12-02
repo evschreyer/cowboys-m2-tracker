@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-01T18:26",
+ "generated_at": "2026-12-01T23:58",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.651605140735188,
+  "strength": 7.65221283906578,
   "gp": 19
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 10,
   "p025": 1,
   "p975": 13,
-  "p_top10": 0.90225,
+  "p_top10": 0.902,
   "top": [
    {
     "team": "Drury",
@@ -25,7 +25,7 @@
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.04,
+    "strength": 8.05,
     "m1_rank": 2
    },
    {
@@ -175,7 +175,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 5,
-   "p_osu": 0.2488,
+   "p_osu": 0.2487,
    "surprise_bits": 2.01,
    "shots_for": 30,
    "shots_against": 36,
@@ -209,7 +209,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 41,
-   "p_osu": 0.7885,
+   "p_osu": 0.7884,
    "surprise_bits": 0.34,
    "shots_for": 51,
    "shots_against": 33,
@@ -234,7 +234,7 @@
    "save_pct": 0.967
   }
  ],
- "p_perfect": 0.0038919988306997466,
+ "p_perfect": 0.0038899411255923643,
  "stats": {
   "osu_all": {
    "games": 19,
@@ -377,10 +377,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.1458989932111465,
-   "m2_mean": 0.2517672903777262,
-   "gap": 3.54413170283342,
-   "top25_gap": 2.1291917690264346,
+   "m1_mean": 3.146790660973001,
+   "m2_mean": 0.2518176904922439,
+   "gap": 3.544972970480757,
+   "top25_gap": 2.129379616254569,
    "m1_teams": 81,
    "m2_teams": 185,
    "games": 52,
@@ -388,7 +388,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.042859502503485275
+   "m1_lean": -0.04285939412705908
   }
  ],
  "combined": [
@@ -404,7 +404,7 @@
    "rank": 2,
    "team": "Nevada-Las Vegas",
    "div": 1,
-   "strength": 8.04,
+   "strength": 8.05,
    "gp": 17,
    "div_rank": 2
   },
@@ -568,7 +568,7 @@
    "rank": 22,
    "team": "Syracuse",
    "div": 1,
-   "strength": 5.38,
+   "strength": 5.39,
    "gp": 18,
    "div_rank": 17
   },

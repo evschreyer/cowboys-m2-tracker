@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:26",
+ "generated_at": "2026-12-01T23:58",
  "model": {
   "params": {
    "k": 2,
@@ -158,7 +158,7 @@
      0.3304794520547945,
      0.4400684931506849
     ],
-    "mean_model_p": 0.43484383561643836
+    "mean_model_p": 0.4348417808219178
    }
   ],
   "overall_m2_win_rate": 0.34523809523809523,
@@ -200,10 +200,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -2.063,
-   "strength_gap": -1.085,
+   "margin_m2": -2.064,
+   "strength_gap": -1.086,
    "rank_source": "current",
-   "p_m2": 0.2488,
+   "p_m2": 0.2487,
    "surprise_bits": 2.007,
    "osu": true,
    "ohio_series": true,
@@ -246,7 +246,7 @@
    "strength_gap": -0.856,
    "rank_source": "current",
    "p_m2": 0.2733,
-   "surprise_bits": 1.871,
+   "surprise_bits": 1.872,
    "osu": true,
    "ohio_series": true,
    "upset_rank": 4
@@ -493,10 +493,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -2.063,
-   "strength_gap": -1.085,
+   "margin_m2": -2.064,
+   "strength_gap": -1.086,
    "rank_source": "current",
-   "p_m2": 0.2488,
+   "p_m2": 0.2487,
    "surprise_bits": 2.007,
    "osu": true,
    "ohio_series": true,
@@ -518,7 +518,7 @@
    "strength_gap": -0.856,
    "rank_source": "current",
    "p_m2": 0.2733,
-   "surprise_bits": 1.871,
+   "surprise_bits": 1.872,
    "osu": true,
    "ohio_series": true,
    "upset_rank": 4
@@ -538,7 +538,7 @@
    "margin_m2": 2.437,
    "strength_gap": 3.415,
    "rank_source": "current",
-   "p_m2": 0.7885,
+   "p_m2": 0.7884,
    "surprise_bits": 0.343,
    "osu": true,
    "ohio_series": false
@@ -564,7 +564,7 @@
    "ohio_series": false
   }
  ],
- "p_osu_perfect_vs_m1": 0.0038919988306997466,
+ "p_osu_perfect_vs_m1": 0.0038899411255923643,
  "series": [
   {
    "id": "31985",
@@ -628,7 +628,7 @@
    "osu_home": false,
    "venue": "Bird Arena (OH)",
    "attendance": 1250,
-   "p_osu": 0.2488,
+   "p_osu": 0.2487,
    "result": "W",
    "m1_rank": 3,
    "expected_ga_at_season_sv": 2.61,
@@ -737,7 +737,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.651605140735188,
+  "osu_strength": 7.65221283906578,
   "m1_scale_rank": 5,
   "m1_teams": 81,
   "m1_top": [
@@ -747,7 +747,7 @@
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.04
+    "strength": 8.05
    },
    {
     "team": "Ohio",

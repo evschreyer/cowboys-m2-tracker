@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:15",
+ "generated_at": "2026-12-05T11:22",
  "players": [
   {
    "name": "Jack Budd",
@@ -400,9 +400,9 @@
    "strength": 8.55,
    "margin": -0.91,
    "p_neutral": 0.3876,
-   "p_home": 0.4277,
-   "p_away": 0.3488,
-   "p_osu_stronger": 0.1637,
+   "p_home": 0.4276,
+   "p_away": 0.3487,
+   "p_osu_stronger": 0.1636,
    "common": [
     {
      "opp": "Midland",
@@ -432,9 +432,9 @@
    "strength": 8.03,
    "margin": -0.39,
    "p_neutral": 0.4512,
-   "p_home": 0.4922,
+   "p_home": 0.4921,
    "p_away": 0.4107,
-   "p_osu_stronger": 0.3388,
+   "p_osu_stronger": 0.3387,
    "common": [
     {
      "opp": "Minot State",
@@ -463,10 +463,10 @@
    "m1_rank": 3,
    "strength": 7.91,
    "margin": -0.27,
-   "p_neutral": 0.4664,
+   "p_neutral": 0.4663,
    "p_home": 0.5075,
-   "p_away": 0.4256,
-   "p_osu_stronger": 0.3848,
+   "p_away": 0.4255,
+   "p_osu_stronger": 0.3846,
    "common": [
     {
      "opp": "Midland",
@@ -496,9 +496,9 @@
    "strength": 7.61,
    "margin": 0.03,
    "p_neutral": 0.5037,
-   "p_home": 0.5448,
+   "p_home": 0.5447,
    "p_away": 0.4626,
-   "p_osu_stronger": 0.5128,
+   "p_osu_stronger": 0.5126,
    "common": [
     {
      "opp": "Minot State",
@@ -527,10 +527,10 @@
    "m1_rank": 5,
    "strength": 8.09,
    "margin": -0.44,
-   "p_neutral": 0.4445,
+   "p_neutral": 0.4444,
    "p_home": 0.4855,
    "p_away": 0.404,
-   "p_osu_stronger": 0.3121,
+   "p_osu_stronger": 0.312,
    "common": [
     {
      "opp": "Minot State",
@@ -551,9 +551,9 @@
    "strength": 7.54,
    "margin": 0.1,
    "p_neutral": 0.5127,
-   "p_home": 0.5537,
-   "p_away": 0.4717,
-   "p_osu_stronger": 0.543,
+   "p_home": 0.5536,
+   "p_away": 0.4716,
+   "p_osu_stronger": 0.5429,
    "common": [],
    "common_margin": null,
    "played": 0
@@ -566,7 +566,7 @@
    "p_neutral": 0.5732,
    "p_home": 0.6131,
    "p_away": 0.5325,
-   "p_osu_stronger": 0.7313,
+   "p_osu_stronger": 0.7312,
    "common": [
     {
      "opp": "Midland",
@@ -605,9 +605,9 @@
    "strength": 6.96,
    "margin": 0.68,
    "p_neutral": 0.5847,
-   "p_home": 0.6244,
-   "p_away": 0.5442,
-   "p_osu_stronger": 0.7658,
+   "p_home": 0.6243,
+   "p_away": 0.5441,
+   "p_osu_stronger": 0.7657,
    "common": [
     {
      "opp": "Oklahoma",
@@ -627,10 +627,10 @@
    "m1_rank": 9,
    "strength": 7.02,
    "margin": 0.62,
-   "p_neutral": 0.5774,
-   "p_home": 0.6172,
-   "p_away": 0.5368,
-   "p_osu_stronger": 0.743,
+   "p_neutral": 0.5773,
+   "p_home": 0.6171,
+   "p_away": 0.5367,
+   "p_osu_stronger": 0.7429,
    "common": [],
    "common_margin": null,
    "played": 0
@@ -641,8 +641,8 @@
    "strength": 6.82,
    "margin": 0.82,
    "p_neutral": 0.6023,
-   "p_home": 0.6416,
-   "p_away": 0.562,
+   "p_home": 0.6415,
+   "p_away": 0.5619,
    "p_osu_stronger": 0.8185,
    "common": [
     {
@@ -664,7 +664,7 @@
   "osu_sd": 0.64
  },
  "significance": {
-  "p_perfect": 0.0016871980224766893,
+  "p_perfect": 0.0016871980224766924,
   "n_m1_games": 10,
   "top5_series": 7,
   "expected_sweeps": 0.269,

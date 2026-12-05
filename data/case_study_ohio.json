@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:13",
+ "generated_at": "2026-12-05T11:21",
  "model": {
   "params": {
    "k": 2,
@@ -757,7 +757,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.643527067821713,
+  "osu_strength": 7.643304217324532,
   "m1_scale_rank": 5,
   "m1_teams": 81,
   "m1_top": [

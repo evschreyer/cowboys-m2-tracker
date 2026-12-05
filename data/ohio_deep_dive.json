@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:12",
+ "generated_at": "2026-12-05T00:54",
  "rarity": {
   "series": [
    {
@@ -172,7 +172,7 @@
    },
    {
     "season": "2026-27",
-    "w": 10,
+    "w": 11,
     "l": 1,
     "t": 0,
     "weekend_losses": 2
@@ -358,6 +358,12 @@
     "opp": "Minot State",
     "gf": 3,
     "ga": 2
+   },
+   {
+    "date": "2026-12-04",
+    "opp": "Pittsburgh",
+    "gf": 5,
+    "ga": 2
    }
   ]
  },
@@ -367,11 +373,11 @@
     "season": "2026-27",
     "team": "Oklahoma State",
     "w": 9,
-    "l": 0,
+    "l": 1,
     "t": 0,
-    "games": 9,
-    "expected": 5.24,
-    "above": 3.76,
+    "games": 10,
+    "expected": 5.68,
+    "above": 3.32,
     "osu": true
    },
    {
@@ -479,11 +485,11 @@
     "season": "2026-27",
     "team": "Oklahoma State",
     "w": 9,
-    "l": 0,
+    "l": 1,
     "t": 0,
-    "games": 9,
-    "expected": 5.24,
-    "above": 3.76,
+    "games": 10,
+    "expected": 5.68,
+    "above": 3.32,
     "osu": true
    },
    {
@@ -556,17 +562,6 @@
    },
    {
     "season": "2026-27",
-    "team": "Oklahoma State",
-    "w": 9,
-    "l": 0,
-    "t": 0,
-    "games": 9,
-    "expected": 5.24,
-    "above": 3.76,
-    "osu": true
-   },
-   {
-    "season": "2026-27",
     "team": "University at Buffalo",
     "w": 3,
     "l": 0,
@@ -593,15 +588,15 @@
     "season": "2026-27",
     "team": "Oklahoma State",
     "w": 9,
-    "l": 0,
+    "l": 1,
     "t": 0,
-    "games": 9,
-    "expected": 5.24,
-    "above": 3.76,
+    "games": 10,
+    "expected": 5.68,
+    "above": 3.32,
     "osu": true
    }
   ],
-  "n": 177
+  "n": 178
  },
  "best_m2": [
   {
@@ -651,11 +646,11 @@
   {
    "season": "2026-27",
    "team": "Oklahoma State",
-   "strength": 7.66,
+   "strength": 7.64,
    "m1_equiv": 5,
    "m1_teams": 81,
-   "above_m2_avg": 7.41,
-   "lead_over_2nd": 1.96,
+   "above_m2_avg": 7.39,
+   "lead_over_2nd": 1.97,
    "second": "Lindenwood",
    "to_date": true
   }
@@ -695,7 +690,7 @@
    "m1_equiv": 11,
    "m1_1": 7.738,
    "m1_10": 6.195,
-   "m1_25": 4.767
+   "m1_25": 4.766
   },
   {
    "date": "2026-10-11",
@@ -717,11 +712,11 @@
   },
   {
    "date": "2026-10-25",
-   "osu": 6.611,
+   "osu": 6.612,
    "gp": 11,
    "m1_equiv": 11,
    "m1_1": 8.798,
-   "m1_10": 6.615,
+   "m1_10": 6.614,
    "m1_25": 4.758
   },
   {
@@ -730,7 +725,7 @@
    "gp": 13,
    "m1_equiv": 8,
    "m1_1": 8.586,
-   "m1_10": 6.544,
+   "m1_10": 6.545,
    "m1_25": 4.916
   },
   {
@@ -744,12 +739,12 @@
   },
   {
    "date": "2026-11-08",
-   "osu": 7.187,
+   "osu": 7.188,
    "gp": 15,
    "m1_equiv": 7,
    "m1_1": 8.44,
    "m1_10": 6.616,
-   "m1_25": 5.063
+   "m1_25": 5.062
   },
   {
    "date": "2026-11-15",
@@ -762,12 +757,12 @@
   },
   {
    "date": "2026-11-22",
-   "osu": 7.627,
+   "osu": 7.628,
    "gp": 19,
    "m1_equiv": 5,
    "m1_1": 8.541,
    "m1_10": 6.673,
-   "m1_25": 4.978
+   "m1_25": 4.979
   },
   {
    "date": "2026-11-29",
@@ -779,13 +774,13 @@
    "m1_25": 4.923
   },
   {
-   "date": "2026-12-05",
-   "osu": 7.663,
-   "gp": 19,
+   "date": "2026-12-06",
+   "osu": 7.642,
+   "gp": 20,
    "m1_equiv": 5,
-   "m1_1": 8.537,
-   "m1_10": 6.76,
-   "m1_25": 4.924
+   "m1_1": 8.569,
+   "m1_10": 6.826,
+   "m1_25": 4.943
   }
  ],
  "odds": {
@@ -807,12 +802,12 @@
    {
     "team": "Oklahoma State",
     "p_game": 0.2489,
-    "p_sweep": 0.06193
+    "p_sweep": 0.06194
    },
    {
     "team": "#2 M2 team (Lindenwood)",
     "p_game": 0.1382,
-    "p_sweep": 0.01909
+    "p_sweep": 0.0191
    },
    {
     "team": "#10 M2 team",
@@ -854,7 +849,7 @@
     "date": "2026-10-30",
     "opp": "Midland",
     "home": false,
-    "p": 0.6063,
+    "p": 0.6064,
     "res": "W",
     "score": "7-3"
    },
@@ -886,7 +881,7 @@
     "date": "2026-11-12",
     "opp": "Illinois",
     "home": false,
-    "p": 0.7877,
+    "p": 0.7878,
     "res": "W",
     "score": "7-0"
    },
@@ -897,28 +892,37 @@
     "p": 0.8329,
     "res": "W",
     "score": "4-1"
+   },
+   {
+    "date": "2026-12-04",
+    "opp": "Minot State",
+    "home": false,
+    "p": 0.4335,
+    "res": "L",
+    "score": "4-5"
    }
   ],
   "win_distribution": [
-   0.00013,
-   0.00242,
-   0.01849,
-   0.07654,
-   0.18801,
-   0.28234,
-   0.25689,
-   0.1348,
-   0.03649,
-   0.00389
+   7e-05,
+   0.00143,
+   0.01152,
+   0.05136,
+   0.13966,
+   0.24143,
+   0.26794,
+   0.18775,
+   0.07912,
+   0.01803,
+   0.00169
   ],
-  "expected_wins": 5.24
+  "expected_wins": 5.68
  },
  "decomposition": {
   "model_margin": -3.9,
-  "shot_expected": -0.75,
-  "shot_volume": 3.15,
-  "goaltending": 2.07,
-  "finishing": 1.68,
+  "shot_expected": -1.11,
+  "shot_volume": 2.79,
+  "goaltending": 2.5,
+  "finishing": 1.61,
   "actual": 3,
   "totals": {
    "osu_shots": 57,
@@ -930,21 +934,21 @@
    "osu_ppg": 1,
    "osu_ppo": 4
   },
-  "osu_season_sv": 0.927536231884058,
-  "ohio_season_sv": 0.9241706161137441,
-  "ohio_pp_season": 0.34545454545454546,
-  "ohio_pp_expected": 2.76,
-  "m1_avg_sv": 0.8992205301526341,
-  "gsaa_vs_m1_avg": 4.05
+  "osu_season_sv": 0.9214145383104125,
+  "ohio_season_sv": 0.9229024943310657,
+  "ohio_pp_season": 0.3333333333333333,
+  "ohio_pp_expected": 2.67,
+  "m1_avg_sv": 0.8988277108577767,
+  "gsaa_vs_m1_avg": 4.08
  },
  "goalies": [
   {
    "name": "Dmytro Kubrytskyi",
-   "sv": 245,
-   "sa": 264,
-   "sv_m1": 129,
-   "sa_m1": 136,
-   "starts_m1": 5
+   "sv": 266,
+   "sa": 290,
+   "sv_m1": 150,
+   "sa_m1": 162,
+   "starts_m1": 6
   },
   {
    "name": "Ben West",
@@ -971,9 +975,9 @@
   }
  ],
  "comeback": {
-  "games": 263,
-  "road_wins": 61,
-  "rate": 0.23193916349809887
+  "games": 271,
+  "road_wins": 63,
+  "rate": 0.23247232472324722
  },
  "counterfactual": [
   {
@@ -1044,71 +1048,63 @@
  "remaining": {
   "games": [
    {
-    "date": "2026-12-04",
-    "opp": "Minot State",
-    "home": false,
-    "p": 0.4336,
-    "opp_m1_rank": 3
-   },
-   {
     "date": "2026-12-05",
     "opp": "Minot State",
     "home": false,
-    "p": 0.4336,
+    "p": 0.4218,
     "opp_m1_rank": 3
    },
    {
     "date": "2026-12-11",
     "opp": "Nevada-Las Vegas",
     "home": false,
-    "p": 0.4063,
+    "p": 0.4077,
     "opp_m1_rank": 2
    },
    {
     "date": "2026-12-12",
     "opp": "Nevada-Las Vegas",
     "home": false,
-    "p": 0.4063,
+    "p": 0.4077,
     "opp_m1_rank": 2
    },
    {
     "date": "2027-01-30",
     "opp": "Oklahoma",
     "home": true,
-    "p": 0.9489,
-    "opp_m1_rank": 54
+    "p": 0.9514,
+    "opp_m1_rank": 55
    },
    {
     "date": "2027-02-26",
     "opp": "Midland",
     "home": true,
-    "p": 0.7834,
-    "opp_m1_rank": 14
+    "p": 0.7729,
+    "opp_m1_rank": 12
    },
    {
     "date": "2027-02-27",
     "opp": "Midland",
     "home": true,
-    "p": 0.7834,
-    "opp_m1_rank": 14
+    "p": 0.7729,
+    "opp_m1_rank": 12
    }
   ],
-  "expected_more": 4.2,
+  "expected_more": 3.73,
   "have": 9,
   "record": 9,
   "record_holder": "Mary (2022-23)",
-  "p_break": 0.9997,
+  "p_break": 0.9995,
   "p_tie_or_break": 1.0,
-  "p_perfect": 0.01807,
+  "p_perfect": 0.03985,
   "dist": [
-   0.00027,
-   0.00778,
-   0.0611,
-   0.20417,
-   0.32753,
-   0.27006,
-   0.11101,
-   0.01807
+   0.00051,
+   0.01448,
+   0.10264,
+   0.29038,
+   0.35629,
+   0.19585,
+   0.03985
   ]
  }
 }

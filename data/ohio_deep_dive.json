@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:54",
+ "generated_at": "2026-12-05T10:14",
  "rarity": {
   "series": [
    {
@@ -775,12 +775,12 @@
   },
   {
    "date": "2026-12-06",
-   "osu": 7.642,
+   "osu": 7.644,
    "gp": 20,
    "m1_equiv": 5,
-   "m1_1": 8.569,
-   "m1_10": 6.826,
-   "m1_25": 4.943
+   "m1_1": 8.551,
+   "m1_10": 6.821,
+   "m1_25": 4.948
   }
  ],
  "odds": {
@@ -938,8 +938,8 @@
   "ohio_season_sv": 0.9229024943310657,
   "ohio_pp_season": 0.3333333333333333,
   "ohio_pp_expected": 2.67,
-  "m1_avg_sv": 0.8988277108577767,
-  "gsaa_vs_m1_avg": 4.08
+  "m1_avg_sv": 0.8989392879165519,
+  "gsaa_vs_m1_avg": 4.07
  },
  "goalies": [
   {
@@ -1002,12 +1002,12 @@
   },
   {
    "team": "Niagara",
-   "actual": 5,
+   "actual": 4,
    "with_osu": 5
   },
   {
    "team": "Ohio",
-   "actual": 4,
+   "actual": 5,
    "with_osu": 6
   },
   {
@@ -1042,7 +1042,7 @@
   }
  ],
  "counterfactual_ohio": {
-  "actual": 4,
+  "actual": 5,
   "with_osu": 6
  },
  "remaining": {
@@ -1051,42 +1051,42 @@
     "date": "2026-12-05",
     "opp": "Minot State",
     "home": false,
-    "p": 0.4218,
+    "p": 0.4223,
     "opp_m1_rank": 3
    },
    {
     "date": "2026-12-11",
     "opp": "Nevada-Las Vegas",
     "home": false,
-    "p": 0.4077,
+    "p": 0.4066,
     "opp_m1_rank": 2
    },
    {
     "date": "2026-12-12",
     "opp": "Nevada-Las Vegas",
     "home": false,
-    "p": 0.4077,
+    "p": 0.4066,
     "opp_m1_rank": 2
    },
    {
     "date": "2027-01-30",
     "opp": "Oklahoma",
     "home": true,
-    "p": 0.9514,
+    "p": 0.9515,
     "opp_m1_rank": 55
    },
    {
     "date": "2027-02-26",
     "opp": "Midland",
     "home": true,
-    "p": 0.7729,
+    "p": 0.7736,
     "opp_m1_rank": 12
    },
    {
     "date": "2027-02-27",
     "opp": "Midland",
     "home": true,
-    "p": 0.7729,
+    "p": 0.7736,
     "opp_m1_rank": 12
    }
   ],
@@ -1096,15 +1096,15 @@
   "record_holder": "Mary (2022-23)",
   "p_break": 0.9995,
   "p_tie_or_break": 1.0,
-  "p_perfect": 0.03985,
+  "p_perfect": 0.03976,
   "dist": [
    0.00051,
-   0.01448,
-   0.10264,
-   0.29038,
-   0.35629,
-   0.19585,
-   0.03985
+   0.01444,
+   0.10256,
+   0.29057,
+   0.35645,
+   0.19572,
+   0.03976
   ]
  }
 }

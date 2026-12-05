@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05T00:53",
+ "generated_at": "2026-12-05T10:13",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.642022955685716,
+  "strength": 7.643527067821713,
   "gp": 20
  },
  "m1_scale": {
@@ -16,21 +16,21 @@
   "p90": 11,
   "p025": 1,
   "p975": 13,
-  "p_top10": 0.895,
+  "p_top10": 0.89725,
   "top": [
    {
     "team": "Drury",
-    "strength": 8.57,
+    "strength": 8.55,
     "m1_rank": 1
    },
    {
     "team": "Ohio",
-    "strength": 8.08,
-    "m1_rank": 4
+    "strength": 8.09,
+    "m1_rank": 5
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.02,
+    "strength": 8.03,
     "m1_rank": 2
    },
    {
@@ -39,14 +39,14 @@
     "m1_rank": 3
    },
    {
-    "team": "Liberty",
-    "strength": 7.62,
-    "m1_rank": 6
-   },
-   {
     "team": "Niagara",
     "strength": 7.61,
-    "m1_rank": 5
+    "m1_rank": 4
+   },
+   {
+    "team": "Liberty",
+    "strength": 7.54,
+    "m1_rank": 6
    },
    {
     "team": "Jamestown",
@@ -60,12 +60,12 @@
    },
    {
     "team": "Utah",
-    "strength": 6.95,
+    "strength": 6.96,
     "m1_rank": 8
    },
    {
     "team": "Adrian",
-    "strength": 6.83,
+    "strength": 6.82,
     "m1_rank": 10
    }
   ]
@@ -106,7 +106,7 @@
    "ga": 0,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 24,
+   "opp_m1_rank": 23,
    "p_osu": 0.598,
    "surprise_bits": 0.74,
    "shots_for": 67,
@@ -123,7 +123,7 @@
    "ga": 0,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 24,
+   "opp_m1_rank": 23,
    "p_osu": 0.7632,
    "surprise_bits": 0.39,
    "shots_for": 45,
@@ -174,7 +174,7 @@
    "ga": 2,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 4,
+   "opp_m1_rank": 5,
    "p_osu": 0.2489,
    "surprise_bits": 2.01,
    "shots_for": 30,
@@ -191,7 +191,7 @@
    "ga": 1,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 4,
+   "opp_m1_rank": 5,
    "p_osu": 0.2734,
    "surprise_bits": 1.87,
    "shots_for": 27,
@@ -208,7 +208,7 @@
    "ga": 0,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 41,
+   "opp_m1_rank": 42,
    "p_osu": 0.7878,
    "surprise_bits": 0.34,
    "shots_for": 51,
@@ -225,7 +225,7 @@
    "ga": 1,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 41,
+   "opp_m1_rank": 42,
    "p_osu": 0.8329,
    "surprise_bits": 0.26,
    "shots_for": 54,
@@ -287,25 +287,25 @@
    "teams": 5
   },
   "m1_top25": {
-   "gf": 4.106705562926925,
-   "ga": 2.5508189837338446,
-   "shots_for": 37.94424002880504,
-   "shots_against": 30.05374618106352,
-   "shot_share": 0.5580737393441089,
-   "save_pct": 0.9166368876587755,
-   "pp_pct": 0.30399462087982176,
-   "pk_pct": 0.7967285780798964,
+   "gf": 4.093768686421937,
+   "ga": 2.5448635313774632,
+   "shots_for": 37.89685784786249,
+   "shots_against": 30.06579984463421,
+   "shot_share": 0.5576877591019638,
+   "save_pct": 0.916887558202276,
+   "pp_pct": 0.3048619031480559,
+   "pk_pct": 0.7957587208614934,
    "teams": 25
   },
   "m1_all": {
-   "gf": 3.6819715998195854,
-   "ga": 3.6796080408653506,
-   "shots_for": 35.46508081310981,
-   "shots_against": 35.660232491975464,
-   "shot_share": 0.5005303316766739,
-   "save_pct": 0.8988277108577767,
-   "pp_pct": 0.2652985552620385,
-   "pk_pct": 0.7131445148893164,
+   "gf": 3.6781844980176346,
+   "ga": 3.677769938286221,
+   "shots_for": 35.46864507915544,
+   "shots_against": 35.67759631659763,
+   "shot_share": 0.5004614005106273,
+   "save_pct": 0.8989392879165519,
+   "pp_pct": 0.266091583017535,
+   "pk_pct": 0.71227095861318,
    "teams": 81
   }
  },
@@ -314,8 +314,8 @@
   {
    "season": "2021-22",
    "anchored": false,
-   "m1_mean": 1.0186481120271287,
-   "m2_mean": 0.06663955368091884,
+   "m1_mean": 1.0186481120271285,
+   "m2_mean": 0.06663955368091856,
    "gap": 1.6020085583462098,
    "top25_gap": 0.6255847543966643,
    "m1_teams": 68,
@@ -330,10 +330,10 @@
   {
    "season": "2022-23",
    "anchored": true,
-   "m1_mean": 1.653325141678557,
-   "m2_mean": -0.08146215684068055,
-   "gap": 2.3847872985192375,
-   "top25_gap": 1.2726177800946132,
+   "m1_mean": 1.6533251416785562,
+   "m2_mean": -0.08146215684068095,
+   "gap": 2.384787298519237,
+   "top25_gap": 1.2726177800946128,
    "m1_teams": 70,
    "m2_teams": 181,
    "games": 65,
@@ -346,10 +346,10 @@
   {
    "season": "2023-24",
    "anchored": true,
-   "m1_mean": 2.2115812399408075,
-   "m2_mean": 0.039977966896927425,
-   "gap": 2.82160327304388,
-   "top25_gap": 1.2612397875536905,
+   "m1_mean": 2.2115812399408066,
+   "m2_mean": 0.039977966896927085,
+   "gap": 2.8216032730438796,
+   "top25_gap": 1.2612397875536887,
    "m1_teams": 72,
    "m2_teams": 183,
    "games": 50,
@@ -357,13 +357,13 @@
    "m2_l": 34,
    "m2_t": 0,
    "m2_win_rate": 0.32,
-   "m1_lean": 0.0919832034189339
+   "m1_lean": 0.09198320341893396
   },
   {
    "season": "2024-25",
    "anchored": true,
    "m1_mean": 2.6981482542341486,
-   "m2_mean": 0.22419027918862708,
+   "m2_mean": 0.224190279188627,
    "gap": 3.1239579750455215,
    "top25_gap": 1.888992693888936,
    "m1_teams": 73,
@@ -373,15 +373,15 @@
    "m2_l": 45,
    "m2_t": 0,
    "m2_win_rate": 0.3382352941176471,
-   "m1_lean": 0.00010279510130100627
+   "m1_lean": 0.00010279510130102179
   },
   {
    "season": "2025-26",
    "anchored": true,
-   "m1_mean": 3.067206497978259,
-   "m2_mean": 0.21073218051119566,
-   "gap": 3.5064743174670636,
-   "top25_gap": 2.393364206602919,
+   "m1_mean": 3.0672064979782596,
+   "m2_mean": 0.2107321805111955,
+   "gap": 3.506474317467064,
+   "top25_gap": 2.3933642066029197,
    "m1_teams": 81,
    "m2_teams": 189,
    "games": 91,
@@ -389,15 +389,15 @@
    "m2_l": 57,
    "m2_t": 1,
    "m2_win_rate": 0.36813186813186816,
-   "m1_lean": -0.0220424939626619
+   "m1_lean": -0.022042493962661915
   },
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.170901852862989,
-   "m2_mean": 0.25612989518745216,
-   "gap": 3.5647719576755366,
-   "top25_gap": 2.1506307620881535,
+   "m1_mean": 3.172672535869178,
+   "m2_mean": 0.2556678374637334,
+   "gap": 3.5670046984054444,
+   "top25_gap": 2.1528172168638755,
    "m1_teams": 81,
    "m2_teams": 185,
    "games": 52,
@@ -405,7 +405,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.04281139443033968
+   "m1_lean": -0.04281139443033973
   }
  ],
  "combined": [
@@ -413,7 +413,7 @@
    "rank": 1,
    "team": "Drury",
    "div": 1,
-   "strength": 8.57,
+   "strength": 8.55,
    "gp": 18,
    "div_rank": 1
   },
@@ -421,15 +421,15 @@
    "rank": 2,
    "team": "Ohio",
    "div": 1,
-   "strength": 8.08,
+   "strength": 8.09,
    "gp": 20,
-   "div_rank": 4
+   "div_rank": 5
   },
   {
    "rank": 3,
    "team": "Nevada-Las Vegas",
    "div": 1,
-   "strength": 8.02,
+   "strength": 8.03,
    "gp": 17,
    "div_rank": 2
   },
@@ -453,19 +453,19 @@
   },
   {
    "rank": 6,
-   "team": "Liberty",
-   "div": 1,
-   "strength": 7.62,
-   "gp": 16,
-   "div_rank": 6
-  },
-  {
-   "rank": 7,
    "team": "Niagara",
    "div": 1,
    "strength": 7.61,
    "gp": 18,
-   "div_rank": 5
+   "div_rank": 4
+  },
+  {
+   "rank": 7,
+   "team": "Liberty",
+   "div": 1,
+   "strength": 7.54,
+   "gp": 17,
+   "div_rank": 6
   },
   {
    "rank": 8,
@@ -487,7 +487,7 @@
    "rank": 10,
    "team": "Utah",
    "div": 1,
-   "strength": 6.95,
+   "strength": 6.96,
    "gp": 17,
    "div_rank": 8
   },
@@ -495,7 +495,7 @@
    "rank": 11,
    "team": "Adrian",
    "div": 1,
-   "strength": 6.83,
+   "strength": 6.82,
    "gp": 20,
    "div_rank": 10
   },
@@ -527,7 +527,7 @@
    "rank": 15,
    "team": "West Chester",
    "div": 1,
-   "strength": 6.1,
+   "strength": 6.11,
    "gp": 16,
    "div_rank": 13
   },
@@ -537,7 +537,7 @@
    "div": 1,
    "strength": 5.98,
    "gp": 21,
-   "div_rank": 18
+   "div_rank": 17
   },
   {
    "rank": 17,
@@ -551,7 +551,7 @@
    "rank": 18,
    "team": "Lindenwood",
    "div": 2,
-   "strength": 5.68,
+   "strength": 5.67,
    "gp": 20,
    "region": "Central",
    "div_rank": 1,
@@ -561,12 +561,20 @@
    "rank": 19,
    "team": "Arizona",
    "div": 1,
-   "strength": 5.49,
+   "strength": 5.52,
    "gp": 14,
    "div_rank": 16
   },
   {
    "rank": 20,
+   "team": "Syracuse",
+   "div": 1,
+   "strength": 5.49,
+   "gp": 19,
+   "div_rank": 18
+  },
+  {
+   "rank": 21,
    "team": "Northwood",
    "div": 1,
    "strength": 5.45,
@@ -574,18 +582,10 @@
    "div_rank": 20
   },
   {
-   "rank": 21,
-   "team": "Syracuse",
-   "div": 1,
-   "strength": 5.42,
-   "gp": 18,
-   "div_rank": 17
-  },
-  {
    "rank": 22,
    "team": "Drexel",
    "div": 1,
-   "strength": 5.39,
+   "strength": 5.4,
    "gp": 17,
    "div_rank": 27
   },
@@ -593,9 +593,9 @@
    "rank": 23,
    "team": "Missouri State",
    "div": 1,
-   "strength": 5.38,
+   "strength": 5.37,
    "gp": 21,
-   "div_rank": 21
+   "div_rank": 22
   },
   {
    "rank": 24,
@@ -609,9 +609,9 @@
    "rank": 25,
    "team": "Pittsburgh",
    "div": 1,
-   "strength": 5.06,
+   "strength": 5.07,
    "gp": 19,
-   "div_rank": 23
+   "div_rank": 24
   }
  ],
  "combined_m1": 23,

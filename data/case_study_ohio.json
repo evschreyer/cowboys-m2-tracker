@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:53",
+ "generated_at": "2026-12-05T10:13",
  "model": {
   "params": {
    "k": 2,
@@ -757,33 +757,33 @@
   }
  },
  "standing": {
-  "osu_strength": 7.642022955685716,
+  "osu_strength": 7.643527067821713,
   "m1_scale_rank": 5,
   "m1_teams": 81,
   "m1_top": [
    {
     "team": "Drury",
-    "strength": 8.57
+    "strength": 8.55
    },
    {
     "team": "Ohio",
-    "strength": 8.08
+    "strength": 8.09
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.02
+    "strength": 8.03
    },
    {
     "team": "Minot State",
     "strength": 7.91
    },
    {
-    "team": "Liberty",
-    "strength": 7.62
-   },
-   {
     "team": "Niagara",
     "strength": 7.61
+   },
+   {
+    "team": "Liberty",
+    "strength": 7.54
    },
    {
     "team": "Jamestown",
@@ -795,11 +795,11 @@
    },
    {
     "team": "Utah",
-    "strength": 6.95
+    "strength": 6.96
    },
    {
     "team": "Adrian",
-    "strength": 6.83
+    "strength": 6.82
    }
   ],
   "guest_rank": 1,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:14",
+ "generated_at": "2026-12-06T11:20",
  "players": [
   {
    "name": "Jack Budd",
@@ -540,10 +540,10 @@
    "m1_rank": 5,
    "strength": 8.13,
    "margin": -0.32,
-   "p_neutral": 0.4603,
+   "p_neutral": 0.4604,
    "p_home": 0.5016,
    "p_away": 0.4195,
-   "p_osu_stronger": 0.3607,
+   "p_osu_stronger": 0.3608,
    "common": [
     {
      "opp": "Minot State",
@@ -606,7 +606,7 @@
    "margin": 0.25,
    "p_neutral": 0.5318,
    "p_home": 0.5726,
-   "p_away": 0.4906,
+   "p_away": 0.4907,
    "p_osu_stronger": 0.6089,
    "common": [],
    "common_margin": null,
@@ -641,9 +641,9 @@
    "strength": 6.79,
    "margin": 1.03,
    "p_neutral": 0.6268,
-   "p_home": 0.6652,
-   "p_away": 0.587,
-   "p_osu_stronger": 0.8741,
+   "p_home": 0.6653,
+   "p_away": 0.5871,
+   "p_osu_stronger": 0.8742,
    "common": [
     {
      "opp": "Ohio",

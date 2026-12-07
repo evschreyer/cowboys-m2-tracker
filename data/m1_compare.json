@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T11:19",
+ "generated_at": "2026-12-07T16:00",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.813718279969185,
+  "strength": 7.841289361230954,
   "gp": 21
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 9,
   "p025": 1,
   "p975": 12,
-  "p_top10": 0.9435,
+  "p_top10": 0.94725,
   "top": [
    {
     "team": "Drury",
@@ -35,7 +35,7 @@
    },
    {
     "team": "Minot State",
-    "strength": 7.73,
+    "strength": 7.74,
     "m1_rank": 3
    },
    {
@@ -50,22 +50,22 @@
    },
    {
     "team": "Jamestown",
-    "strength": 7.13,
+    "strength": 7.14,
     "m1_rank": 6
    },
    {
     "team": "Calvin",
     "strength": 6.93,
-    "m1_rank": 10
+    "m1_rank": 9
    },
    {
     "team": "Adrian",
     "strength": 6.79,
-    "m1_rank": 9
+    "m1_rank": 10
    },
    {
     "team": "Utah",
-    "strength": 6.78,
+    "strength": 6.79,
     "m1_rank": 8
    }
   ]
@@ -140,8 +140,8 @@
    "ga": 3,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 14,
-   "p_osu": 0.6064,
+   "opp_m1_rank": 13,
+   "p_osu": 0.6065,
    "surprise_bits": 0.72,
    "shots_for": 35,
    "shots_against": 27,
@@ -157,8 +157,8 @@
    "ga": 1,
    "ot": false,
    "result": "W",
-   "opp_m1_rank": 14,
-   "p_osu": 0.6489,
+   "opp_m1_rank": 13,
+   "p_osu": 0.649,
    "surprise_bits": 0.62,
    "shots_for": 47,
    "shots_against": 28,
@@ -175,7 +175,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 5,
-   "p_osu": 0.2489,
+   "p_osu": 0.249,
    "surprise_bits": 2.01,
    "shots_for": 30,
    "shots_against": 36,
@@ -192,7 +192,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 5,
-   "p_osu": 0.2734,
+   "p_osu": 0.2733,
    "surprise_bits": 1.87,
    "shots_for": 27,
    "shots_against": 34,
@@ -209,7 +209,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 44,
-   "p_osu": 0.7878,
+   "p_osu": 0.7875,
    "surprise_bits": 0.34,
    "shots_for": 51,
    "shots_against": 33,
@@ -226,7 +226,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 44,
-   "p_osu": 0.8329,
+   "p_osu": 0.8327,
    "surprise_bits": 0.26,
    "shots_for": 54,
    "shots_against": 30,
@@ -260,8 +260,8 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 3,
-   "p_osu": 0.4242,
-   "surprise_bits": 1.24,
+   "p_osu": 0.4251,
+   "surprise_bits": 1.23,
    "shots_for": 40,
    "shots_against": 26,
    "pp": "2/6",
@@ -315,14 +315,14 @@
    "teams": 25
   },
   "m1_all": {
-   "gf": 3.6852736027472295,
-   "ga": 3.6815949726567774,
-   "shots_for": 35.49004972999037,
-   "shots_against": 35.65371785346983,
-   "shot_share": 0.5007325470243292,
-   "save_pct": 0.8986693001313545,
-   "pp_pct": 0.26303068713131766,
-   "pk_pct": 0.7188473708791353,
+   "gf": 3.691998838200535,
+   "ga": 3.6848816100321087,
+   "shots_for": 35.52658754866326,
+   "shots_against": 35.6665858053356,
+   "shot_share": 0.5009337451727496,
+   "save_pct": 0.8986557438350037,
+   "pp_pct": 0.2634665465689048,
+   "pk_pct": 0.7189670450841618,
    "teams": 81
   }
  },
@@ -411,10 +411,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.1668891399989882,
-   "m2_mean": 0.2704825016110478,
-   "gap": 3.5464066383879405,
-   "top25_gap": 2.120014574249026,
+   "m1_mean": 3.162891921874914,
+   "m2_mean": 0.2769096320994565,
+   "gap": 3.535982289775457,
+   "top25_gap": 2.1155824863794384,
    "m1_teams": 81,
    "m2_teams": 186,
    "games": 52,
@@ -422,7 +422,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.04281139443033968
+   "m1_lean": -0.04281588364093157
   }
  ],
  "combined": [
@@ -454,7 +454,7 @@
    "rank": 4,
    "team": "Oklahoma State",
    "div": 2,
-   "strength": 7.81,
+   "strength": 7.84,
    "gp": 21,
    "region": "West",
    "div_rank": 1,
@@ -464,7 +464,7 @@
    "rank": 5,
    "team": "Minot State",
    "div": 1,
-   "strength": 7.73,
+   "strength": 7.74,
    "gp": 20,
    "div_rank": 3
   },
@@ -488,7 +488,7 @@
    "rank": 8,
    "team": "Jamestown",
    "div": 1,
-   "strength": 7.13,
+   "strength": 7.14,
    "gp": 17,
    "div_rank": 6
   },
@@ -498,7 +498,7 @@
    "div": 1,
    "strength": 6.93,
    "gp": 17,
-   "div_rank": 10
+   "div_rank": 9
   },
   {
    "rank": 10,
@@ -506,13 +506,13 @@
    "div": 1,
    "strength": 6.79,
    "gp": 20,
-   "div_rank": 9
+   "div_rank": 10
   },
   {
    "rank": 11,
    "team": "Utah",
    "div": 1,
-   "strength": 6.78,
+   "strength": 6.79,
    "gp": 18,
    "div_rank": 8
   },
@@ -520,7 +520,7 @@
    "rank": 12,
    "team": "Maryville",
    "div": 1,
-   "strength": 6.74,
+   "strength": 6.75,
    "gp": 15,
    "div_rank": 11
   },
@@ -528,7 +528,7 @@
    "rank": 13,
    "team": "Purdue Northwest",
    "div": 1,
-   "strength": 6.39,
+   "strength": 6.4,
    "gp": 14,
    "div_rank": 15
   },
@@ -536,7 +536,7 @@
    "rank": 14,
    "team": "Mary",
    "div": 1,
-   "strength": 6.3,
+   "strength": 6.33,
    "gp": 19,
    "div_rank": 12
   },
@@ -546,7 +546,7 @@
    "div": 1,
    "strength": 6.13,
    "gp": 17,
-   "div_rank": 13
+   "div_rank": 14
   },
   {
    "rank": 16,
@@ -558,6 +558,16 @@
   },
   {
    "rank": 17,
+   "team": "Lindenwood",
+   "div": 2,
+   "strength": 5.86,
+   "gp": 22,
+   "region": "Central",
+   "div_rank": 1,
+   "m2_national": 2
+  },
+  {
+   "rank": 18,
    "team": "Arizona",
    "div": 1,
    "strength": 5.79,
@@ -565,22 +575,12 @@
    "div_rank": 16
   },
   {
-   "rank": 18,
-   "team": "Lindenwood",
-   "div": 2,
-   "strength": 5.7,
-   "gp": 20,
-   "region": "Central",
-   "div_rank": 1,
-   "m2_national": 2
-  },
-  {
    "rank": 19,
    "team": "Midland",
    "div": 1,
-   "strength": 5.63,
+   "strength": 5.64,
    "gp": 19,
-   "div_rank": 14
+   "div_rank": 13
   },
   {
    "rank": 20,
@@ -594,7 +594,7 @@
    "rank": 21,
    "team": "Syracuse",
    "div": 1,
-   "strength": 5.4,
+   "strength": 5.39,
    "gp": 20,
    "div_rank": 18
   },
@@ -602,7 +602,7 @@
    "rank": 22,
    "team": "Missouri State",
    "div": 1,
-   "strength": 5.37,
+   "strength": 5.38,
    "gp": 22,
    "div_rank": 20
   },
@@ -610,9 +610,9 @@
    "rank": 23,
    "team": "Drexel",
    "div": 1,
-   "strength": 5.22,
+   "strength": 5.2,
    "gp": 18,
-   "div_rank": 28
+   "div_rank": 29
   },
   {
    "rank": 24,

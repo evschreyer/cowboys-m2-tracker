@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09T17:34",
+ "generated_at": "2026-12-10T19:45",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.861323477195435,
+  "strength": 7.877353189773099,
   "gp": 21
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 9,
   "p025": 1,
   "p975": 12,
-  "p_top10": 0.9465,
+  "p_top10": 0.94825,
   "top": [
    {
     "team": "Drury",
@@ -25,12 +25,12 @@
    },
    {
     "team": "Ohio",
-    "strength": 8.14,
+    "strength": 8.15,
     "m1_rank": 5
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 8.02,
+    "strength": 8.03,
     "m1_rank": 2
    },
    {
@@ -50,7 +50,7 @@
    },
    {
     "team": "Jamestown",
-    "strength": 7.15,
+    "strength": 7.16,
     "m1_rank": 6
    },
    {
@@ -60,12 +60,12 @@
    },
    {
     "team": "Utah",
-    "strength": 6.83,
+    "strength": 6.84,
     "m1_rank": 8
    },
    {
     "team": "Adrian",
-    "strength": 6.8,
+    "strength": 6.81,
     "m1_rank": 10
    }
   ]
@@ -107,7 +107,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 21,
-   "p_osu": 0.6022,
+   "p_osu": 0.603,
    "surprise_bits": 0.73,
    "shots_for": 67,
    "shots_against": 25,
@@ -124,7 +124,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 21,
-   "p_osu": 0.7652,
+   "p_osu": 0.7656,
    "surprise_bits": 0.39,
    "shots_for": 45,
    "shots_against": 23,
@@ -141,7 +141,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 13,
-   "p_osu": 0.6081,
+   "p_osu": 0.6085,
    "surprise_bits": 0.72,
    "shots_for": 35,
    "shots_against": 27,
@@ -158,7 +158,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 13,
-   "p_osu": 0.6502,
+   "p_osu": 0.6505,
    "surprise_bits": 0.62,
    "shots_for": 47,
    "shots_against": 28,
@@ -175,7 +175,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 5,
-   "p_osu": 0.25,
+   "p_osu": 0.2503,
    "surprise_bits": 2.0,
    "shots_for": 30,
    "shots_against": 36,
@@ -192,7 +192,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 5,
-   "p_osu": 0.2742,
+   "p_osu": 0.2745,
    "surprise_bits": 1.87,
    "shots_for": 27,
    "shots_against": 34,
@@ -209,7 +209,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 44,
-   "p_osu": 0.7881,
+   "p_osu": 0.7882,
    "surprise_bits": 0.34,
    "shots_for": 51,
    "shots_against": 33,
@@ -226,7 +226,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 44,
-   "p_osu": 0.8331,
+   "p_osu": 0.8333,
    "surprise_bits": 0.26,
    "shots_for": 54,
    "shots_against": 30,
@@ -411,10 +411,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.1842006770661793,
-   "m2_mean": 0.2960191084132408,
-   "gap": 3.5381815686529383,
-   "top25_gap": 2.0885229414163224,
+   "m1_mean": 3.186989055413285,
+   "m2_mean": 0.30895566125997975,
+   "gap": 3.5280333941533053,
+   "top25_gap": 2.0770504081043373,
    "m1_teams": 81,
    "m2_teams": 187,
    "games": 52,
@@ -422,7 +422,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.042664791226407525
+   "m1_lean": -0.042658221926791896
   }
  ],
  "combined": [
@@ -438,7 +438,7 @@
    "rank": 2,
    "team": "Ohio",
    "div": 1,
-   "strength": 8.14,
+   "strength": 8.15,
    "gp": 21,
    "div_rank": 5
   },
@@ -446,7 +446,7 @@
    "rank": 3,
    "team": "Nevada-Las Vegas",
    "div": 1,
-   "strength": 8.02,
+   "strength": 8.03,
    "gp": 17,
    "div_rank": 2
   },
@@ -454,7 +454,7 @@
    "rank": 4,
    "team": "Oklahoma State",
    "div": 2,
-   "strength": 7.86,
+   "strength": 7.88,
    "gp": 21,
    "region": "West",
    "div_rank": 1,
@@ -488,7 +488,7 @@
    "rank": 8,
    "team": "Jamestown",
    "div": 1,
-   "strength": 7.15,
+   "strength": 7.16,
    "gp": 17,
    "div_rank": 6
   },
@@ -504,7 +504,7 @@
    "rank": 10,
    "team": "Utah",
    "div": 1,
-   "strength": 6.83,
+   "strength": 6.84,
    "gp": 18,
    "div_rank": 8
   },
@@ -512,7 +512,7 @@
    "rank": 11,
    "team": "Adrian",
    "div": 1,
-   "strength": 6.8,
+   "strength": 6.81,
    "gp": 20,
    "div_rank": 10
   },
@@ -536,7 +536,7 @@
    "rank": 14,
    "team": "Mary",
    "div": 1,
-   "strength": 6.34,
+   "strength": 6.35,
    "gp": 19,
    "div_rank": 12
   },
@@ -552,7 +552,7 @@
    "rank": 16,
    "team": "Kentucky",
    "div": 1,
-   "strength": 6.03,
+   "strength": 6.04,
    "gp": 22,
    "div_rank": 17
   },
@@ -560,7 +560,7 @@
    "rank": 17,
    "team": "Lindenwood",
    "div": 2,
-   "strength": 5.9,
+   "strength": 5.91,
    "gp": 22,
    "region": "Central",
    "div_rank": 1,
@@ -586,7 +586,7 @@
    "rank": 20,
    "team": "Northwood",
    "div": 1,
-   "strength": 5.61,
+   "strength": 5.62,
    "gp": 22,
    "div_rank": 23
   },
@@ -604,7 +604,7 @@
    "rank": 22,
    "team": "Missouri State",
    "div": 1,
-   "strength": 5.42,
+   "strength": 5.43,
    "gp": 22,
    "div_rank": 20
   },
@@ -612,7 +612,7 @@
    "rank": 23,
    "team": "Syracuse",
    "div": 1,
-   "strength": 5.4,
+   "strength": 5.41,
    "gp": 20,
    "div_rank": 18
   },

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:59",
+ "generated_at": "2026-12-12T08:13",
  "rarity": {
   "series": [
    {
@@ -670,7 +670,7 @@
   {
    "season": "2026-27",
    "team": "Oklahoma State",
-   "strength": 8.0,
+   "strength": 7.99,
    "m1_equiv": 3,
    "m1_teams": 81,
    "above_m2_avg": 7.69,
@@ -807,13 +807,13 @@
    "m1_25": 4.964
   },
   {
-   "date": "2026-12-12",
-   "osu": 7.996,
+   "date": "2026-12-13",
+   "osu": 7.995,
    "gp": 22,
    "m1_equiv": 3,
-   "m1_1": 8.623,
-   "m1_10": 6.798,
-   "m1_25": 4.946
+   "m1_1": 8.617,
+   "m1_10": 6.796,
+   "m1_25": 4.952
   }
  ],
  "odds": {
@@ -989,7 +989,7 @@
   "ohio_season_sv": 0.9232409381663113,
   "ohio_pp_season": 0.3492063492063492,
   "ohio_pp_expected": 2.79,
-  "m1_avg_sv": 0.8987194539854564,
+  "m1_avg_sv": 0.8986866443047467,
   "gsaa_vs_m1_avg": 4.09
  },
  "goalies": [
@@ -1026,9 +1026,9 @@
   }
  ],
  "comeback": {
-  "games": 280,
+  "games": 281,
   "road_wins": 66,
-  "rate": 0.2357142857142857
+  "rate": 0.23487544483985764
  },
  "counterfactual": [
   {
@@ -1073,22 +1073,22 @@
   },
   {
    "team": "Adrian",
-   "actual": 8,
+   "actual": 10,
    "with_osu": 9
   },
   {
    "team": "Calvin",
-   "actual": 11,
+   "actual": 9,
    "with_osu": 10
   },
   {
    "team": "Maryville",
-   "actual": 9,
+   "actual": 11,
    "with_osu": 11
   },
   {
    "team": "Utah",
-   "actual": 10,
+   "actual": 8,
    "with_osu": 12
   }
  ],
@@ -1102,14 +1102,14 @@
     "date": "2026-12-12",
     "opp": "Nevada-Las Vegas",
     "home": false,
-    "p": 0.474,
+    "p": 0.4733,
     "opp_m1_rank": 2
    },
    {
     "date": "2027-01-30",
     "opp": "Oklahoma",
     "home": true,
-    "p": 0.9581,
+    "p": 0.958,
     "opp_m1_rank": 54
    },
    {
@@ -1133,13 +1133,13 @@
   "record_holder": "Mary (2022-23)",
   "p_break": 1.0,
   "p_tie_or_break": 1.0,
-  "p_perfect": 0.29693,
+  "p_perfect": 0.29646,
   "dist": [
    0.00081,
-   0.02601,
-   0.19319,
-   0.48306,
-   0.29693
+   0.02606,
+   0.19341,
+   0.48326,
+   0.29646
   ]
  }
 }

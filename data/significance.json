@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-12T00:00",
+ "generated_at": "2026-12-12T08:15",
  "ladder": {
   "date": "2026-12-13",
-  "strength": 7.996,
+  "strength": 7.995,
   "sd": 0.612,
   "gp": 22,
   "rows": [
    {
     "key": "avg_m1",
     "label": "An average M1 team",
-    "benchmark": 3.831,
-    "z": 6.8,
-    "p": 5.217049015016073e-12,
+    "benchmark": 3.832,
+    "z": 6.798,
+    "p": 5.2912119130610336e-12,
     "verdict": "Proven"
    },
    {
     "key": "m1_25",
     "label": "M1's No. 25 team",
-    "benchmark": 4.946,
-    "z": 4.98,
-    "p": 3.179456905533229e-07,
+    "benchmark": 4.952,
+    "z": 4.968,
+    "p": 3.373673966855506e-07,
     "verdict": "Proven"
    },
    {
     "key": "typical_best_m2",
     "label": "A typical season-best M2 team (2022-23 to 2025-26)",
     "benchmark": 6.088,
-    "z": 3.116,
-    "p": 0.0009170052629519088,
+    "z": 3.114,
+    "p": 0.0009213764743020159,
     "verdict": "Proven"
    },
    {
     "key": "m1_10",
     "label": "M1's No. 10 team",
-    "benchmark": 6.798,
-    "z": 1.955,
-    "p": 0.025268679441831976,
+    "benchmark": 6.796,
+    "z": 1.958,
+    "p": 0.025111962981050562,
     "verdict": "Likely"
    },
    {
     "key": "best_prev_m2",
     "label": "The best previous M2 team-season (Lindenwood 2025-26)",
     "benchmark": 6.998,
-    "z": 1.628,
-    "p": 0.05171491474973988,
+    "z": 1.627,
+    "p": 0.051863685634396584,
     "verdict": "Likely"
    }
   ]
@@ -220,15 +220,15 @@
   },
   {
    "date": "2026-12-13",
-   "strength": 7.996,
+   "strength": 7.995,
    "sd": 0.612,
    "gp": 22,
    "z": {
-    "avg_m1": 6.8,
-    "m1_25": 4.98,
-    "typical_best_m2": 3.116,
-    "m1_10": 1.955,
-    "best_prev_m2": 1.628
+    "avg_m1": 6.798,
+    "m1_25": 4.968,
+    "typical_best_m2": 3.114,
+    "m1_10": 1.958,
+    "best_prev_m2": 1.627
    }
   }
  ],
@@ -236,12 +236,12 @@
   "strength": {
    "rank": 1,
    "of": 918,
-   "value": 7.996,
+   "value": 7.995,
    "top": [
     {
      "season": "2026-27",
      "team": "Oklahoma State",
-     "value": 7.996
+     "value": 7.995
     },
     {
      "season": "2025-26",
@@ -261,7 +261,7 @@
     {
      "season": "2026-27",
      "team": "Lindenwood",
-     "value": 5.921
+     "value": 5.92
     }
    ]
   },
@@ -546,7 +546,7 @@
    "season": "2024-25",
    "team": "Lindenwood",
    "strength": 6.53,
-   "p_osu_stronger": 0.969
+   "p_osu_stronger": 0.968
   },
   {
    "season": "2025-26",
@@ -648,7 +648,7 @@
     "home": false,
     "gf": 13,
     "ga": 0,
-    "rating": 11.96
+    "rating": 11.94
    },
    {
     "date": "2026-10-17",
@@ -657,7 +657,7 @@
     "home": false,
     "gf": 4,
     "ga": 0,
-    "rating": 8.96
+    "rating": 8.94
    },
    {
     "date": "2026-10-30",
@@ -756,7 +756,7 @@
     "home": false,
     "gf": 5,
     "ga": 2,
-    "rating": 11.19
+    "rating": 11.2
    }
   ],
   "share25": 0.9545454545454546,
@@ -911,20 +911,20 @@
     "games": 18
    },
    {
-    "team": "Kentucky",
-    "osu": false,
-    "lead": 0.567,
-    "trail": 0.201,
-    "never_trailed": 8,
-    "games": 22
-   },
-   {
     "team": "Adrian",
     "osu": false,
     "lead": 0.545,
     "trail": 0.237,
     "never_trailed": 13,
     "games": 20
+   },
+   {
+    "team": "Kentucky",
+    "osu": false,
+    "lead": 0.542,
+    "trail": 0.21,
+    "never_trailed": 8,
+    "games": 23
    }
   ],
   "osu_lead_rank": 1,
@@ -949,8 +949,8 @@
     7,
     0
    ],
-   "title": 0.132,
-   "nationals": 0.996,
+   "title": 0.1427,
+   "nationals": 0.995,
    "h2h": [
     {
      "date": "2026-10-02",
@@ -995,8 +995,8 @@
     4,
     0
    ],
-   "title": 0.0977,
-   "nationals": 0.9993,
+   "title": 0.0967,
+   "nationals": 0.999,
    "h2h": [],
    "upcoming": [],
    "common": 1,
@@ -1009,14 +1009,14 @@
    "strength": 4.98,
    "sd": 0.64,
    "p_osu_stronger": 1.0,
-   "p_osu_neutral": 0.83,
+   "p_osu_neutral": 0.829,
    "record": [
     17,
     3,
     0
    ],
-   "title": 0.051,
-   "nationals": 0.8897,
+   "title": 0.0513,
+   "nationals": 0.888,
    "h2h": [],
    "upcoming": [],
    "common": 1,
@@ -1035,8 +1035,8 @@
     8,
     0
    ],
-   "title": 0.0313,
-   "nationals": 0.955,
+   "title": 0.0327,
+   "nationals": 0.95,
    "h2h": [],
    "upcoming": [],
    "common": 1,
@@ -1046,7 +1046,7 @@
   {
    "team": "Weber State",
    "region": "West",
-   "strength": 4.24,
+   "strength": 4.23,
    "sd": 0.59,
    "p_osu_stronger": 1.0,
    "p_osu_neutral": 0.883,
@@ -1056,7 +1056,7 @@
     0
    ],
    "title": 0.0147,
-   "nationals": 0.7107,
+   "nationals": 0.7237,
    "h2h": [],
    "upcoming": [],
    "common": 1,
@@ -1075,8 +1075,8 @@
     3,
     0
    ],
-   "title": 0.0137,
-   "nationals": 0.497,
+   "title": 0.0143,
+   "nationals": 0.494,
    "h2h": [
     {
      "date": "2026-09-10",
@@ -1101,17 +1101,17 @@
   {
    "team": "Montana State",
    "region": "West",
-   "strength": 4.19,
+   "strength": 4.18,
    "sd": 0.56,
    "p_osu_stronger": 1.0,
-   "p_osu_neutral": 0.886,
+   "p_osu_neutral": 0.887,
    "record": [
     21,
     6,
     0
    ],
-   "title": 0.013,
-   "nationals": 0.7327,
+   "title": 0.0123,
+   "nationals": 0.7197,
    "h2h": [],
    "upcoming": [],
    "common": 0,
@@ -1130,8 +1130,8 @@
     1,
     0
    ],
-   "title": 0.0053,
-   "nationals": 0.321,
+   "title": 0.005,
+   "nationals": 0.309,
    "h2h": [],
    "upcoming": [],
    "common": 0,
@@ -1142,14 +1142,14 @@
  "osu_title": {
   "team": "Oklahoma State",
   "region": "West",
-  "strength": 8.0,
+  "strength": 7.99,
   "auto_bid": 1.0,
   "regionals": 0.0,
   "regional_title": 0.0,
   "nationals": 1.0,
-  "semis": 0.7923333333333333,
-  "final": 0.7043333333333334,
-  "champion": 0.552,
+  "semis": 0.7893333333333333,
+  "final": 0.697,
+  "champion": 0.5426666666666666,
   "eligible": true,
   "scheduled_m2": 16
  },
@@ -1158,106 +1158,106 @@
    {
     "team": "Florida Gulf Coast",
     "region": "Southeast",
-    "p": 0.83
+    "p": 0.8407
    },
    {
     "team": "Arkansas",
     "region": "Central",
-    "p": 0.2847
+    "p": 0.2733
    },
    {
     "team": "Sault",
     "region": "Central",
-    "p": 0.1547
+    "p": 0.1623
    },
    {
     "team": "West Chester",
     "region": "Northeast",
-    "p": 0.15
+    "p": 0.149
    },
    {
     "team": "Boston",
     "region": "Northeast",
-    "p": 0.124
+    "p": 0.1337
    },
    {
-    "team": "Northeastern",
+    "team": "Boston",
     "region": "Northeast",
-    "p": 0.1013
-   },
-   {
-    "team": "South Dakota State",
-    "region": "Central",
-    "p": 0.1
-   },
-   {
-    "team": "South Carolina",
-    "region": "Southeast",
-    "p": 0.1
-   }
-  ],
-  "semi": [
-   {
-    "team": "Niagara",
-    "region": "Northeast",
-    "p": 0.0757
-   },
-   {
-    "team": "Army (West Point)",
-    "region": "Northeast",
-    "p": 0.0727
+    "p": 0.1023
    },
    {
     "team": "Wisconsin",
     "region": "Central",
-    "p": 0.072
+    "p": 0.1003
+   },
+   {
+    "team": "South Dakota State",
+    "region": "Central",
+    "p": 0.0993
+   }
+  ],
+  "semi": [
+   {
+    "team": "Army (West Point)",
+    "region": "Northeast",
+    "p": 0.081
+   },
+   {
+    "team": "Wisconsin",
+    "region": "Central",
+    "p": 0.0697
+   },
+   {
+    "team": "Niagara",
+    "region": "Northeast",
+    "p": 0.068
    },
    {
     "team": "Bentley",
     "region": "Northeast",
-    "p": 0.0533
+    "p": 0.0487
    },
    {
     "team": "Montana State",
     "region": "West",
-    "p": 0.043
+    "p": 0.0457
    },
    {
     "team": "Weber State",
     "region": "West",
-    "p": 0.041
+    "p": 0.0417
    },
    {
     "team": "Tampa",
     "region": "Southeast",
-    "p": 0.0393
+    "p": 0.0403
    },
    {
     "team": "South Carolina",
     "region": "Southeast",
-    "p": 0.0337
+    "p": 0.0403
    }
   ],
   "final": [
    {
     "team": "Lindenwood",
     "region": "Central",
-    "p": 0.2533
+    "p": 0.2413
    },
    {
     "team": "Liberty",
     "region": "Southeast",
-    "p": 0.167
+    "p": 0.1697
    },
    {
     "team": "Wisconsin",
     "region": "Central",
-    "p": 0.0787
+    "p": 0.0777
    },
    {
     "team": "Weber State",
     "region": "West",
-    "p": 0.029
+    "p": 0.036
    },
    {
     "team": "Montana State",
@@ -1265,24 +1265,24 @@
     "p": 0.0267
    },
    {
-    "team": "Tampa",
-    "region": "Southeast",
-    "p": 0.02
-   },
-   {
     "team": "Arkansas",
     "region": "Central",
-    "p": 0.0167
+    "p": 0.0183
    },
    {
     "team": "South Carolina",
     "region": "Southeast",
-    "p": 0.0167
+    "p": 0.0173
+   },
+   {
+    "team": "Florida Gulf Coast",
+    "region": "Southeast",
+    "p": 0.013
    }
   ]
  },
  "osu": {
-  "strength": 8.0,
+  "strength": 7.99,
   "sd": 0.61,
   "gp": 22
  }

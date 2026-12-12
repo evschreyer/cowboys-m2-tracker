@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:00",
+ "generated_at": "2026-12-12T08:14",
  "players": [
   {
    "name": "Jack Budd",
@@ -424,11 +424,11 @@
    "team": "Drury",
    "m1_rank": 1,
    "strength": 8.62,
-   "margin": -0.63,
-   "p_neutral": 0.4216,
-   "p_home": 0.4624,
-   "p_away": 0.3816,
-   "p_osu_stronger": 0.2419,
+   "margin": -0.62,
+   "p_neutral": 0.4223,
+   "p_home": 0.4631,
+   "p_away": 0.3823,
+   "p_osu_stronger": 0.2439,
    "common": [
     {
      "opp": "Midland",
@@ -456,11 +456,11 @@
    "team": "Nevada-Las Vegas",
    "m1_rank": 2,
    "strength": 7.87,
-   "margin": 0.13,
-   "p_neutral": 0.5163,
-   "p_home": 0.5573,
-   "p_away": 0.4751,
-   "p_osu_stronger": 0.5569,
+   "margin": 0.12,
+   "p_neutral": 0.5156,
+   "p_home": 0.5566,
+   "p_away": 0.4744,
+   "p_osu_stronger": 0.5543,
    "common": [
     {
      "opp": "Minot State",
@@ -488,11 +488,11 @@
    "team": "Minot State",
    "m1_rank": 3,
    "strength": 7.79,
-   "margin": 0.21,
-   "p_neutral": 0.5261,
-   "p_home": 0.5671,
-   "p_away": 0.4847,
-   "p_osu_stronger": 0.5934,
+   "margin": 0.2,
+   "p_neutral": 0.5255,
+   "p_home": 0.5665,
+   "p_away": 0.4841,
+   "p_osu_stronger": 0.5913,
    "common": [
     {
      "opp": "Midland",
@@ -530,10 +530,10 @@
    "m1_rank": 4,
    "strength": 8.15,
    "margin": -0.16,
-   "p_neutral": 0.4804,
-   "p_home": 0.5217,
-   "p_away": 0.4393,
-   "p_osu_stronger": 0.4294,
+   "p_neutral": 0.4803,
+   "p_home": 0.5216,
+   "p_away": 0.4392,
+   "p_osu_stronger": 0.4291,
    "common": [
     {
      "opp": "Minot State",
@@ -562,10 +562,10 @@
    "m1_rank": 5,
    "strength": 7.53,
    "margin": 0.46,
-   "p_neutral": 0.5579,
-   "p_home": 0.5984,
-   "p_away": 0.5169,
-   "p_osu_stronger": 0.6969,
+   "p_neutral": 0.5577,
+   "p_home": 0.5981,
+   "p_away": 0.5166,
+   "p_osu_stronger": 0.6961,
    "common": [
     {
      "opp": "Minot State",
@@ -594,10 +594,10 @@
    "m1_rank": 6,
    "strength": 7.59,
    "margin": 0.41,
-   "p_neutral": 0.5511,
+   "p_neutral": 0.5512,
    "p_home": 0.5917,
-   "p_away": 0.51,
-   "p_osu_stronger": 0.6733,
+   "p_away": 0.5101,
+   "p_osu_stronger": 0.6735,
    "common": [],
    "common_margin": null,
    "played": 0
@@ -608,9 +608,9 @@
    "strength": 7.12,
    "margin": 0.88,
    "p_neutral": 0.6087,
-   "p_home": 0.6478,
+   "p_home": 0.6477,
    "p_away": 0.5685,
-   "p_osu_stronger": 0.8326,
+   "p_osu_stronger": 0.8325,
    "common": [
     {
      "opp": "Midland",
@@ -644,69 +644,14 @@
    "played": 0
   },
   {
-   "team": "Adrian",
-   "m1_rank": 8,
-   "strength": 6.81,
-   "margin": 1.18,
-   "p_neutral": 0.6458,
-   "p_home": 0.6835,
-   "p_away": 0.6066,
-   "p_osu_stronger": 0.9095,
-   "common": [
-    {
-     "opp": "Ohio",
-     "div": 1,
-     "osu": 1.83,
-     "them": -1.5,
-     "diff": 3.33,
-     "osu_games": 2,
-     "their_games": 2
-    }
-   ],
-   "common_margin": 3.33,
-   "played": 0
-  },
-  {
-   "team": "Maryville",
-   "m1_rank": 9,
-   "strength": 6.78,
-   "margin": 1.22,
-   "p_neutral": 0.6491,
-   "p_home": 0.6864,
-   "p_away": 0.6102,
-   "p_osu_stronger": 0.9002,
-   "common": [
-    {
-     "opp": "Minot State",
-     "div": 1,
-     "osu": 1.83,
-     "them": -5.33,
-     "diff": 7.16,
-     "osu_games": 2,
-     "their_games": 1
-    },
-    {
-     "opp": "Ohio",
-     "div": 1,
-     "osu": 1.83,
-     "them": -2.83,
-     "diff": 4.66,
-     "osu_games": 2,
-     "their_games": 2
-    }
-   ],
-   "common_margin": 5.91,
-   "played": 0
-  },
-  {
    "team": "Utah",
-   "m1_rank": 10,
+   "m1_rank": 8,
    "strength": 6.8,
    "margin": 1.2,
-   "p_neutral": 0.647,
-   "p_home": 0.6846,
-   "p_away": 0.6079,
-   "p_osu_stronger": 0.9063,
+   "p_neutral": 0.6472,
+   "p_home": 0.6848,
+   "p_away": 0.6081,
+   "p_osu_stronger": 0.9066,
    "common": [
     {
      "opp": "Nevada-Las Vegas",
@@ -729,10 +674,46 @@
    ],
    "common_margin": 5.25,
    "played": 0
+  },
+  {
+   "team": "Calvin",
+   "m1_rank": 9,
+   "strength": 6.93,
+   "margin": 1.06,
+   "p_neutral": 0.6309,
+   "p_home": 0.6691,
+   "p_away": 0.5914,
+   "p_osu_stronger": 0.8756,
+   "common": [],
+   "common_margin": null,
+   "played": 0
+  },
+  {
+   "team": "Adrian",
+   "m1_rank": 10,
+   "strength": 6.81,
+   "margin": 1.18,
+   "p_neutral": 0.6456,
+   "p_home": 0.6833,
+   "p_away": 0.6064,
+   "p_osu_stronger": 0.9093,
+   "common": [
+    {
+     "opp": "Ohio",
+     "div": 1,
+     "osu": 1.83,
+     "them": -1.5,
+     "diff": 3.33,
+     "osu_games": 2,
+     "their_games": 2
+    }
+   ],
+   "common_margin": 3.33,
+   "played": 0
   }
  ],
  "osu_strength": {
-  "osu": 8.0,
+  "osu": 7.99,
   "osu_sd": 0.61
  },
  "significance": {

@@ -6,6 +6,7 @@
   - per-game stats: OSU (all games, vs M1 only) vs M1 average / top 25 / top 5
   - the M1-M2 gap by season and M2's record vs M1
   - an unofficial combined M1+M2 top 25
+  - projections for OSU's remaining games vs M1 teams (engine/m1proj.py) and a matchup sheet per opponent
 Usage: python3 scripts/build_m1_compare.py
 """
 from __future__ import annotations
@@ -22,7 +23,8 @@ from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from engine.allgames import MEN_SEASONS  # noqa: E402
+from engine import m1proj  # noqa: E402
+from engine.allgames import MEN_SEASONS, load_feed  # noqa: E402
 from engine.m1rank import m1_games, ranking  # noqa: E402
 from engine.xdiv import FITTED, build_chain  # noqa: E402
 
@@ -34,7 +36,7 @@ MIN_GP = 5
 
 def short(t: str) -> str:
     n = t[3:] if t[:2] in ("M1", "M2", "M3") else t
-    for a, b in (("University of ", ""), (" University", ""), ("The ", ""), (" College", "")):
+    for a, b in (("University of ", ""), (" University", ""), ("The ", ""), (" College", ""), ("Nevada-Las Vegas", "UNLV")):
         n = n.replace(a, b)
     return n
 
@@ -67,6 +69,38 @@ def mean_profile(profiles: list[dict]) -> dict:
         out[k] = statistics.mean(v) if v else None
     out["teams"] = len([p for p in profiles if p])
     return out
+
+
+def results(team: str, gs: list) -> list[dict]:
+    """A team's games in date order, from its side."""
+    out = []
+    for g in gs:
+        if team in (g.home, g.away):
+            home = g.home == team
+            gf, ga = (g.hg, g.ag) if home else (g.ag, g.hg)
+            out.append(dict(date=g.date, opp=g.away if home else g.home, home=home, gf=gf, ga=ga, ot=g.ot,
+                            result="W" if gf > ga else "L" if gf < ga else "T"))
+    return sorted(out, key=lambda x: x["date"])
+
+
+def record(rs: list[dict]) -> str:
+    w = sum(r["result"] == "W" for r in rs)
+    otl = sum(r["result"] == "L" and r["ot"] for r in rs)
+    t = sum(r["result"] == "T" for r in rs)
+    return "-".join(map(str, [w, len(rs) - w - otl - t] + ([otl] if otl or t else []) + ([t] if t else [])))
+
+
+def matchup(opp: str, gs: list, stats: dict, m1_rank: dict, strength: float) -> dict:
+    """The opponent's season, recent form, earlier meetings with OSU, and opponents both teams have played."""
+    ours, theirs = results(OSU, gs), results(opp, gs)
+    line = lambda r: dict(date=r["date"], opponent=short(r["opp"]), home=r["home"], gf=r["gf"], ga=r["ga"], ot=r["ot"], result=r["result"])
+    common = []
+    for t in sorted({r["opp"] for r in ours} & {r["opp"] for r in theirs}, key=lambda t: m1_rank.get(t[3:], 999)):
+        side = lambda rs: [line(r) for r in rs if r["opp"] == t]
+        common.append(dict(team=short(t), m1_rank=m1_rank.get(t[3:]) if t.startswith("M1 ") else None, osu=side(ours), opp=side(theirs)))
+    return dict(opponent=short(opp), m1_rank=m1_rank.get(opp[3:]), record=record(theirs), strength=round(strength, 2),
+                stats=profile(opp, gs, stats), last5=[line(r) for r in theirs[-5:]],
+                meetings=[line(r) for r in ours if r["opp"] == opp], common=common)
 
 
 def main():
@@ -173,6 +207,27 @@ def main():
         combined.append(row)
     m1_in = sum(r["div"] == 1 for r in combined)
 
+    # ---- projections: remaining games vs M1
+    ov_path = os.path.join(ROOT, f"data/overrides_{CUR}.json")
+    excluded = set(map(str, json.load(open(ov_path)).get("exclude_game_ids", []))) if os.path.exists(ov_path) else set()
+    tally = tuple(sum(x["result"] == r for x in log) for r in "WLT")
+    pj = m1proj.project(m, load_feed(CUR), OSU, excluded, tally)
+    r3 = lambda d, *ks: {**d, **{k: round(d[k], 3) for k in ks}}
+    proj = dict(
+        games=[dict(id=g["id"], date=g["date"], start=g["start"], opponent=short(g["opp"]), home=g["home"], venue=g["venue"],
+                    opp_m1_rank=m1_rank.get(g["opp"][3:]),
+                    **{k: round(g[k], 3) for k in ("margin", "p", "p_lo", "p_hi", "reg_w", "ot", "reg_l", "gf", "ga")}) for g in pj["games"]],
+        series=[dict(opponent=short(x["opp"]), home=x["home"], games=x["games"], outcomes=[r3(o, "p") for o in x["outcomes"]]) for x in pj["series"]],
+        record=dict(pj["record"], exp_w=round(pj["record"]["exp_w"], 2), dist=[r3(x, "p") for x in pj["record"]["dist"]]),
+        matchups={short(t): matchup(t, G, stats, m1_rank, strength.get(t, 0.0) + FITTED.gap_12)
+                  for t in dict.fromkeys(g["opp"] for g in pj["games"])},
+    )
+    # how the model's pre-game odds have done: every M1-M2 game since 2022-23, and OSU's this season
+    seen = [(chain[s].predict(g)["p_home"], g) for s in SEASONS[1:] for g in chain[s].games if {g.hdiv, g.adiv} == {1, 2}]
+    dec = [(p, g) for p, g in seen if not g.tie]
+    proj["track"] = dict(since=SEASONS[1], games=len(dec), fav_wins=sum((p > 0.5) == (g.hg > g.ag) for p, g in dec),
+                         osu_games=len(log), osu_expected=round(sum(x["p_osu"] for x in log), 1), osu_wins=tally[0])
+
     out = dict(
         generated_at=dt.datetime.now().isoformat(timespec="minutes"),
         model=dict(gap_12=FITTED.gap_12, home_edge=FITTED.home_edge, sigma=FITTED.sigma),
@@ -182,6 +237,7 @@ def main():
                            for t in sorted(m1_teams, key=lambda t: -adj[t])[:10]]),
         guest=dict(rank=grow.rank, of=len(guest), w=grow.w, l=grow.l, t=grow.t, rank_a=grow.rank_a, rank_b=grow.rank_b),
         games=log, p_perfect=p_perfect, stats=comp, stats_coverage=coverage, gaps=gaps,
+        projection=proj,
         combined=combined, combined_m1=m1_in, combined_m2=len(combined) - m1_in,
     )
     path = os.path.join(ROOT, "data/m1_compare.json")
@@ -193,6 +249,9 @@ def main():
             json.dump(out, f, indent=1)
     print(f"OSU M1-scale #{point}/{len(m1_teams)} (80%: {q(.1)}-{q(.9)}, 95%: {q(.025)}-{q(.975)}, P(top 10) {top10:.0%}); "
           f"guest #{grow.rank}/{len(guest)}; {len(log)} games vs M1; P(perfect) {p_perfect}")
+    for g in proj["games"]:
+        print(f"  {g['date']} {'vs' if g['home'] else 'at'} {g['opponent']}: {g['p']:.0%} ({g['p_lo']:.0%}-{g['p_hi']:.0%}), margin {g['margin']:+.2f}")
+    print(f"  projected vs M1: {proj['record']['exp_w']} wins; track {proj['track']}")
     print(f"stats coverage {coverage:.0%}; combined top 25: {m1_in} M1 / {len(combined) - m1_in} M2")
     for gg in gaps:
         print(f"  {gg['season']}: avg gap {gg['gap']:.2f}, top-25 gap {gg['top25_gap']:.2f} ({gg['m1_teams']} M1 / {gg['m2_teams']} M2 teams), M2 {gg['m2_w']}-{gg['m2_l']}-{gg['m2_t']} vs M1")

@@ -163,6 +163,31 @@ input[type="number"] { width: 3.4em; font-family: var(--font-data); text-align: 
 .prob { display: inline-block; width: 60px; height: 8px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 2px; vertical-align: middle; margin-right: 6px; position: relative; overflow: hidden; }
 .prob i { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
 
+/* vs M1: upcoming games */
+.m1s { border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; display: grid; gap: 12px; }
+.m1s + .m1s { margin-top: 10px; }
+.m1s-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 18px; }
+.m1s-head h4 { margin: 0; font: 700 1.25rem/1.15 var(--font-display); letter-spacing: .01em; }
+.m1g { display: grid; grid-template-columns: 148px minmax(0, 1fr) 132px; gap: 4px 16px; align-items: center; }
+.m1g .odds { text-align: right; line-height: 1.25; }
+.m1g .odds b { font: 600 1.35rem/1.1 var(--font-data); display: block; }
+.m1bar { display: flex; gap: 2px; height: 28px; }
+.m1bar span { border-radius: 4px; display: flex; align-items: center; padding-left: 7px; font: 500 .78rem var(--font-data); min-width: 2px; white-space: nowrap; }
+.m1bar .w, .m1key .w { background: var(--accent); color: #1a0d00; }
+.m1bar .ot, .m1key .ot { background: var(--line); color: var(--fg); }
+.m1bar .l, .m1key .l { background: var(--muted); color: var(--surface); }
+.m1key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .85rem; color: var(--muted); margin-bottom: 12px; }
+.m1key i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.m1hist { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); align-items: end; gap: 6px; height: 150px; border-bottom: 1px solid var(--line); }
+.m1hist div { display: grid; align-content: end; justify-items: center; gap: 4px; height: 100%; font: .78rem var(--font-data); }
+.m1hist i { width: min(100%, 40px); background: var(--accent); border-radius: 4px 4px 0 0; min-height: 1px; }
+.m1hist-x { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 6px; text-align: center; font: .78rem var(--font-data); color: var(--muted); padding-top: 4px; }
+.m1notes { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; font-size: .9rem; }
+.form { display: flex; flex-wrap: wrap; gap: 6px; }
+.grid-mu { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 28px; align-items: start; }
+@media (max-width: 860px) { .grid-mu { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .m1g { grid-template-columns: minmax(0, 1fr) auto; } .m1g .m1bar { grid-column: 1 / -1; grid-row: 2; } .m1s { padding: 12px; } }
+
 .prose { max-width: 70ch; display: grid; gap: 10px; }
 /* Postseason bracket */
 .bracket { display: grid; grid-template-columns: repeat(4, minmax(170px, 1fr)); gap: 14px; overflow-x: auto; padding-bottom: 4px; }
@@ -316,6 +341,26 @@ pre.formula { background: var(--surface-2); border: 1px solid var(--line); borde
     <div id="m1-loading" class="loading">Loading M1 comparison…</div>
     <div id="m1-body" hidden style="display:grid;gap:18px">
       <div class="cuts" id="m1-tiles"></div>
+      <div class="panel" id="m1-proj">
+        <div class="panel-head"><h3>M1 games left</h3><span class="muted" style="font-size:.85rem">Odds update with every result</span></div>
+        <p id="m1-proj-lead" style="margin-bottom:10px;max-width:75ch"></p>
+        <div class="m1key" aria-hidden="true"><span><i class="w"></i>OSU wins in regulation</span><span><i class="ot"></i>Overtime</span><span><i class="l"></i>M1 team wins in regulation</span></div>
+        <div id="m1-proj-series"></div>
+      </div>
+      <div class="grid-2" id="m1-proj-more">
+        <div class="panel">
+          <div class="panel-head"><h3>Final record vs M1</h3><span class="muted" style="font-size:.85rem" id="m1-hist-note"></span></div>
+          <div id="m1-hist"></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>How far to trust it</h3></div>
+          <ul class="m1notes" id="m1-trust"></ul>
+        </div>
+      </div>
+      <div class="panel" id="m1-match">
+        <div class="panel-head"><h3>Matchup</h3><div class="seg" id="m1-match-seg"></div></div>
+        <div id="m1-match-body"></div>
+      </div>
       <div class="panel">
         <div class="panel-head"><h3>Every OSU game against an M1 team</h3><span class="muted" style="font-size:.85rem" id="m1-games-note"></span></div>
         <div class="tablewrap"><table id="m1-games"></table></div>
@@ -806,7 +851,8 @@ function renderM1() {
   $("#m1-tiles").innerHTML = `
     <div class="cut in"><span class="label">Rank among M1 teams · shared scale</span><span class="v">#${sc.rank} of ${sc.of}</span><span class="muted" style="font-size:.82rem">80% likely #${sc.p10}–#${sc.p90} · ${P(sc.p_top10)} chance top 10</span></div>
     <div class="cut in"><span class="label">ACHA's M1 formula, OSU added</span><span class="v">#${g.rank} of ${g.of}</span><span class="muted" style="font-size:.82rem">Ranking A #${g.rank_a}, B #${g.rank_b} · only ${g.w + g.l + g.t} games, so small-sample</span></div>
-    <div class="cut ${losses ? "out" : "in"}"><span class="label">Record vs M1 this season</span><span class="v">${wins}-${losses}${ties ? "-" + ties : ""}</span><span class="muted" style="font-size:.82rem">${d.p_perfect ? `Pre-game odds of a perfect run: ${(100 * d.p_perfect).toFixed(1)}% (1 in ${Math.round(1 / d.p_perfect)})` : "Pre-game odds in the table below"}</span></div>`;
+    <div class="cut ${losses > wins ? "out" : "in"}"><span class="label">Record vs M1 this season</span><span class="v">${wins}-${losses}${ties ? "-" + ties : ""}</span><span class="muted" style="font-size:.82rem">${d.p_perfect ? `Pre-game odds of a perfect run: ${(100 * d.p_perfect).toFixed(1)}% (1 in ${Math.round(1 / d.p_perfect)})` : d.projection && d.projection.games.length ? "Likeliest finish: " + m1Finish(d.projection.record) : "Pre-game odds in the table below"}</span></div>`;
+  renderM1Proj(d);
   $("#m1-games-note").textContent = "Odds are pre-game, from games played before each date";
   $("#m1-games").innerHTML = `<thead><tr><th>Date</th><th>Opponent</th><th class="n">Opp M1 rank</th><th>Result</th><th class="n">Shots</th><th class="n">PP</th><th class="n">Sv %</th><th class="n">Pre-game odds</th><th class="n">Surprise</th></tr></thead><tbody>` +
     d.games.map((x) => `<tr><td class="num">${dstr(x.date)}</td><td class="team">${x.home ? "vs" : "at"} ${esc(x.opponent)}</td><td class="n">${x.opp_m1_rank ? "#" + x.opp_m1_rank : "–"}</td>
@@ -818,7 +864,7 @@ function renderM1() {
   const rows = [["Goals for", "gf", f1], ["Goals against", "ga", f1], ["Shots for", "shots_for", f1], ["Shots against", "shots_against", f1], ["Shot share", "shot_share", fp], ["Team save %", "save_pct", f3], ["Power play %", "pp_pct", fp], ["Penalty kill %", "pk_pct", fp]];
   $("#m1-stats").innerHTML = `<thead><tr><th>Per game</th>${cols.map(([c]) => `<th class="n">${c}</th>`).join("")}</tr></thead><tbody>` +
     rows.map(([lab, k, f]) => `<tr><td>${lab}</td>${cols.map(([c, v], i) => `<td class="n"${i < 2 ? ' style="font-weight:600"' : ""}>${v ? f(v[k]) : "–"}</td>`).join("")}</tr>`).join("") + `</tbody>`;
-  $("#m1-stats-note").textContent = `Raw numbers come from each team's own schedule: OSU plays mostly M2 opponents, so "OSU all games" flatters OSU; "OSU vs M1" is the fairer comparison but only ${S.osu_vs_m1 ? S.osu_vs_m1.games : 0} games. The shared-scale rank above adjusts for schedule. M1 groups use our rebuild of ACHA's current M1 computer ranking; box scores cover ${Math.round(100 * d.stats_coverage)}% of M1 games.`;
+  $("#m1-stats-note").textContent = `Raw numbers come from each team's own schedule: "OSU all games" includes games against weaker M2 teams, so it flatters OSU; "OSU vs M1" is the fairer comparison, from ${S.osu_vs_m1 ? S.osu_vs_m1.games : 0} games. The shared-scale rank above adjusts for schedule. M1 groups use our rebuild of ACHA's current M1 computer ranking; box scores cover ${Math.round(100 * d.stats_coverage)}% of M1 games.`;
   $("#m1-comb-note").textContent = `${d.combined_m1} M1 · ${d.combined_m2} M2`;
   $("#m1-comb").innerHTML = `<thead><tr><th class="n">#</th><th>Team</th><th>Division</th><th class="n">Strength</th></tr></thead><tbody>` +
     d.combined.map((r) => `<tr class="${r.team === "Oklahoma State" ? "focus" : ""}"><td class="n">${r.rank}</td><td class="team">${esc(r.team)}</td><td>${r.div === 1 ? `<span class="pill neutral">M1</span> <span class="muted num">#${r.div_rank ?? "–"}</span>` : `<span class="pill accent">M2</span> <span class="muted num">${r.region || ""} #${r.div_rank ?? "–"}</span>`}</td><td class="n">${r.strength.toFixed(2)}</td></tr>`).join("") + `</tbody>`;
@@ -832,6 +878,80 @@ function renderM1() {
   gapChart(gs);
   $("#m1-gap").innerHTML = `<thead><tr><th>Season</th><th class="n">Top-25 gap</th><th class="n">All-teams gap</th><th class="n">M2 vs M1</th><th class="n">M2 win rate</th></tr></thead><tbody>` +
     gs.map((x) => `<tr><td class="num">${x.season}</td><td class="n">${x.top25_gap.toFixed(2)}</td><td class="n">${x.gap.toFixed(2)}</td><td class="n">${x.m2_w}-${x.m2_l}${x.m2_t ? "-" + x.m2_t : ""}</td><td class="n">${P(x.m2_win_rate)}</td></tr>`).join("") + `</tbody>`;
+}
+// Remaining M1 games: odds, series outcomes, projected record, matchup sheets (engine/m1proj.py)
+function m1Finish(rec) { // the likeliest final record, or two when they're within 3 points of each other
+  const top = rec.dist.slice().sort((a, b) => b.p - a.p), two = top[1] && top[0].p - top[1].p < .03;
+  const f = (x) => `${x.w}-${x.l}${rec.t ? "-" + rec.t : ""}`;
+  return two ? [top[0], top[1]].sort((a, b) => a.w - b.w).map(f).join(" or ") : f(top[0]);
+}
+const m1Pct = (p) => p > 0 && p < .01 ? "<1%" : p < 1 && p > .99 ? ">99%" : Math.round(100 * p) + "%";
+function m1When(g) {
+  const day = new Date(g.date + "T12:00:00").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+  const t = g.start ? new Date(g.start).toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "America/Chicago" }).replace(":00", "") + " CT" : "Time TBD";
+  return { day, t };
+}
+function renderM1Proj(d) {
+  const p = d.projection;
+  if (!p || !p.games.length) {
+    $("#m1-proj-more").hidden = $("#m1-match").hidden = true;
+    if (!p) $("#m1-proj").hidden = true;
+    else { $("#m1-proj").querySelector(".m1key").hidden = true; $("#m1-proj-lead").textContent = "No M1 games left on OSU's schedule."; }
+    return;
+  }
+  const rec = p.record, n = p.games.length, by = Object.fromEntries(p.games.map((g) => [g.id, g])), winOut = rec.dist[rec.dist.length - 1];
+  $("#m1-proj-lead").innerHTML = `OSU has <b>${n} game${n === 1 ? "" : "s"}</b> left against M1 teams. The likeliest finish is <b>${m1Finish(rec)}</b>, and the chance of winning ${n === 1 ? "it" : n === 2 ? "both" : "all " + n} is ${m1Pct(winOut.p)}.`;
+  $("#m1-proj-series").innerHTML = p.series.map((s) => {
+    const gs = s.games.map((id) => by[id]), g0 = gs[0], mu = p.matchups[s.opponent] || {}, k = gs.length;
+    const name = (w) => k === 1 ? null : w === k ? "Sweep" : w === 0 ? "Swept" : k === 2 ? "Split" : `${w}-${k - w}`;
+    const outs = k === 1 ? "" : s.outcomes.map((o) => `${name(o.wins)} <b class="num">${m1Pct(o.p)}</b>`).join(" · ");
+    const ranked = s.outcomes.every((o) => o.rank_after != null);
+    const after = ranked ? `<p class="muted" style="font-size:.85rem">OSU is #${d.m1_scale.rank} among M1 teams on the shared scale now. After this ${k === 1 ? "game" : "series"}, if each game is decided by two goals: ${s.outcomes.map((o) => `${k === 1 ? (o.wins ? "#" + o.rank_after + " with a win" : "#" + o.rank_after + " with a loss") : `#${o.rank_after} with ${name(o.wins) === "Sweep" ? "a sweep" : name(o.wins) === "Split" ? "a split" : name(o.wins) === "Swept" ? "two losses".replace("two", k === 2 ? "two" : k) : name(o.wins)}`}`).join(", ")}.</p>` : "";
+    return `<div class="m1s"><div class="m1s-head"><div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px"><h4>${s.home ? "vs" : "at"} ${esc(s.opponent)} ${g0.opp_m1_rank ? `<span class="pill neutral" style="vertical-align:3px">M1 #${g0.opp_m1_rank}</span>` : ""}</h4>
+        <span class="muted" style="font-size:.88rem">${mu.record ? mu.record + " · " : ""}${esc(g0.venue.replace(/ \([A-Z]{2}\)$/, "").replace("We Street", "WeStreet"))}</span></div>${outs ? `<span style="font-size:.92rem">${outs}</span>` : ""}</div>
+      ${gs.map((g) => {
+        const w = m1When(g), seg = (cls, v, lab) => `<span class="${cls}" style="flex:${Math.max(v, .004)} 1 0" title="${lab}: ${m1Pct(v)}">${v >= .12 ? m1Pct(v) : ""}</span>`;
+        return `<div class="m1g"><div><b>${w.day}</b><br><span class="muted" style="font-size:.85rem">${Date.now() > new Date(g.start || g.date + "T23:59:00").getTime() + 4 * 36e5 ? "no score yet" : w.t}</span></div>
+          <div class="m1bar" role="img" aria-label="OSU wins in regulation ${m1Pct(g.reg_w)}, overtime ${m1Pct(g.ot)}, ${esc(s.opponent)} wins in regulation ${m1Pct(g.reg_l)}">${seg("w", g.reg_w, "OSU wins in regulation")}${seg("ot", g.ot, "Overtime")}${seg("l", g.reg_l, esc(s.opponent) + " wins in regulation")}</div>
+          <div class="odds"><b>${m1Pct(g.p)}</b><span class="muted" style="font-size:.8rem">range ${Math.round(100 * g.p_lo)}–${Math.round(100 * g.p_hi)}%<br>avg. score ${g.gf.toFixed(1)}–${g.ga.toFixed(1)}</span></div></div>`;
+      }).join("")}${after}</div>`;
+  }).join("");
+  // projected record
+  const bars = rec.dist.filter((x) => x.p >= .005), mx = Math.max(...bars.map((x) => x.p));
+  $("#m1-hist-note").textContent = `${rec.w}-${rec.l}${rec.t ? "-" + rec.t : ""} now`;
+  $("#m1-hist").innerHTML = `<div class="m1hist">${bars.map((x) => `<div title="${x.w}-${x.l}: ${m1Pct(x.p)}"><span>${m1Pct(x.p)}</span><i style="height:${(100 * x.p / mx).toFixed(1)}px"></i></div>`).join("")}</div>
+    <div class="m1hist-x">${bars.map((x) => `<span>${x.w}-${x.l}</span>`).join("")}</div>
+    <p class="muted" style="font-size:.85rem;margin-top:8px">Chance of each final record, counting overtime losses as losses. OSU averages ${rec.exp_w.toFixed(1)} wins.</p>`;
+  const tk = p.track;
+  $("#m1-trust").innerHTML = `<li><b>The favorite usually wins.</b> Since ${tk.since}, the team this model favored won ${tk.fav_wins} of ${tk.games} M1–M2 games (${Math.round(100 * tk.fav_wins / tk.games)}%).</li>
+    ${tk.osu_wins - tk.osu_expected >= 1 ? `<li><b>It has sold OSU short.</b> Its pre-game odds added up to ${tk.osu_expected.toFixed(1)} wins in ${tk.osu_games} M1 games; OSU won ${tk.osu_wins}. No bonus is added for that: other M2 teams that beat the model against M1 did no better than expected in their next M1 game.</li>` : ""}
+    <li><b>The range is rating error.</b> It shows how far the odds move if the two teams are a little better or worse than rated. Later games are less certain still.</li>
+    <li><b>Not included:</b> lineups, injuries, goalie choice, rest and travel.</li>`;
+  // matchup sheets
+  const opps = p.series.map((s) => s.opponent).filter((o, i, a) => a.indexOf(o) === i), segEl = $("#m1-match-seg");
+  const show = (o) => {
+    segEl.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.o === o));
+    $("#m1-match-body").innerHTML = m1Matchup(d, p.matchups[o]);
+  };
+  segEl.innerHTML = opps.map((o) => `<button type="button" data-o="${esc(o)}">${esc(o)}</button>`).join("");
+  segEl.onclick = (e) => { const b = e.target.closest("button"); if (b) show(b.dataset.o); };
+  show(opps[0]);
+}
+function m1Matchup(d, u) {
+  const f1 = (x) => x.toFixed(1), f3 = (x) => x.toFixed(3), fp = (x) => Math.round(100 * x) + "%", a = d.stats.osu_vs_m1 || {}, b = u.stats || {};
+  // [label, key, format, +1 if higher is better]
+  const rows = [["Goals for", "gf", f1, 1], ["Goals against", "ga", f1, -1], ["Shots for", "shots_for", f1, 1], ["Shots against", "shots_against", f1, -1], ["Shot share", "shot_share", fp, 1], ["Team save %", "save_pct", f3, 1], ["Power play %", "pp_pct", fp, 1], ["Penalty kill %", "pk_pct", fp, 1]];
+  const cell = (v, o, f, dir) => `<td class="n">${v == null ? "–" : o != null && dir * (v - o) > 0 ? `<b>${f(v)}</b>` : f(v)}</td>`;
+  const pill = (r, withOpp) => `<span class="pill ${r.result === "W" ? "good" : r.result === "L" ? "bad" : "neutral"}" title="${dstr(r.date)}">${r.result} ${r.gf}-${r.ga}${r.ot ? " OT" : ""}${withOpp ? ` ${r.home ? "vs" : "at"} ${esc(r.opponent)}` : ""}</span>`;
+  const pills = (rs, w) => `<div class="form">${rs.map((r) => pill(r, w)).join("")}</div>`;
+  return `<div class="grid-mu"><div><div class="tablewrap"><table><thead><tr><th>Per game</th><th class="n">OSU vs M1</th><th class="n">${esc(u.opponent)}</th></tr></thead><tbody>
+      ${rows.map(([lab, k, f, dir]) => `<tr><td>${lab}</td>${cell(a[k], b[k], f, dir)}${cell(b[k], a[k], f, dir)}</tr>`).join("")}</tbody></table></div>
+      <p class="muted" style="font-size:.82rem;margin-top:8px">Bold is the better number. OSU's column is its ${a.games || 0} M1 games; ${esc(u.opponent)}'s is all ${b.games || 0} of its games. Not adjusted for schedule.</p></div>
+    <div style="display:grid;gap:16px">
+      <div><div class="label" style="margin-bottom:6px">${esc(u.opponent)}'s last ${u.last5.length}, newest first</div>${pills(u.last5.slice().reverse(), true)}</div>
+      ${u.meetings.length ? `<div><div class="label" style="margin-bottom:6px">OSU vs ${esc(u.opponent)} this season</div>${pills(u.meetings)}</div>` : ""}
+      <div><div class="label" style="margin-bottom:6px">Common opponents</div>${u.common.length ? `<div class="tablewrap"><table><thead><tr><th>Team</th><th>OSU</th><th>${esc(u.opponent)}</th></tr></thead><tbody>${u.common.map((c) => `<tr><td class="team" style="min-width:110px">${esc(c.team)}${c.m1_rank ? ` <span class="muted num">#${c.m1_rank}</span>` : ""}</td><td style="white-space:normal">${pills(c.osu)}</td><td style="white-space:normal">${pills(c.opp)}</td></tr>`).join("")}</tbody></table></div>` : `<p class="muted" style="font-size:.88rem">None yet.</p>`}</div>
+    </div></div>`;
 }
 function gapChart(gaps) {
   const svg = $("#m1-gap-chart"), W = 420, H = 200, m = { l: 34, r: 8, t: 14, b: 26 }, NS = "http://www.w3.org/2000/svg";

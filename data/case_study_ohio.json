@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:45",
+ "generated_at": "2026-12-11T19:43",
  "model": {
   "params": {
    "k": 2,
@@ -119,7 +119,7 @@
      0.0,
      0.19230769230769232
     ],
-    "mean_model_p": 0.1632153846153846
+    "mean_model_p": 0.16319999999999998
    },
    {
     "tier": "6-10",
@@ -145,7 +145,7 @@
      0.1951219512195122,
      0.4634146341463415
     ],
-    "mean_model_p": 0.33278048780487807
+    "mean_model_p": 0.3327707317073171
    },
    {
     "tier": "26+",
@@ -158,7 +158,7 @@
      0.3254237288135593,
      0.43559322033898307
     ],
-    "mean_model_p": 0.4324630508474576
+    "mean_model_p": 0.4324606779661017
    }
   ],
   "overall_m2_win_rate": 0.34352941176470586,
@@ -284,10 +284,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -0.58,
-   "strength_gap": 0.398,
+   "margin_m2": -0.581,
+   "strength_gap": 0.397,
    "rank_source": "current",
-   "p_m2": 0.4244,
+   "p_m2": 0.4242,
    "surprise_bits": 1.237,
    "osu": true,
    "ohio_series": false,
@@ -556,11 +556,11 @@
    "ot": false,
    "result": "W",
    "m1_rank": 26,
-   "margin_m2": 2.435,
-   "strength_gap": 3.413,
+   "margin_m2": 2.432,
+   "strength_gap": 3.41,
    "rank_source": "current",
-   "p_m2": 0.7882,
-   "surprise_bits": 0.343,
+   "p_m2": 0.788,
+   "surprise_bits": 0.344,
    "osu": true,
    "ohio_series": false
   },
@@ -576,10 +576,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 26,
-   "margin_m2": 2.942,
-   "strength_gap": 3.92,
+   "margin_m2": 2.94,
+   "strength_gap": 3.918,
    "rank_source": "current",
-   "p_m2": 0.8333,
+   "p_m2": 0.8331,
    "surprise_bits": 0.263,
    "osu": true,
    "ohio_series": false
@@ -596,10 +596,10 @@
    "ot": true,
    "result": "L",
    "m1_rank": 3,
-   "margin_m2": -0.515,
-   "strength_gap": 0.463,
+   "margin_m2": -0.517,
+   "strength_gap": 0.461,
    "rank_source": "current",
-   "p_m2": 0.4328,
+   "p_m2": 0.4326,
    "surprise_bits": null,
    "osu": true,
    "ohio_series": false
@@ -616,10 +616,10 @@
    "ot": false,
    "result": "W",
    "m1_rank": 3,
-   "margin_m2": -0.58,
-   "strength_gap": 0.398,
+   "margin_m2": -0.581,
+   "strength_gap": 0.397,
    "rank_source": "current",
-   "p_m2": 0.4244,
+   "p_m2": 0.4242,
    "surprise_bits": 1.237,
    "osu": true,
    "ohio_series": false,
@@ -799,7 +799,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.877353189773099,
+  "osu_strength": 7.875682825833819,
   "m1_scale_rank": 4,
   "m1_teams": 81,
   "m1_top": [

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T19:45",
+ "generated_at": "2026-12-11T19:43",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.877353189773099,
+  "strength": 7.875682825833819,
   "gp": 21
  },
  "m1_scale": {
@@ -209,7 +209,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 44,
-   "p_osu": 0.7882,
+   "p_osu": 0.788,
    "surprise_bits": 0.34,
    "shots_for": 51,
    "shots_against": 33,
@@ -226,7 +226,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 44,
-   "p_osu": 0.8333,
+   "p_osu": 0.8331,
    "surprise_bits": 0.26,
    "shots_for": 54,
    "shots_against": 30,
@@ -243,7 +243,7 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 3,
-   "p_osu": 0.4328,
+   "p_osu": 0.4326,
    "surprise_bits": 0.82,
    "shots_for": 34,
    "shots_against": 26,
@@ -260,7 +260,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 3,
-   "p_osu": 0.4244,
+   "p_osu": 0.4242,
    "surprise_bits": 1.24,
    "shots_for": 40,
    "shots_against": 26,
@@ -411,10 +411,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.186989055413285,
-   "m2_mean": 0.30895566125997975,
-   "gap": 3.5280333941533053,
-   "top25_gap": 2.0770504081043373,
+   "m1_mean": 3.1868084674283446,
+   "m2_mean": 0.3062794666527718,
+   "gap": 3.5305290007755725,
+   "top25_gap": 2.080236770714739,
    "m1_teams": 81,
    "m2_teams": 187,
    "games": 52,

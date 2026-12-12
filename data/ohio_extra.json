@@ -1,61 +1,61 @@
 {
- "generated_at": "2026-12-11T19:44",
+ "generated_at": "2026-12-12T00:00",
  "players": [
   {
    "name": "Jack Budd",
    "g": 18,
-   "a": 12,
+   "a": 13,
    "gwg": 3,
    "ppg": 3,
    "shg": 0,
    "g_m1": 9,
-   "a_m1": 10,
-   "gwg_m1": 2,
-   "gp_m1": 9,
-   "p": 30,
-   "p_m1": 19
-  },
-  {
-   "name": "Corbin Roach",
-   "g": 13,
-   "a": 24,
-   "gwg": 0,
-   "ppg": 0,
-   "shg": 2,
-   "g_m1": 7,
    "a_m1": 11,
-   "gwg_m1": 0,
-   "gp_m1": 9,
-   "p": 37,
-   "p_m1": 18
-  },
-  {
-   "name": "Jack Ziliotto",
-   "g": 16,
-   "a": 15,
-   "gwg": 4,
-   "ppg": 5,
-   "shg": 0,
-   "g_m1": 5,
-   "a_m1": 9,
    "gwg_m1": 2,
    "gp_m1": 10,
    "p": 31,
-   "p_m1": 14
+   "p_m1": 20
+  },
+  {
+   "name": "Corbin Roach",
+   "g": 14,
+   "a": 24,
+   "gwg": 1,
+   "ppg": 1,
+   "shg": 2,
+   "g_m1": 8,
+   "a_m1": 11,
+   "gwg_m1": 1,
+   "gp_m1": 10,
+   "p": 38,
+   "p_m1": 19
+  },
+  {
+   "name": "Jack Ziliotto",
+   "g": 18,
+   "a": 16,
+   "gwg": 4,
+   "ppg": 6,
+   "shg": 0,
+   "g_m1": 7,
+   "a_m1": 10,
+   "gwg_m1": 2,
+   "gp_m1": 11,
+   "p": 34,
+   "p_m1": 17
   },
   {
    "name": "Jackson Nieuwendyk",
-   "g": 16,
+   "g": 17,
    "a": 17,
    "gwg": 2,
    "ppg": 2,
-   "shg": 2,
-   "g_m1": 5,
+   "shg": 3,
+   "g_m1": 6,
    "a_m1": 7,
    "gwg_m1": 1,
-   "gp_m1": 7,
-   "p": 33,
-   "p_m1": 12
+   "gp_m1": 8,
+   "p": 34,
+   "p_m1": 13
   },
   {
    "name": "Zion Green",
@@ -86,6 +86,20 @@
    "p_m1": 11
   },
   {
+   "name": "Rylan Brady",
+   "g": 9,
+   "a": 7,
+   "gwg": 1,
+   "ppg": 0,
+   "shg": 0,
+   "g_m1": 7,
+   "a_m1": 3,
+   "gwg_m1": 1,
+   "gp_m1": 8,
+   "p": 16,
+   "p_m1": 10
+  },
+  {
    "name": "Riley Bassen",
    "g": 10,
    "a": 10,
@@ -100,20 +114,6 @@
    "p_m1": 10
   },
   {
-   "name": "Rylan Brady",
-   "g": 9,
-   "a": 6,
-   "gwg": 1,
-   "ppg": 0,
-   "shg": 0,
-   "g_m1": 7,
-   "a_m1": 2,
-   "gwg_m1": 1,
-   "gp_m1": 7,
-   "p": 15,
-   "p_m1": 9
-  },
-  {
    "name": "Jordan Karafile",
    "g": 9,
    "a": 7,
@@ -126,6 +126,20 @@
    "gp_m1": 5,
    "p": 16,
    "p_m1": 9
+  },
+  {
+   "name": "Kaden Nelson",
+   "g": 11,
+   "a": 8,
+   "gwg": 0,
+   "ppg": 1,
+   "shg": 3,
+   "g_m1": 3,
+   "a_m1": 5,
+   "gwg_m1": 0,
+   "gp_m1": 4,
+   "p": 19,
+   "p_m1": 8
   },
   {
    "name": "Jack Darby",
@@ -158,30 +172,16 @@
   {
    "name": "Camden Shasby",
    "g": 2,
-   "a": 17,
+   "a": 18,
    "gwg": 0,
    "ppg": 0,
    "shg": 0,
    "g_m1": 2,
-   "a_m1": 4,
+   "a_m1": 5,
    "gwg_m1": 0,
-   "gp_m1": 4,
-   "p": 19,
-   "p_m1": 6
-  },
-  {
-   "name": "Kaden Nelson",
-   "g": 10,
-   "a": 7,
-   "gwg": 0,
-   "ppg": 1,
-   "shg": 3,
-   "g_m1": 2,
-   "a_m1": 4,
-   "gwg_m1": 0,
-   "gp_m1": 3,
-   "p": 17,
-   "p_m1": 6
+   "gp_m1": 5,
+   "p": 20,
+   "p_m1": 7
   },
   {
    "name": "Luke Schelter",
@@ -200,25 +200,25 @@
  ],
  "flow": {
   "all": {
-   "games": 21,
-   "wins": 19,
-   "gf": 143,
-   "ga": 44,
-   "scored_first": 16,
-   "scored_first_won": 16,
-   "p1_gf": 42,
-   "p1_ga": 16,
-   "p2_gf": 48,
+   "games": 22,
+   "wins": 20,
+   "gf": 148,
+   "ga": 46,
+   "scored_first": 17,
+   "scored_first_won": 17,
+   "p1_gf": 44,
+   "p1_ga": 17,
+   "p2_gf": 50,
    "p2_ga": 17,
-   "p3_gf": 52,
-   "p3_ga": 10,
-   "led_after_2": 18,
-   "led_after_2_won": 18,
-   "ppg": 26,
-   "ppo": 86,
+   "p3_gf": 53,
+   "p3_ga": 11,
+   "led_after_2": 19,
+   "led_after_2_won": 19,
+   "ppg": 28,
+   "ppo": 91,
    "ppga": 16,
-   "ppoa": 96,
-   "shg": 9,
+   "ppoa": 99,
+   "shg": 10,
    "shga": 0,
    "allowed_first": 5,
    "allowed_first_won": 3,
@@ -226,25 +226,25 @@
    "trailed_after_2_won": 1
   },
   "m1": {
-   "games": 11,
-   "wins": 10,
-   "gf": 66,
-   "ga": 17,
-   "scored_first": 9,
-   "scored_first_won": 9,
-   "p1_gf": 24,
-   "p1_ga": 5,
-   "p2_gf": 22,
+   "games": 12,
+   "wins": 11,
+   "gf": 71,
+   "ga": 19,
+   "scored_first": 10,
+   "scored_first_won": 10,
+   "p1_gf": 26,
+   "p1_ga": 6,
+   "p2_gf": 24,
    "p2_ga": 7,
-   "p3_gf": 20,
-   "p3_ga": 4,
-   "led_after_2": 10,
-   "led_after_2_won": 10,
-   "ppg": 10,
-   "ppo": 36,
+   "p3_gf": 21,
+   "p3_ga": 5,
+   "led_after_2": 11,
+   "led_after_2_won": 11,
+   "ppg": 12,
+   "ppo": 41,
    "ppga": 8,
-   "ppoa": 46,
-   "shg": 2,
+   "ppoa": 49,
+   "shg": 3,
    "shga": 0,
    "allowed_first": 2,
    "allowed_first_won": 1,
@@ -404,6 +404,19 @@
     "2-1"
    ],
    "penalty_shots": []
+  },
+  {
+   "date": "2026-12-11",
+   "opp": "Nevada-Las Vegas",
+   "gf": 5,
+   "ga": 2,
+   "first": true,
+   "periods": [
+    "2-1",
+    "2-0",
+    "1-1"
+   ],
+   "penalty_shots": []
   }
  ],
  "h2h": [
@@ -411,11 +424,11 @@
    "team": "Drury",
    "m1_rank": 1,
    "strength": 8.62,
-   "margin": -0.75,
-   "p_neutral": 0.4072,
-   "p_home": 0.4477,
-   "p_away": 0.3676,
-   "p_osu_stronger": 0.2052,
+   "margin": -0.63,
+   "p_neutral": 0.4216,
+   "p_home": 0.4624,
+   "p_away": 0.3816,
+   "p_osu_stronger": 0.2419,
    "common": [
     {
      "opp": "Midland",
@@ -442,12 +455,12 @@
   {
    "team": "Nevada-Las Vegas",
    "m1_rank": 2,
-   "strength": 8.03,
-   "margin": -0.15,
-   "p_neutral": 0.4809,
-   "p_home": 0.5221,
-   "p_away": 0.44,
-   "p_osu_stronger": 0.4351,
+   "strength": 7.87,
+   "margin": 0.13,
+   "p_neutral": 0.5163,
+   "p_home": 0.5573,
+   "p_away": 0.4751,
+   "p_osu_stronger": 0.5569,
    "common": [
     {
      "opp": "Minot State",
@@ -469,17 +482,17 @@
     }
    ],
    "common_margin": 0.83,
-   "played": 0
+   "played": 1
   },
   {
    "team": "Minot State",
    "m1_rank": 3,
-   "strength": 7.76,
-   "margin": 0.11,
-   "p_neutral": 0.5142,
-   "p_home": 0.5552,
-   "p_away": 0.4729,
-   "p_osu_stronger": 0.55,
+   "strength": 7.79,
+   "margin": 0.21,
+   "p_neutral": 0.5261,
+   "p_home": 0.5671,
+   "p_away": 0.4847,
+   "p_osu_stronger": 0.5934,
    "common": [
     {
      "opp": "Midland",
@@ -498,20 +511,61 @@
      "diff": 2.5,
      "osu_games": 2,
      "their_games": 1
+    },
+    {
+     "opp": "Nevada-Las Vegas",
+     "div": 1,
+     "osu": 3.33,
+     "them": 1.33,
+     "diff": 2.0,
+     "osu_games": 1,
+     "their_games": 1
     }
    ],
-   "common_margin": 2.75,
+   "common_margin": 2.5,
+   "played": 2
+  },
+  {
+   "team": "Ohio",
+   "m1_rank": 4,
+   "strength": 8.15,
+   "margin": -0.16,
+   "p_neutral": 0.4804,
+   "p_home": 0.5217,
+   "p_away": 0.4393,
+   "p_osu_stronger": 0.4294,
+   "common": [
+    {
+     "opp": "Minot State",
+     "div": 1,
+     "osu": 1.83,
+     "them": 0.67,
+     "diff": 1.16,
+     "osu_games": 2,
+     "their_games": 1
+    },
+    {
+     "opp": "Nevada-Las Vegas",
+     "div": 1,
+     "osu": 3.33,
+     "them": -3.33,
+     "diff": 6.66,
+     "osu_games": 1,
+     "their_games": 1
+    }
+   ],
+   "common_margin": 3.91,
    "played": 2
   },
   {
    "team": "Niagara",
-   "m1_rank": 4,
+   "m1_rank": 5,
    "strength": 7.53,
-   "margin": 0.34,
-   "p_neutral": 0.5428,
-   "p_home": 0.5835,
-   "p_away": 0.5017,
-   "p_osu_stronger": 0.6469,
+   "margin": 0.46,
+   "p_neutral": 0.5579,
+   "p_home": 0.5984,
+   "p_away": 0.5169,
+   "p_osu_stronger": 0.6969,
    "common": [
     {
      "opp": "Minot State",
@@ -536,37 +590,27 @@
    "played": 0
   },
   {
-   "team": "Ohio",
-   "m1_rank": 5,
-   "strength": 8.15,
-   "margin": -0.27,
-   "p_neutral": 0.4659,
-   "p_home": 0.5071,
-   "p_away": 0.425,
-   "p_osu_stronger": 0.3795,
-   "common": [
-    {
-     "opp": "Minot State",
-     "div": 1,
-     "osu": 1.83,
-     "them": 0.67,
-     "diff": 1.16,
-     "osu_games": 2,
-     "their_games": 1
-    }
-   ],
-   "common_margin": 1.16,
-   "played": 2
+   "team": "Liberty",
+   "m1_rank": 6,
+   "strength": 7.59,
+   "margin": 0.41,
+   "p_neutral": 0.5511,
+   "p_home": 0.5917,
+   "p_away": 0.51,
+   "p_osu_stronger": 0.6733,
+   "common": [],
+   "common_margin": null,
+   "played": 0
   },
   {
    "team": "Jamestown",
-   "m1_rank": 6,
-   "strength": 7.16,
-   "margin": 0.72,
-   "p_neutral": 0.5893,
-   "p_home": 0.6289,
-   "p_away": 0.5488,
-   "p_osu_stronger": 0.7799,
+   "m1_rank": 7,
+   "strength": 7.12,
+   "margin": 0.88,
+   "p_neutral": 0.6087,
+   "p_home": 0.6478,
+   "p_away": 0.5685,
+   "p_osu_stronger": 0.8326,
    "common": [
     {
      "opp": "Midland",
@@ -581,10 +625,10 @@
      "opp": "Minot State",
      "div": 1,
      "osu": 1.83,
-     "them": -1.0,
-     "diff": 2.83,
+     "them": -1.11,
+     "diff": 2.94,
      "osu_games": 2,
-     "their_games": 2
+     "their_games": 3
     },
     {
      "opp": "Ohio",
@@ -596,67 +640,18 @@
      "their_games": 1
     }
    ],
-   "common_margin": 1.38,
-   "played": 0
-  },
-  {
-   "team": "Liberty",
-   "m1_rank": 7,
-   "strength": 7.59,
-   "margin": 0.29,
-   "p_neutral": 0.536,
-   "p_home": 0.5767,
-   "p_away": 0.4949,
-   "p_osu_stronger": 0.6228,
-   "common": [],
-   "common_margin": null,
-   "played": 0
-  },
-  {
-   "team": "Utah",
-   "m1_rank": 8,
-   "strength": 6.84,
-   "margin": 1.04,
-   "p_neutral": 0.6283,
-   "p_home": 0.6667,
-   "p_away": 0.5887,
-   "p_osu_stronger": 0.8717,
-   "common": [
-    {
-     "opp": "Oklahoma",
-     "div": 1,
-     "osu": 6.67,
-     "them": 2.17,
-     "diff": 4.5,
-     "osu_games": 1,
-     "their_games": 2
-    }
-   ],
-   "common_margin": 4.5,
-   "played": 0
-  },
-  {
-   "team": "Calvin",
-   "m1_rank": 9,
-   "strength": 6.94,
-   "margin": 0.94,
-   "p_neutral": 0.6156,
-   "p_home": 0.6544,
-   "p_away": 0.5757,
-   "p_osu_stronger": 0.8427,
-   "common": [],
-   "common_margin": null,
+   "common_margin": 1.42,
    "played": 0
   },
   {
    "team": "Adrian",
-   "m1_rank": 10,
+   "m1_rank": 8,
    "strength": 6.81,
-   "margin": 1.07,
-   "p_neutral": 0.632,
-   "p_home": 0.6703,
-   "p_away": 0.5924,
-   "p_osu_stronger": 0.884,
+   "margin": 1.18,
+   "p_neutral": 0.6458,
+   "p_home": 0.6835,
+   "p_away": 0.6066,
+   "p_osu_stronger": 0.9095,
    "common": [
     {
      "opp": "Ohio",
@@ -670,23 +665,87 @@
    ],
    "common_margin": 3.33,
    "played": 0
+  },
+  {
+   "team": "Maryville",
+   "m1_rank": 9,
+   "strength": 6.78,
+   "margin": 1.22,
+   "p_neutral": 0.6491,
+   "p_home": 0.6864,
+   "p_away": 0.6102,
+   "p_osu_stronger": 0.9002,
+   "common": [
+    {
+     "opp": "Minot State",
+     "div": 1,
+     "osu": 1.83,
+     "them": -5.33,
+     "diff": 7.16,
+     "osu_games": 2,
+     "their_games": 1
+    },
+    {
+     "opp": "Ohio",
+     "div": 1,
+     "osu": 1.83,
+     "them": -2.83,
+     "diff": 4.66,
+     "osu_games": 2,
+     "their_games": 2
+    }
+   ],
+   "common_margin": 5.91,
+   "played": 0
+  },
+  {
+   "team": "Utah",
+   "m1_rank": 10,
+   "strength": 6.8,
+   "margin": 1.2,
+   "p_neutral": 0.647,
+   "p_home": 0.6846,
+   "p_away": 0.6079,
+   "p_osu_stronger": 0.9063,
+   "common": [
+    {
+     "opp": "Nevada-Las Vegas",
+     "div": 1,
+     "osu": 3.33,
+     "them": -2.67,
+     "diff": 6.0,
+     "osu_games": 1,
+     "their_games": 2
+    },
+    {
+     "opp": "Oklahoma",
+     "div": 1,
+     "osu": 6.67,
+     "them": 2.17,
+     "diff": 4.5,
+     "osu_games": 1,
+     "their_games": 2
+    }
+   ],
+   "common_margin": 5.25,
+   "played": 0
   }
  ],
  "osu_strength": {
-  "osu": 7.88,
-  "osu_sd": 0.63
+  "osu": 8.0,
+  "osu_sd": 0.61
  },
  "significance": {
-  "p_perfect": 0.0007341485961587537,
-  "n_m1_games": 11,
+  "p_perfect": 0.00032104407535876354,
+  "n_m1_games": 12,
   "top5_series": 8,
   "expected_sweeps": 0.453,
   "p_any_sweep": 0.384,
   "osu_sweep_share": 0.152,
-  "p_osu_stronger_than_ohio": 0.379,
+  "p_osu_stronger_than_ohio": 0.429,
   "osu_rating_80": [
-   7.07,
-   8.68
+   7.21,
+   8.78
   ]
  },
  "robustness": [
@@ -695,11 +754,11 @@
    "p_31985": 0.2503,
    "p_31986": 0.2745,
    "sweep": 0.0687,
-   "m1_equiv": 4,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.8843,
-   "p_perfect": 0.0007,
-   "osu_best_m1_equiv": 4,
+   "above": 4.447,
+   "p_perfect": 0.0003,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -708,11 +767,11 @@
    "p_31985": 0.3228,
    "p_31986": 0.3499,
    "sweep": 0.1129,
-   "m1_equiv": 2,
+   "m1_equiv": 1,
    "above_rank": 1,
-   "above": 3.083,
-   "p_perfect": 0.0036,
-   "osu_best_m1_equiv": 2,
+   "above": 3.5607,
+   "p_perfect": 0.0019,
+   "osu_best_m1_equiv": 1,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -721,11 +780,11 @@
    "p_31985": 0.2152,
    "p_31986": 0.2375,
    "sweep": 0.0511,
-   "m1_equiv": 7,
+   "m1_equiv": 5,
    "above_rank": 1,
-   "above": 4.3264,
-   "p_perfect": 0.0003,
-   "osu_best_m1_equiv": 7,
+   "above": 4.9339,
+   "p_perfect": 0.0001,
+   "osu_best_m1_equiv": 5,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -734,11 +793,11 @@
    "p_31985": 0.2352,
    "p_31986": 0.2611,
    "sweep": 0.0614,
-   "m1_equiv": 4,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.9951,
-   "p_perfect": 0.0005,
-   "osu_best_m1_equiv": 4,
+   "above": 4.5773,
+   "p_perfect": 0.0002,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -749,8 +808,8 @@
    "sweep": 0.0916,
    "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.6288,
-   "p_perfect": 0.0014,
+   "above": 4.1584,
+   "p_perfect": 0.0007,
    "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
@@ -760,11 +819,11 @@
    "p_31985": 0.2502,
    "p_31986": 0.275,
    "sweep": 0.0688,
-   "m1_equiv": 4,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 4.0944,
-   "p_perfect": 0.0005,
-   "osu_best_m1_equiv": 4,
+   "above": 4.6532,
+   "p_perfect": 0.0002,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -773,11 +832,11 @@
    "p_31985": 0.2535,
    "p_31986": 0.2765,
    "sweep": 0.0701,
-   "m1_equiv": 4,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.671,
-   "p_perfect": 0.001,
-   "osu_best_m1_equiv": 4,
+   "above": 4.2386,
+   "p_perfect": 0.0004,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -786,11 +845,11 @@
    "p_31985": 0.2196,
    "p_31986": 0.2456,
    "sweep": 0.0539,
-   "m1_equiv": 4,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.8176,
-   "p_perfect": 0.0007,
-   "osu_best_m1_equiv": 4,
+   "above": 4.3895,
+   "p_perfect": 0.0003,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -799,11 +858,11 @@
    "p_31985": 0.2755,
    "p_31986": 0.2979,
    "sweep": 0.0821,
-   "m1_equiv": 4,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.9412,
-   "p_perfect": 0.0008,
-   "osu_best_m1_equiv": 4,
+   "above": 4.4967,
+   "p_perfect": 0.0003,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   },
@@ -812,11 +871,11 @@
    "p_31985": 0.2638,
    "p_31986": 0.2878,
    "sweep": 0.0759,
-   "m1_equiv": 7,
+   "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.725,
-   "p_perfect": 0.001,
-   "osu_best_m1_equiv": 7,
+   "above": 4.2528,
+   "p_perfect": 0.0005,
+   "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
    "osu_widest_lead": true
   }

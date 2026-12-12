@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:43",
+ "generated_at": "2026-12-11T23:59",
  "rarity": {
   "series": [
    {
@@ -138,9 +138,18 @@
     "road": true,
     "score": "5-1",
     "p": 0.424
+   },
+   {
+    "date": "2026-12-11",
+    "m2": "Oklahoma State",
+    "m1": "Nevada-Las Vegas",
+    "rank": 2,
+    "road": true,
+    "score": "5-2",
+    "p": 0.437
    }
   ],
-  "road_top5_wins": 3
+  "road_top5_wins": 4
  },
  "ohio": {
   "home": [
@@ -387,12 +396,12 @@
    {
     "season": "2026-27",
     "team": "Oklahoma State",
-    "w": 10,
+    "w": 11,
     "l": 1,
     "t": 0,
-    "games": 11,
-    "expected": 6.12,
-    "above": 3.88,
+    "games": 12,
+    "expected": 6.55,
+    "above": 4.45,
     "osu": true
    },
    {
@@ -499,12 +508,12 @@
    {
     "season": "2026-27",
     "team": "Oklahoma State",
-    "w": 10,
+    "w": 11,
     "l": 1,
     "t": 0,
-    "games": 11,
-    "expected": 6.12,
-    "above": 3.88,
+    "games": 12,
+    "expected": 6.55,
+    "above": 4.45,
     "osu": true
    },
    {
@@ -602,12 +611,12 @@
    {
     "season": "2026-27",
     "team": "Oklahoma State",
-    "w": 10,
+    "w": 11,
     "l": 1,
     "t": 0,
-    "games": 11,
-    "expected": 6.12,
-    "above": 3.88,
+    "games": 12,
+    "expected": 6.55,
+    "above": 4.45,
     "osu": true
    }
   ],
@@ -661,11 +670,11 @@
   {
    "season": "2026-27",
    "team": "Oklahoma State",
-   "strength": 7.88,
-   "m1_equiv": 4,
+   "strength": 8.0,
+   "m1_equiv": 3,
    "m1_teams": 81,
-   "above_m2_avg": 7.57,
-   "lead_over_2nd": 1.97,
+   "above_m2_avg": 7.69,
+   "lead_over_2nd": 2.07,
    "second": "Lindenwood",
    "to_date": true
   }
@@ -799,11 +808,11 @@
   },
   {
    "date": "2026-12-12",
-   "osu": 7.876,
-   "gp": 21,
-   "m1_equiv": 4,
-   "m1_1": 8.621,
-   "m1_10": 6.806,
+   "osu": 7.996,
+   "gp": 22,
+   "m1_equiv": 3,
+   "m1_1": 8.623,
+   "m1_10": 6.798,
    "m1_25": 4.946
   }
  ],
@@ -932,29 +941,38 @@
     "p": 0.4242,
     "res": "W",
     "score": "5-1"
+   },
+   {
+    "date": "2026-12-11",
+    "opp": "Nevada-Las Vegas",
+    "home": false,
+    "p": 0.4373,
+    "res": "W",
+    "score": "5-2"
    }
   ],
   "win_distribution": [
-   4e-05,
-   0.00083,
-   0.00706,
-   0.03382,
-   0.10095,
-   0.19704,
-   0.25663,
-   0.22294,
-   0.12653,
-   0.04463,
-   0.0088,
-   0.00073
+   2e-05,
+   0.00048,
+   0.00433,
+   0.02212,
+   0.07159,
+   0.15502,
+   0.23057,
+   0.23767,
+   0.16869,
+   0.08045,
+   0.02447,
+   0.00426,
+   0.00032
   ],
-  "expected_wins": 6.12
+  "expected_wins": 6.55
  },
  "decomposition": {
   "model_margin": -3.87,
-  "shot_expected": -0.99,
-  "shot_volume": 2.88,
-  "goaltending": 2.36,
+  "shot_expected": -0.96,
+  "shot_volume": 2.91,
+  "goaltending": 2.34,
   "finishing": 1.62,
   "actual": 3,
   "totals": {
@@ -967,21 +985,21 @@
    "osu_ppg": 1,
    "osu_ppo": 4
   },
-  "osu_season_sv": 0.9233644859813084,
+  "osu_season_sv": 0.9237588652482269,
   "ohio_season_sv": 0.9232409381663113,
   "ohio_pp_season": 0.3492063492063492,
   "ohio_pp_expected": 2.79,
-  "m1_avg_sv": 0.8987656713722597,
+  "m1_avg_sv": 0.8987194539854564,
   "gsaa_vs_m1_avg": 4.09
  },
  "goalies": [
   {
    "name": "Dmytro Kubrytskyi",
-   "sv": 291,
-   "sa": 316,
-   "sv_m1": 175,
-   "sa_m1": 188,
-   "starts_m1": 7
+   "sv": 318,
+   "sa": 345,
+   "sv_m1": 202,
+   "sa_m1": 217,
+   "starts_m1": 8
   },
   {
    "name": "Ben West",
@@ -1008,9 +1026,9 @@
   }
  ],
  "comeback": {
-  "games": 279,
-  "road_wins": 65,
-  "rate": 0.23297491039426524
+  "games": 280,
+  "road_wins": 66,
+  "rate": 0.2357142857142857
  },
  "counterfactual": [
   {
@@ -1035,101 +1053,93 @@
   },
   {
    "team": "Niagara",
-   "actual": 4,
+   "actual": 5,
    "with_osu": 5
   },
   {
    "team": "Ohio",
-   "actual": 5,
+   "actual": 4,
    "with_osu": 6
   },
   {
    "team": "Liberty",
-   "actual": 7,
+   "actual": 6,
    "with_osu": 7
   },
   {
    "team": "Jamestown",
-   "actual": 6,
+   "actual": 7,
    "with_osu": 8
   },
   {
-   "team": "Calvin",
-   "actual": 9,
+   "team": "Adrian",
+   "actual": 8,
    "with_osu": 9
   },
   {
-   "team": "Utah",
-   "actual": 8,
+   "team": "Calvin",
+   "actual": 11,
    "with_osu": 10
   },
   {
-   "team": "Adrian",
-   "actual": 10,
+   "team": "Maryville",
+   "actual": 9,
    "with_osu": 11
   },
   {
-   "team": "Maryville",
-   "actual": 11,
+   "team": "Utah",
+   "actual": 10,
    "with_osu": 12
   }
  ],
  "counterfactual_ohio": {
-  "actual": 5,
+  "actual": 4,
   "with_osu": 6
  },
  "remaining": {
   "games": [
    {
-    "date": "2026-12-11",
-    "opp": "Nevada-Las Vegas",
-    "home": false,
-    "p": 0.4373,
-    "opp_m1_rank": 2
-   },
-   {
     "date": "2026-12-12",
     "opp": "Nevada-Las Vegas",
     "home": false,
-    "p": 0.4373,
+    "p": 0.474,
     "opp_m1_rank": 2
    },
    {
     "date": "2027-01-30",
     "opp": "Oklahoma",
     "home": true,
-    "p": 0.9541,
+    "p": 0.9581,
     "opp_m1_rank": 54
    },
    {
     "date": "2027-02-26",
     "opp": "Midland",
     "home": true,
-    "p": 0.7982,
-    "opp_m1_rank": 13
+    "p": 0.8086,
+    "opp_m1_rank": 14
    },
    {
     "date": "2027-02-27",
     "opp": "Midland",
     "home": true,
-    "p": 0.7982,
-    "opp_m1_rank": 13
+    "p": 0.8086,
+    "opp_m1_rank": 14
    }
   ],
-  "expected_more": 3.43,
-  "have": 10,
+  "expected_more": 3.05,
+  "have": 11,
   "record": 9,
   "record_holder": "Mary (2022-23)",
   "p_break": 1.0,
   "p_tie_or_break": 1.0,
-  "p_perfect": 0.11625,
+  "p_perfect": 0.29693,
   "dist": [
-   0.00059,
-   0.0179,
-   0.13334,
-   0.36839,
-   0.36353,
-   0.11625
+   0.00081,
+   0.02601,
+   0.19319,
+   0.48306,
+   0.29693
   ]
  }
 }

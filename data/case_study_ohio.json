@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:13",
+ "generated_at": "2026-12-12T18:20",
  "model": {
   "params": {
    "k": 2,
@@ -841,7 +841,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.994774324242208,
+  "osu_strength": 7.994401976011164,
   "m1_scale_rank": 3,
   "m1_teams": 81,
   "m1_top": [
@@ -863,7 +863,7 @@
    },
    {
     "team": "Liberty",
-    "strength": 7.59
+    "strength": 7.58
    },
    {
     "team": "Niagara",

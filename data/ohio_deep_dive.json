@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:34",
+ "generated_at": "2026-12-13T17:57",
  "rarity": {
   "series": [
    {
@@ -820,9 +820,9 @@
    "osu": 7.939,
    "gp": 23,
    "m1_equiv": 4,
-   "m1_1": 8.605,
-   "m1_10": 6.812,
-   "m1_25": 4.963
+   "m1_1": 8.593,
+   "m1_10": 6.807,
+   "m1_25": 4.962
   }
  ],
  "odds": {
@@ -1007,8 +1007,8 @@
   "ohio_season_sv": 0.9232409381663113,
   "ohio_pp_season": 0.3492063492063492,
   "ohio_pp_expected": 2.79,
-  "m1_avg_sv": 0.8987756037268436,
-  "gsaa_vs_m1_avg": 4.09
+  "m1_avg_sv": 0.8988744328256548,
+  "gsaa_vs_m1_avg": 4.08
  },
  "goalies": [
   {
@@ -1044,9 +1044,9 @@
   }
  ],
  "comeback": {
-  "games": 284,
+  "games": 285,
   "road_wins": 66,
-  "rate": 0.2323943661971831
+  "rate": 0.23157894736842105
  },
  "counterfactual": [
   {
@@ -1120,7 +1120,7 @@
     "date": "2027-01-30",
     "opp": "Oklahoma",
     "home": true,
-    "p": 0.9565,
+    "p": 0.9564,
     "opp_m1_rank": 54
    },
    {
@@ -1138,18 +1138,18 @@
     "opp_m1_rank": 14
    }
   ],
-  "expected_more": 2.57,
+  "expected_more": 2.56,
   "have": 11,
   "record": 9,
   "record_holder": "Mary (2022-23)",
   "p_break": 1.0,
   "p_tie_or_break": 1.0,
-  "p_perfect": 0.61876,
+  "p_perfect": 0.61869,
   "dist": [
    0.00167,
-   0.05033,
-   0.32925,
-   0.61876
+   0.05035,
+   0.32928,
+   0.61869
   ]
  }
 }

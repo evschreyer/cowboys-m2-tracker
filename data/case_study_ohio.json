@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:20",
+ "generated_at": "2026-12-13T06:34",
  "model": {
   "params": {
    "k": 2,
@@ -110,16 +110,16 @@
   "tiers": [
    {
     "tier": "Top 5",
-    "n": 27,
+    "n": 28,
     "w": 3,
-    "l": 24,
+    "l": 25,
     "t": 0,
-    "win_rate": 0.1111111111111111,
+    "win_rate": 0.10714285714285714,
     "ci": [
      0.0,
-     0.25925925925925924
+     0.25
     ],
-    "mean_model_p": 0.17335185185185187
+    "mean_model_p": 0.18406071428571427
    },
    {
     "tier": "6-10",
@@ -161,8 +161,8 @@
     "mean_model_p": 0.4324606779661017
    }
   ],
-  "overall_m2_win_rate": 0.34507042253521125,
-  "n": 426,
+  "overall_m2_win_rate": 0.3442622950819672,
+  "n": 427,
   "seasons": "2021-22 to 2026-27",
   "min_m1_gp": 5
  },
@@ -666,6 +666,26 @@
    "osu": true,
    "ohio_series": false,
    "upset_rank": 7
+  },
+  {
+   "id": "32347",
+   "season": "2026-27",
+   "date": "2026-12-12",
+   "m2": "Oklahoma State",
+   "m1": "Nevada-Las Vegas",
+   "m2_home": false,
+   "m2_goals": 2,
+   "m1_goals": 3,
+   "ot": true,
+   "result": "L",
+   "m1_rank": 2,
+   "margin_m2": -0.204,
+   "strength_gap": 0.774,
+   "rank_source": "current",
+   "p_m2": 0.4732,
+   "surprise_bits": null,
+   "osu": true,
+   "ohio_series": false
   }
  ],
  "p_osu_perfect_vs_m1": null,
@@ -816,15 +836,15 @@
  ],
  "profiles": {
   "osu": {
-   "games": 20,
-   "gf": 7.1,
-   "ga": 2.15,
+   "games": 21,
+   "gf": 6.857142857142857,
+   "ga": 2.1904761904761907,
    "shots_for": 46.36842105263158,
    "shots_against": 29.68421052631579,
    "shot_share": 0.6096885813148789,
    "save_pct": 0.9237588652482269,
-   "pp_pct": 0.3103448275862069,
-   "pk_pct": 0.8461538461538461,
+   "pp_pct": 0.3146067415730337,
+   "pk_pct": 0.8404255319148937,
    "shot_games": 19
   },
   "ohio": {
@@ -841,33 +861,33 @@
   }
  },
  "standing": {
-  "osu_strength": 7.994401976011164,
-  "m1_scale_rank": 3,
+  "osu_strength": 7.939347058431634,
+  "m1_scale_rank": 4,
   "m1_teams": 81,
   "m1_top": [
    {
     "team": "Drury",
-    "strength": 8.62
+    "strength": 8.6
    },
    {
     "team": "Ohio",
-    "strength": 8.15
+    "strength": 8.17
    },
    {
     "team": "Nevada-Las Vegas",
-    "strength": 7.87
+    "strength": 7.94
    },
    {
     "team": "Minot State",
-    "strength": 7.79
+    "strength": 7.78
    },
    {
     "team": "Liberty",
-    "strength": 7.58
+    "strength": 7.61
    },
    {
     "team": "Niagara",
-    "strength": 7.53
+    "strength": 7.55
    },
    {
     "team": "Jamestown",
@@ -875,7 +895,7 @@
    },
    {
     "team": "Calvin",
-    "strength": 6.93
+    "strength": 6.94
    },
    {
     "team": "Adrian",
@@ -883,7 +903,7 @@
    },
    {
     "team": "Utah",
-    "strength": 6.8
+    "strength": 6.81
    }
   ],
   "guest_rank": 1,
@@ -891,9 +911,9 @@
   "guest_record": [
    11,
    0,
-   1
+   2
   ],
   "ohio_official_rank": 3
  },
- "all_m1_m2_games": 428
+ "all_m1_m2_games": 429
 }

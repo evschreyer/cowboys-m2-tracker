@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:57",
+ "generated_at": "2026-12-14T23:25",
  "model": {
   "params": {
    "k": 2,
@@ -119,7 +119,7 @@
      0.0,
      0.25
     ],
-    "mean_model_p": 0.18406071428571427
+    "mean_model_p": 0.18406428571428574
    },
    {
     "tier": "6-10",
@@ -132,7 +132,7 @@
      0.12,
      0.48
     ],
-    "mean_model_p": 0.23877600000000002
+    "mean_model_p": 0.23878
    },
    {
     "tier": "11-25",
@@ -145,7 +145,7 @@
      0.1951219512195122,
      0.4634146341463415
     ],
-    "mean_model_p": 0.3327707317073171
+    "mean_model_p": 0.3327731707317073
    },
    {
     "tier": "26+",
@@ -158,7 +158,7 @@
      0.3254237288135593,
      0.43559322033898307
     ],
-    "mean_model_p": 0.4324606779661017
+    "mean_model_p": 0.43248949152542376
    }
   ],
   "overall_m2_win_rate": 0.3442622950819672,
@@ -287,7 +287,7 @@
    "margin_m2": -0.581,
    "strength_gap": 0.397,
    "rank_source": "current",
-   "p_m2": 0.4242,
+   "p_m2": 0.4243,
    "surprise_bits": 1.237,
    "osu": true,
    "ohio_series": false,
@@ -371,7 +371,7 @@
    "margin_m2": 0.838,
    "strength_gap": 1.816,
    "rank_source": "current",
-   "p_m2": 0.6085,
+   "p_m2": 0.6086,
    "surprise_bits": 0.717,
    "osu": true,
    "ohio_series": false,
@@ -496,7 +496,7 @@
    "margin_m2": 0.838,
    "strength_gap": 1.816,
    "rank_source": "current",
-   "p_m2": 0.6085,
+   "p_m2": 0.6086,
    "surprise_bits": 0.717,
    "osu": true,
    "ohio_series": false,
@@ -597,11 +597,11 @@
    "ot": false,
    "result": "W",
    "m1_rank": 26,
-   "margin_m2": 2.94,
-   "strength_gap": 3.918,
+   "margin_m2": 2.939,
+   "strength_gap": 3.917,
    "rank_source": "current",
-   "p_m2": 0.8331,
-   "surprise_bits": 0.263,
+   "p_m2": 0.833,
+   "surprise_bits": 0.264,
    "osu": true,
    "ohio_series": false
   },
@@ -620,7 +620,7 @@
    "margin_m2": -0.517,
    "strength_gap": 0.461,
    "rank_source": "current",
-   "p_m2": 0.4326,
+   "p_m2": 0.4325,
    "surprise_bits": null,
    "osu": true,
    "ohio_series": false
@@ -640,7 +640,7 @@
    "margin_m2": -0.581,
    "strength_gap": 0.397,
    "rank_source": "current",
-   "p_m2": 0.4242,
+   "p_m2": 0.4243,
    "surprise_bits": 1.237,
    "osu": true,
    "ohio_series": false,
@@ -682,7 +682,7 @@
    "margin_m2": -0.204,
    "strength_gap": 0.774,
    "rank_source": "current",
-   "p_m2": 0.4732,
+   "p_m2": 0.4733,
    "surprise_bits": null,
    "osu": true,
    "ohio_series": false
@@ -861,7 +861,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.938854342895777,
+  "osu_strength": 7.93308630098653,
   "m1_scale_rank": 4,
   "m1_teams": 81,
   "m1_top": [
@@ -887,7 +887,7 @@
    },
    {
     "team": "Niagara",
-    "strength": 7.54
+    "strength": 7.55
    },
    {
     "team": "Jamestown",
@@ -895,7 +895,7 @@
    },
    {
     "team": "Calvin",
-    "strength": 6.93
+    "strength": 6.94
    },
    {
     "team": "Utah",

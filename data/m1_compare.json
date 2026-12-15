@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-13T17:57",
+ "generated_at": "2026-12-14T23:25",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.938854342895777,
+  "strength": 7.93308630098653,
   "gp": 23
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 9,
   "p025": 1,
   "p975": 11,
-  "p_top10": 0.96375,
+  "p_top10": 0.96275,
   "top": [
    {
     "team": "Drury",
@@ -45,7 +45,7 @@
    },
    {
     "team": "Niagara",
-    "strength": 7.54,
+    "strength": 7.55,
     "m1_rank": 5
    },
    {
@@ -55,7 +55,7 @@
    },
    {
     "team": "Calvin",
-    "strength": 6.93,
+    "strength": 6.94,
     "m1_rank": 10
    },
    {
@@ -141,7 +141,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 14,
-   "p_osu": 0.6085,
+   "p_osu": 0.6086,
    "surprise_bits": 0.72,
    "shots_for": 35,
    "shots_against": 27,
@@ -226,7 +226,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 46,
-   "p_osu": 0.8331,
+   "p_osu": 0.833,
    "surprise_bits": 0.26,
    "shots_for": 54,
    "shots_against": 30,
@@ -243,7 +243,7 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 3,
-   "p_osu": 0.4326,
+   "p_osu": 0.4325,
    "surprise_bits": 0.82,
    "shots_for": 34,
    "shots_against": 26,
@@ -260,7 +260,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 3,
-   "p_osu": 0.4242,
+   "p_osu": 0.4243,
    "surprise_bits": 1.24,
    "shots_for": 40,
    "shots_against": 26,
@@ -294,7 +294,7 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 2,
-   "p_osu": 0.4732,
+   "p_osu": 0.4733,
    "surprise_bits": 0.92,
    "shots_for": null,
    "shots_against": null,
@@ -445,10 +445,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.1825881435472905,
-   "m2_mean": 0.307025657261474,
-   "gap": 3.5255624862858164,
-   "top25_gap": 2.0569078884829044,
+   "m1_mean": 3.1862561237782017,
+   "m2_mean": 0.3140695319741716,
+   "gap": 3.52218659180403,
+   "top25_gap": 2.0671288640289682,
    "m1_teams": 81,
    "m2_teams": 187,
    "games": 52,
@@ -456,7 +456,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.042658221926791896
+   "m1_lean": -0.042665374805356884
   }
  ],
  "projection": {
@@ -469,15 +469,15 @@
     "home": true,
     "venue": "Boone Pickens Stadium",
     "opp_m1_rank": 54,
-    "margin": 5.202,
+    "margin": 5.2,
     "p": 0.956,
-    "p_lo": 0.908,
+    "p_lo": 0.907,
     "p_hi": 0.982,
     "reg_w": 0.941,
     "ot": 0.03,
     "reg_l": 0.029,
-    "gf": 6.738,
-    "ga": 1.536
+    "gf": 6.74,
+    "ga": 1.54
    },
    {
     "id": "35126",
@@ -487,15 +487,15 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.607,
+    "margin": 2.601,
     "p": 0.804,
     "p_lo": 0.685,
-    "p_hi": 0.891,
-    "reg_w": 0.759,
+    "p_hi": 0.89,
+    "reg_w": 0.758,
     "ot": 0.091,
-    "reg_l": 0.15,
+    "reg_l": 0.151,
     "gf": 5.23,
-    "ga": 2.623
+    "ga": 2.63
    },
    {
     "id": "35127",
@@ -505,15 +505,15 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.607,
+    "margin": 2.601,
     "p": 0.804,
     "p_lo": 0.685,
-    "p_hi": 0.891,
-    "reg_w": 0.759,
+    "p_hi": 0.89,
+    "reg_w": 0.758,
     "ot": 0.091,
-    "reg_l": 0.15,
+    "reg_l": 0.151,
     "gf": 5.23,
-    "ga": 2.623
+    "ga": 2.63
    }
   ],
   "series": [
@@ -546,11 +546,11 @@
     "outcomes": [
      {
       "wins": 2,
-      "p": 0.655
+      "p": 0.654
      },
      {
       "wins": 1,
-      "p": 0.299
+      "p": 0.3
      },
      {
       "wins": 0,
@@ -564,7 +564,7 @@
    "l": 2,
    "t": 0,
    "left": 3,
-   "exp_w": 13.57,
+   "exp_w": 13.56,
    "dist": [
     {
      "w": 11,
@@ -579,12 +579,12 @@
     {
      "w": 13,
      "l": 3,
-     "p": 0.312
+     "p": 0.313
     },
     {
      "w": 14,
      "l": 2,
-     "p": 0.628
+     "p": 0.627
     }
    ],
    "lo": 13,
@@ -836,7 +836,7 @@
    "rank": 4,
    "team": "Oklahoma State",
    "div": 2,
-   "strength": 7.94,
+   "strength": 7.93,
    "gp": 23,
    "region": "West",
    "div_rank": 1,
@@ -862,7 +862,7 @@
    "rank": 7,
    "team": "Niagara",
    "div": 1,
-   "strength": 7.54,
+   "strength": 7.55,
    "gp": 19,
    "div_rank": 5
   },
@@ -878,7 +878,7 @@
    "rank": 9,
    "team": "Calvin",
    "div": 1,
-   "strength": 6.93,
+   "strength": 6.94,
    "gp": 17,
    "div_rank": 10
   },
@@ -968,7 +968,7 @@
    "rank": 20,
    "team": "Northwood",
    "div": 1,
-   "strength": 5.61,
+   "strength": 5.62,
    "gp": 22,
    "div_rank": 22
   },
@@ -986,7 +986,7 @@
    "rank": 22,
    "team": "Syracuse",
    "div": 1,
-   "strength": 5.43,
+   "strength": 5.44,
    "gp": 20,
    "div_rank": 18
   },
@@ -1002,17 +1002,17 @@
    "rank": 24,
    "team": "Drexel",
    "div": 1,
-   "strength": 5.2,
+   "strength": 5.21,
    "gp": 18,
    "div_rank": 31
   },
   {
    "rank": 25,
-   "team": "Grand Canyon",
+   "team": "Davenport",
    "div": 1,
-   "strength": 5.16,
-   "gp": 20,
-   "div_rank": 19
+   "strength": 5.17,
+   "gp": 23,
+   "div_rank": 24
   }
  ],
  "combined_m1": 22,

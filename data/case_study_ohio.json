@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:25",
+ "generated_at": "2026-12-15T19:36",
  "model": {
   "params": {
    "k": 2,
@@ -119,7 +119,7 @@
      0.0,
      0.25
     ],
-    "mean_model_p": 0.18406428571428574
+    "mean_model_p": 0.18407142857142858
    },
    {
     "tier": "6-10",
@@ -145,24 +145,24 @@
      0.1951219512195122,
      0.4634146341463415
     ],
-    "mean_model_p": 0.3327731707317073
+    "mean_model_p": 0.3327707317073171
    },
    {
     "tier": "26+",
-    "n": 295,
-    "w": 111,
+    "n": 296,
+    "w": 112,
     "l": 182,
     "t": 2,
-    "win_rate": 0.376271186440678,
+    "win_rate": 0.3783783783783784,
     "ci": [
-     0.3254237288135593,
-     0.43559322033898307
+     0.3277027027027027,
+     0.4375
     ],
-    "mean_model_p": 0.43248949152542376
+    "mean_model_p": 0.43316824324324327
    }
   ],
-  "overall_m2_win_rate": 0.3442622950819672,
-  "n": 427,
+  "overall_m2_win_rate": 0.34579439252336447,
+  "n": 428,
   "seasons": "2021-22 to 2026-27",
   "min_m1_gp": 5
  },
@@ -287,7 +287,7 @@
    "margin_m2": -0.581,
    "strength_gap": 0.397,
    "rank_source": "current",
-   "p_m2": 0.4243,
+   "p_m2": 0.4242,
    "surprise_bits": 1.237,
    "osu": true,
    "ohio_series": false,
@@ -305,11 +305,11 @@
    "ot": false,
    "result": "W",
    "m1_rank": 2,
-   "margin_m2": -0.48,
-   "strength_gap": 0.498,
+   "margin_m2": -0.478,
+   "strength_gap": 0.5,
    "rank_source": "current",
-   "p_m2": 0.4373,
-   "surprise_bits": 1.193,
+   "p_m2": 0.4376,
+   "surprise_bits": 1.192,
    "osu": true,
    "ohio_series": false,
    "upset_rank": 7
@@ -617,10 +617,10 @@
    "ot": true,
    "result": "L",
    "m1_rank": 3,
-   "margin_m2": -0.517,
-   "strength_gap": 0.461,
+   "margin_m2": -0.521,
+   "strength_gap": 0.457,
    "rank_source": "current",
-   "p_m2": 0.4325,
+   "p_m2": 0.4319,
    "surprise_bits": null,
    "osu": true,
    "ohio_series": false
@@ -640,7 +640,7 @@
    "margin_m2": -0.581,
    "strength_gap": 0.397,
    "rank_source": "current",
-   "p_m2": 0.4243,
+   "p_m2": 0.4242,
    "surprise_bits": 1.237,
    "osu": true,
    "ohio_series": false,
@@ -658,11 +658,11 @@
    "ot": false,
    "result": "W",
    "m1_rank": 2,
-   "margin_m2": -0.48,
-   "strength_gap": 0.498,
+   "margin_m2": -0.478,
+   "strength_gap": 0.5,
    "rank_source": "current",
-   "p_m2": 0.4373,
-   "surprise_bits": 1.193,
+   "p_m2": 0.4376,
+   "surprise_bits": 1.192,
    "osu": true,
    "ohio_series": false,
    "upset_rank": 7
@@ -679,10 +679,10 @@
    "ot": true,
    "result": "L",
    "m1_rank": 2,
-   "margin_m2": -0.204,
-   "strength_gap": 0.774,
+   "margin_m2": -0.199,
+   "strength_gap": 0.779,
    "rank_source": "current",
-   "p_m2": 0.4733,
+   "p_m2": 0.4739,
    "surprise_bits": null,
    "osu": true,
    "ohio_series": false
@@ -861,7 +861,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.93308630098653,
+  "osu_strength": 7.937976632910887,
   "m1_scale_rank": 4,
   "m1_teams": 81,
   "m1_top": [
@@ -887,7 +887,7 @@
    },
    {
     "team": "Niagara",
-    "strength": 7.55
+    "strength": 7.54
    },
    {
     "team": "Jamestown",
@@ -895,7 +895,7 @@
    },
    {
     "team": "Calvin",
-    "strength": 6.94
+    "strength": 6.93
    },
    {
     "team": "Utah",
@@ -915,5 +915,5 @@
   ],
   "ohio_official_rank": 3
  },
- "all_m1_m2_games": 429
+ "all_m1_m2_games": 430
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:16",
+ "generated_at": "2026-12-16T13:02",
  "players": [
   {
    "name": "Jack Budd",
@@ -439,8 +439,8 @@
    "strength": 8.59,
    "margin": -0.65,
    "p_neutral": 0.4182,
-   "p_home": 0.459,
-   "p_away": 0.3783,
+   "p_home": 0.4589,
+   "p_away": 0.3782,
    "p_osu_stronger": 0.2305,
    "common": [
     {
@@ -473,7 +473,7 @@
    "p_neutral": 0.499,
    "p_home": 0.5402,
    "p_away": 0.4578,
-   "p_osu_stronger": 0.4965,
+   "p_osu_stronger": 0.4964,
    "common": [
     {
      "opp": "Minot State",
@@ -578,7 +578,7 @@
    "p_neutral": 0.5498,
    "p_home": 0.5904,
    "p_away": 0.5086,
-   "p_osu_stronger": 0.6724,
+   "p_osu_stronger": 0.6723,
    "common": [
     {
      "opp": "Minot State",
@@ -623,7 +623,7 @@
    "p_neutral": 0.6014,
    "p_home": 0.6407,
    "p_away": 0.561,
-   "p_osu_stronger": 0.8175,
+   "p_osu_stronger": 0.8174,
    "common": [
     {
      "opp": "Midland",
@@ -661,9 +661,9 @@
    "m1_rank": 8,
    "strength": 6.81,
    "margin": 1.12,
-   "p_neutral": 0.6386,
+   "p_neutral": 0.6385,
    "p_home": 0.6765,
-   "p_away": 0.5992,
+   "p_away": 0.5991,
    "p_osu_stronger": 0.8943,
    "common": [
     {
@@ -695,7 +695,7 @@
    "margin": 1.13,
    "p_neutral": 0.6396,
    "p_home": 0.6776,
-   "p_away": 0.6002,
+   "p_away": 0.6001,
    "p_osu_stronger": 0.9015,
    "common": [
     {
@@ -719,7 +719,7 @@
    "p_neutral": 0.6241,
    "p_home": 0.6626,
    "p_away": 0.5843,
-   "p_osu_stronger": 0.8644,
+   "p_osu_stronger": 0.8643,
    "common": [],
    "common_margin": null,
    "played": 0
@@ -730,13 +730,13 @@
   "osu_sd": 0.6
  },
  "significance": {
-  "p_perfect": 0.00015201791828417988,
+  "p_perfect": 0.00015198365120721043,
   "n_m1_games": 13,
   "top5_series": 9,
   "expected_sweeps": 0.66,
   "p_any_sweep": 0.511,
   "osu_sweep_share": 0.104,
-  "p_osu_stronger_than_ohio": 0.396,
+  "p_osu_stronger_than_ohio": 0.395,
   "osu_rating_80": [
    7.17,
    8.71
@@ -750,7 +750,7 @@
    "sweep": 0.0687,
    "m1_equiv": 4,
    "above_rank": 1,
-   "above": 3.9734,
+   "above": 3.9735,
    "p_perfect": 0.0002,
    "osu_best_m1_equiv": 4,
    "osu_is_best_m1_equiv": true,
@@ -763,7 +763,7 @@
    "sweep": 0.1129,
    "m1_equiv": 2,
    "above_rank": 1,
-   "above": 3.0022,
+   "above": 3.0023,
    "p_perfect": 0.001,
    "osu_best_m1_equiv": 2,
    "osu_is_best_m1_equiv": true,
@@ -776,7 +776,7 @@
    "sweep": 0.0511,
    "m1_equiv": 6,
    "above_rank": 1,
-   "above": 4.5059,
+   "above": 4.506,
    "p_perfect": 0.0,
    "osu_best_m1_equiv": 6,
    "osu_is_best_m1_equiv": true,
@@ -802,7 +802,7 @@
    "sweep": 0.0916,
    "m1_equiv": 3,
    "above_rank": 1,
-   "above": 3.66,
+   "above": 3.6601,
    "p_perfect": 0.0003,
    "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
@@ -815,7 +815,7 @@
    "sweep": 0.0688,
    "m1_equiv": 3,
    "above_rank": 1,
-   "above": 4.1762,
+   "above": 4.1763,
    "p_perfect": 0.0001,
    "osu_best_m1_equiv": 3,
    "osu_is_best_m1_equiv": true,
@@ -828,7 +828,7 @@
    "sweep": 0.0701,
    "m1_equiv": 4,
    "above_rank": 1,
-   "above": 3.7695,
+   "above": 3.7696,
    "p_perfect": 0.0002,
    "osu_best_m1_equiv": 4,
    "osu_is_best_m1_equiv": true,
@@ -841,7 +841,7 @@
    "sweep": 0.0539,
    "m1_equiv": 4,
    "above_rank": 1,
-   "above": 3.9198,
+   "above": 3.92,
    "p_perfect": 0.0001,
    "osu_best_m1_equiv": 4,
    "osu_is_best_m1_equiv": true,
@@ -854,7 +854,7 @@
    "sweep": 0.0821,
    "m1_equiv": 4,
    "above_rank": 1,
-   "above": 4.0202,
+   "above": 4.0203,
    "p_perfect": 0.0002,
    "osu_best_m1_equiv": 4,
    "osu_is_best_m1_equiv": true,
@@ -867,7 +867,7 @@
    "sweep": 0.0759,
    "m1_equiv": 6,
    "above_rank": 1,
-   "above": 3.748,
+   "above": 3.7481,
    "p_perfect": 0.0002,
    "osu_best_m1_equiv": 6,
    "osu_is_best_m1_equiv": true,

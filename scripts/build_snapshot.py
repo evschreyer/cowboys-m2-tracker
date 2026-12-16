@@ -100,7 +100,7 @@ def main():
     # Anchor on ACHA's latest official release (data/official/<season>/manifest.json): its numbers cover the
     # games through its cutoff, the feed only the games after it. See engine.py _solve_anchored.
     from official import load_anchor
-    anchor = load_anchor(SEASON, min(through, now.strftime("%Y-%m-%d")), list(regions))
+    anchor = load_anchor(SEASON, min(through, now.strftime("%Y-%m-%d")), list(regions), games)
     teams = solve(games, anchor=anchor)
     # every team in the region map appears, even before its first game
     pen = forfeit_penalties(forfeits)

@@ -1219,7 +1219,7 @@ function renderMethod() {
     ["Remaining M2 games through Feb 14", c.m2_games_upcoming - u], ["Past games with no score yet", u],
     ["Forfeits (excluded)", S.forfeits.length], ["Schedule groups (1 = fully linked)", c.groups], ["Teams", c.teams],
     ["Source", "ACHA LeagueStat feed (HockeyTech)"]];
-  if (S.anchor) rows.splice(1, 0, ["Anchored to", `ACHA ${S.anchor.label}, games through ${dstr(S.anchor.through)} (${Object.keys(S.anchor.teams).length} teams)`],
+  if (S.anchor) rows.splice(1, 0, ["Anchored to", `ACHA ${S.anchor.label}, games through ${dstr(S.anchor.through)} (${Object.keys(S.anchor.teams).length} teams)${S.anchor.basis ? `; ${S.anchor.basis}` : ""}`],
     ["Feed games after the anchor", S.games.filter((g) => g.date > S.anchor.through).length]);
   if (S.overrides_notes.length) rows.push(["Manual corrections", S.overrides_notes.join("; ")]);
   $("#data-table").innerHTML = `<tbody>` + rows.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n" style="white-space:normal">${esc(v)}</td></tr>`).join("") + `</tbody>`;

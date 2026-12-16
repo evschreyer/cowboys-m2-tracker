@@ -39,83 +39,10 @@ sys.path[:0] = [ROOT, os.path.join(ROOT, "scripts")]
 from engine.allgames import MEN_SEASONS  # noqa: E402
 from engine.engine import (MIN_GP_RANKED, forfeit_penalties, games_from_feed, load_feed, rank,  # noqa: E402
                            solve)
-from official import match_strict, parse_raw_pdf  # noqa: E402
+from official import match_strict, parse_full, parse_raw_pdf  # noqa: E402
 
 REGIONS = ("Northeast", "Southeast", "Central", "West")
 FOCUS = "Oklahoma State University"
-# Raw and Final can print as whole numbers ("34 Bryant University * 3 6 0.267 5 5.267")
-FULL_ROW = re.compile(r"^(?:(\d+)\s+)?(.+?)\s+(\d+)\s+(\d+)\s+(-?\d*\.\d+)\s+(-?\d*\.?\d+)\s+(?:(\d*\.?\d+)\s+)?(-?\d*\.?\d+)\s*$")
-
-
-# ----------------------------------------------------------------------------- parsing
-def clean_name(s: str) -> tuple[str, str]:
-    s = (s or "").strip()
-    flags = "".join(c for c in s if c in "*#")
-    return re.sub(r"[\s*#]+$", "", re.sub(r"\s*[*#]+\s*", " ", s)).strip(), flags
-
-
-def parse_full(path: str) -> dict[str, dict]:
-    """Full-rankings file (PDF or XLSX) -> {official name: {region, rank, W, L, AWP, Raw, Penalty, Final, flags, below_min}}."""
-    rows: dict[str, dict] = {}
-    if path.lower().endswith(".xlsx"):
-        import openpyxl
-        wb = openpyxl.load_workbook(path, data_only=True)
-        for ws in wb.worksheets:
-            sheet_note = None if ws.title.lower().startswith("sheet") else ws.title
-            region, below = None, None
-            for r in ws.iter_rows(values_only=True):
-                cells = [c for c in r]
-                txt = " ".join(str(c) for c in cells if c is not None)
-                m = re.search(r"(NORTHEAST|SOUTHEAST|CENTRAL|WEST) REGION", txt.upper())
-                if m:
-                    region, below = m.group(1).title(), None
-                    continue
-                low = txt.lower()
-                if "minimum" in low:
-                    below = "min_games"
-                    continue
-                if "good acha standing" in low:
-                    below = "not_good_standing"
-                    continue
-                if "=" in txt and not any(isinstance(c, (int, float)) for c in cells):
-                    continue
-                # locate the team-name cell: first string cell that is not a header
-                idx = next((i for i, c in enumerate(cells) if isinstance(c, str) and c.strip() and c.strip() not in ("Rank", "Team")), None)
-                if idx is None:
-                    continue
-                nums = cells[idx + 1: idx + 7]
-                if len(nums) < 6 or not isinstance(nums[0], (int, float)) or not isinstance(nums[1], (int, float)):
-                    continue
-                name, flags = clean_name(cells[idx])
-                rk = cells[idx - 1] if idx > 0 and isinstance(cells[idx - 1], (int, float)) else None
-                w, l, awp, raw, pen, fin = nums[:6]
-                rows[name] = dict(region=region, rank=int(rk) if rk else None, W=int(w), L=int(l),
-                                  AWP=float(awp or 0), Raw=float(raw), Penalty=float(pen or 0), Final=float(fin),
-                                  flags=flags, below_min=below, sheet=sheet_note)
-        return rows
-    import pypdf
-    text = "\n".join(p.extract_text() for p in pypdf.PdfReader(path).pages)
-    region = None
-    for line in text.splitlines():
-        s = line.strip()
-        m = re.match(r"^(NORTHEAST|SOUTHEAST|CENTRAL|WEST) REGION", s.upper())
-        if m:
-            region = m.group(1).title()
-            continue
-        # "Did not meet minimum of recorded games" is a header above the unranked rows in 2025-26 and a caption
-        # below them in 2026-27, and "* = Not in good ACHA standing" is only a legend (those teams are ranked
-        # in place, flagged *). In both layouts the rows without a rank are the below-minimum group.
-        if "minimum" in s.lower() or "good acha standing" in s.lower() or "eligible for postseason" in s.lower():
-            continue
-        m = FULL_ROW.match(s)
-        if not m or s.startswith("Rank "):
-            continue
-        rk, name, w, l, awp, raw, pen, fin = m.groups()
-        name, flags = clean_name(name)
-        rows[name] = dict(region=region, rank=int(rk) if rk else None, W=int(w), L=int(l), AWP=float(awp),
-                          Raw=float(raw), Penalty=float(pen or 0), Final=float(fin), flags=flags,
-                          below_min=None if rk else "min_games", sheet=None)
-    return rows
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -228,10 +155,10 @@ def main():
         if gp and abs(0.5 * r["OTL"] / gp - r["OTAdj"]) > 0.0051:
             ot_bad.append(dict(team=o, OTL=r["OTL"], GP=gp, OTAdj=r["OTAdj"], expected=round(0.5 * r["OTL"] / gp, 3)))
     gpw = [(r["W"] + r["L"] + r["T"], r["Total"] - r["OTAdj"]) for r in off_raw.values() if r["W"] + r["L"] + r["T"]]
-    pin = sum(g * v for g, v in gpw) / sum(g for g, _ in gpw) if gpw else float("nan")
+    pin = sum(g * v for g, v in gpw) / sum(g for g, _ in gpw) if gpw else 7.0
     st = "PASS" if not bad and not ot_bad and abs(pin - 7.0) < 0.03 else ("WARN" if bad + len(ot_bad) <= 3 and abs(pin - 7.0) < 0.06 else "FAIL")
     rep.add(2, "Formula unchanged", st, f"{bad} AWP/Final/Raw inconsistencies, {len(ot_bad)} OTAdj != 0.5*OTL/GP, "
-            f"GP-weighted mean of Total-OTAdj = {pin:.3f} (expect 7.000)", det + ot_bad)
+            + (f"GP-weighted mean of Total-OTAdj = {pin:.3f} (expect 7.000)" if gpw else "no raw data: OTAdj and mean not checked"), det + ot_bad)
 
     # ---------------- 4. team set
     official_feed = {nm[o] for o in nm}
@@ -249,14 +176,17 @@ def main():
             "no region file for this season (ACHA regions used)", rdiff)
 
     # ---------------- 6. records
+    # a release without its raw-data file still has W, L and Raw in the full ranking
+    rec_src = off_raw or {o: x for o, x in off_full.items() if not x.get("sheet")}
     rec_diff = []
-    for o, r in off_raw.items():
+    for o, r in rec_src.items():
         t = nm.get(o)
         if not t:
             continue
         m = teams.get(t)
         mine = (m.w, m.l, m.t, m.otw, m.otl) if m else (0, 0, 0, 0, 0)
-        theirs = (r["W"], r["L"], r["T"], r["OTW"], r["OTL"])
+        theirs = (r["W"], r["L"], r["T"], r["OTW"], r["OTL"]) if off_raw else (r["W"], r["L"])
+        mine = mine[:len(theirs)]
         if mine != theirs:
             gd = sum(theirs[:3]) - sum(mine[:3])
             kind = ("OT flags only" if mine[:3] == theirs[:3] else "ACHA has fewer games" if gd < 0 else
@@ -278,25 +208,28 @@ def main():
                 and kind_of.get(h) == kind_of.get(aw) == "ACHA has more games"):
             suspects.append(dict(id=x["id"], date=x["date_played"], game=f"{aw} {x['visiting_goal_count']} at {h} {x['home_goal_count']}",
                                  note=f"ACHA seems to count it; feed status '{x['game_status']}'"))
-    n_rec = len([o for o in off_raw if nm.get(o)])
+    n_rec = len([o for o in rec_src if nm.get(o)])
     wlt_ok = n_rec - sum(d["kind"] != "OT flags only" for d in rec_diff)
     kinds = defaultdict(int)
     for d in rec_diff:
         kinds[d["kind"]] += 1
     rate = wlt_ok / n_rec if n_rec else 0
     st = "PASS" if rate >= 0.6 else ("WARN" if rate >= 0.45 else "FAIL")
-    rep.add(6, "Records (W-L-T)", st, f"{wlt_ok}/{n_rec} teams ({rate:.0%}) have the same W-L-T "
+    rep.add(6, "Records (W-L-T)", st, f"{wlt_ok}/{n_rec} teams ({rate:.0%}) have the same {'W-L-T' if off_raw else 'W-L (no raw data, so no ties or OT)'} "
             f"(2025-26 baseline: 63% at R1, 71% at R5, 72% at the final); exact incl. OT flags {n_rec - len(rec_diff)}. "
             + ", ".join(f"{k}: {v}" for k, v in sorted(kinds.items())) + f"; {len(suspects)} specific suspect games",
             sorted(rec_diff, key=lambda d: d["kind"]) + suspects)
 
     # ---------------- 7. rating components
     comp_rows, rec_ok = [], {d["team"] for d in rec_diff}
-    for o, r in off_raw.items():
+    for o, r in rec_src.items():
         t = nm.get(o)
         if not t or t not in teams:
             continue
         m = teams[t]
+        if not off_raw:
+            comp_rows.append(dict(team=t, records_match=t not in rec_ok, d_total=round(r["Raw"] - m.raw, 3)))
+            continue
         comp_rows.append(dict(team=t, records_match=t not in rec_ok,
                               d_gmperf=round(r["GmPerf"] - m.gmperf, 3), d_sched=round(r["Sched"] - m.sched, 3),
                               d_otadj=round(r["OTAdj"] - m.otadj, 3), d_total=round(r["Total"] - m.raw, 3)))
@@ -403,7 +336,8 @@ def main():
     # ---------------- 12. Oklahoma State
     o = inv.get(FOCUS)
     if o and FOCUS in teams:
-        r, x, m = off_raw.get(o, {}), off_full.get(o, {}), ours[FOCUS]
+        x, m = off_full.get(o, {}), ours[FOCUS]
+        r = off_raw.get(o) or dict(W=x.get("W"), L=x.get("L"), Total=x.get("Raw"))
         line = dict(official=dict(rank=x.get("rank"), W=r.get("W"), L=r.get("L"), OTL=r.get("OTL"), GmPerf=r.get("GmPerf"),
                                   Sched=r.get("Sched"), Total=r.get("Total"), AWP=x.get("AWP"), Penalty=x.get("Penalty"), Final=x.get("Final")),
                     ours=dict(rank=m.rank, W=m.w, L=m.l, OTL=m.otl, GmPerf=round(m.gmperf, 2), Sched=round(m.sched, 2),

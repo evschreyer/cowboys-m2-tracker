@@ -39,7 +39,7 @@ def main():
     with open(os.path.join(ROOT, "data/regions_2026-27.json")) as f:
         names = list(json.load(f)["regions"])
     g26, _ = games_from_feed(load_feed(os.path.join(ROOT, "data/feeds/season73.json")), "9999-12-31", ov)
-    anchor = load_anchor("2026-27", releases("2026-27")[-1]["thru"], names)
+    anchor = load_anchor("2026-27", releases("2026-27")[-1]["thru"], names, g26)
     fixture(os.path.join(here, "parity_anchor_2026-27.json"), g26, anchor)
     sys.exit(subprocess.call(["node", os.path.join(here, "parity.mjs")]))
 

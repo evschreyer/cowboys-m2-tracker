@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T13:01",
+ "generated_at": "2026-12-17T09:15",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.937536801497012,
+  "strength": 7.937479041512512,
   "gp": 23
  },
  "m1_scale": {
@@ -141,7 +141,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 14,
-   "p_osu": 0.6086,
+   "p_osu": 0.6085,
    "surprise_bits": 0.72,
    "shots_for": 35,
    "shots_against": 27,
@@ -175,7 +175,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 4,
-   "p_osu": 0.2503,
+   "p_osu": 0.2502,
    "surprise_bits": 2.0,
    "shots_for": 30,
    "shots_against": 36,
@@ -192,7 +192,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 4,
-   "p_osu": 0.2745,
+   "p_osu": 0.2744,
    "surprise_bits": 1.87,
    "shots_for": 27,
    "shots_against": 34,
@@ -209,7 +209,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 46,
-   "p_osu": 0.788,
+   "p_osu": 0.7879,
    "surprise_bits": 0.34,
    "shots_for": 51,
    "shots_against": 33,
@@ -445,10 +445,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.1801755771641287,
-   "m2_mean": 0.3166579510833791,
-   "gap": 3.5135176260807497,
-   "top25_gap": 2.0517986006504443,
+   "m1_mean": 3.1803446047559,
+   "m2_mean": 0.3161978393561319,
+   "gap": 3.514146765399768,
+   "top25_gap": 2.051764707557106,
    "m1_teams": 81,
    "m2_teams": 187,
    "games": 52,
@@ -456,7 +456,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.042665374805356884
+   "m1_lean": -0.042671011799239
   }
  ],
  "projection": {
@@ -476,7 +476,7 @@
     "reg_w": 0.942,
     "ot": 0.03,
     "reg_l": 0.029,
-    "gf": 6.743,
+    "gf": 6.744,
     "ga": 1.54
    },
    {
@@ -487,7 +487,7 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.602,
+    "margin": 2.601,
     "p": 0.804,
     "p_lo": 0.685,
     "p_hi": 0.891,
@@ -505,7 +505,7 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.602,
+    "margin": 2.601,
     "p": 0.804,
     "p_lo": 0.685,
     "p_hi": 0.891,
@@ -579,7 +579,7 @@
     {
      "w": 13,
      "l": 3,
-     "p": 0.312
+     "p": 0.313
     },
     {
      "w": 14,
@@ -976,7 +976,7 @@
    "rank": 21,
    "team": "Liberty",
    "div": 2,
-   "strength": 5.57,
+   "strength": 5.56,
    "gp": 16,
    "region": "Southeast",
    "div_rank": 1,

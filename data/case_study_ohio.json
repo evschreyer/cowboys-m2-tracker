@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:10",
+ "generated_at": "2026-12-18T22:33",
  "model": {
   "params": {
    "k": 2,
@@ -861,13 +861,13 @@
   }
  },
  "standing": {
-  "osu_strength": 7.941371069933006,
+  "osu_strength": 7.942239714993992,
   "m1_scale_rank": 4,
   "m1_teams": 81,
   "m1_top": [
    {
     "team": "Drury",
-    "strength": 8.59
+    "strength": 8.6
    },
    {
     "team": "Ohio",
@@ -899,7 +899,7 @@
    },
    {
     "team": "Utah",
-    "strength": 6.81
+    "strength": 6.82
    },
    {
     "team": "Adrian",

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T09:10",
+ "generated_at": "2026-12-18T22:33",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.941371069933006,
+  "strength": 7.942239714993992,
   "gp": 23
  },
  "m1_scale": {
@@ -20,7 +20,7 @@
   "top": [
    {
     "team": "Drury",
-    "strength": 8.59,
+    "strength": 8.6,
     "m1_rank": 1
    },
    {
@@ -60,7 +60,7 @@
    },
    {
     "team": "Utah",
-    "strength": 6.81,
+    "strength": 6.82,
     "m1_rank": 8
    },
    {
@@ -445,10 +445,10 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.182892524698016,
-   "m2_mean": 0.32629745340353944,
-   "gap": 3.5065950712944765,
-   "top25_gap": 2.0466890581747097,
+   "m1_mean": 3.1847625853048864,
+   "m2_mean": 0.3262382378278237,
+   "gap": 3.5085243474770627,
+   "top25_gap": 2.0465761341693214,
    "m1_teams": 81,
    "m2_teams": 187,
    "games": 52,
@@ -495,7 +495,7 @@
     "ot": 0.091,
     "reg_l": 0.15,
     "gf": 5.234,
-    "ga": 2.63
+    "ga": 2.629
    },
    {
     "id": "35127",
@@ -513,7 +513,7 @@
     "ot": 0.091,
     "reg_l": 0.15,
     "gf": 5.234,
-    "ga": 2.63
+    "ga": 2.629
    }
   ],
   "series": [
@@ -595,7 +595,7 @@
     "opponent": "Oklahoma",
     "m1_rank": 54,
     "record": "4-10-3",
-    "strength": 3.06,
+    "strength": 3.07,
     "stats": {
      "games": 17,
      "gf": 3.7058823529411766,
@@ -671,7 +671,7 @@
     "opponent": "Midland",
     "m1_rank": 14,
     "record": "9-8-2",
-    "strength": 5.66,
+    "strength": 5.67,
     "stats": {
      "games": 19,
      "gf": 3.473684210526316,
@@ -812,7 +812,7 @@
    "rank": 1,
    "team": "Drury",
    "div": 1,
-   "strength": 8.59,
+   "strength": 8.6,
    "gp": 19,
    "div_rank": 1
   },
@@ -886,7 +886,7 @@
    "rank": 10,
    "team": "Utah",
    "div": 1,
-   "strength": 6.81,
+   "strength": 6.82,
    "gp": 18,
    "div_rank": 8
   },
@@ -960,7 +960,7 @@
    "rank": 19,
    "team": "Midland",
    "div": 1,
-   "strength": 5.66,
+   "strength": 5.67,
    "gp": 19,
    "div_rank": 14
   },

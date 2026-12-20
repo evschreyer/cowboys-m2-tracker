@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:21",
+ "generated_at": "2026-12-20T04:22",
  "players": [
   {
    "name": "Jack Budd",
@@ -730,7 +730,7 @@
   "osu_sd": 0.6
  },
  "significance": {
-  "p_perfect": 0.00015297331314995417,
+  "p_perfect": 0.00015297331314995403,
   "n_m1_games": 13,
   "top5_series": 9,
   "expected_sweeps": 0.661,

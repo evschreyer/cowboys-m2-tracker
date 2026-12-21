@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T04:20",
+ "generated_at": "2026-12-21T12:02",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.943620813824704,
+  "strength": 7.937797468522384,
   "gp": 23
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 9,
   "p025": 1,
   "p975": 11,
-  "p_top10": 0.96375,
+  "p_top10": 0.963,
   "top": [
    {
     "team": "Drury",
@@ -45,7 +45,7 @@
    },
    {
     "team": "Niagara",
-    "strength": 7.54,
+    "strength": 7.55,
     "m1_rank": 5
    },
    {
@@ -158,7 +158,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 14,
-   "p_osu": 0.6505,
+   "p_osu": 0.6498,
    "surprise_bits": 0.62,
    "shots_for": 47,
    "shots_against": 28,
@@ -175,7 +175,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 4,
-   "p_osu": 0.2507,
+   "p_osu": 0.2501,
    "surprise_bits": 2.0,
    "shots_for": 30,
    "shots_against": 36,
@@ -192,8 +192,8 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 4,
-   "p_osu": 0.2748,
-   "surprise_bits": 1.86,
+   "p_osu": 0.2738,
+   "surprise_bits": 1.87,
    "shots_for": 27,
    "shots_against": 34,
    "pp": "1/2",
@@ -209,8 +209,8 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 46,
-   "p_osu": 0.7883,
-   "surprise_bits": 0.34,
+   "p_osu": 0.7871,
+   "surprise_bits": 0.35,
    "shots_for": 51,
    "shots_against": 33,
    "pp": "0/1",
@@ -226,7 +226,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 46,
-   "p_osu": 0.8332,
+   "p_osu": 0.8323,
    "surprise_bits": 0.26,
    "shots_for": 54,
    "shots_against": 30,
@@ -243,8 +243,8 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 3,
-   "p_osu": 0.4323,
-   "surprise_bits": 0.82,
+   "p_osu": 0.4313,
+   "surprise_bits": 0.81,
    "shots_for": 34,
    "shots_against": 26,
    "pp": "0/5",
@@ -260,7 +260,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 3,
-   "p_osu": 0.4245,
+   "p_osu": 0.4237,
    "surprise_bits": 1.24,
    "shots_for": 40,
    "shots_against": 26,
@@ -277,7 +277,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 2,
-   "p_osu": 0.4379,
+   "p_osu": 0.4371,
    "surprise_bits": 1.19,
    "shots_for": 44,
    "shots_against": 29,
@@ -294,7 +294,7 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 2,
-   "p_osu": 0.4742,
+   "p_osu": 0.4735,
    "surprise_bits": 0.93,
    "shots_for": null,
    "shots_against": null,
@@ -365,8 +365,8 @@
   {
    "season": "2021-22",
    "anchored": false,
-   "m1_mean": 1.0186481120271287,
-   "m2_mean": 0.06663955368091884,
+   "m1_mean": 1.0186481120271285,
+   "m2_mean": 0.06663955368091856,
    "gap": 1.6020085583462098,
    "top25_gap": 0.6255847543966643,
    "m1_teams": 68,
@@ -381,10 +381,10 @@
   {
    "season": "2022-23",
    "anchored": true,
-   "m1_mean": 1.653325141678557,
-   "m2_mean": -0.08146215684068055,
-   "gap": 2.3847872985192375,
-   "top25_gap": 1.2726177800946132,
+   "m1_mean": 1.6533251416785562,
+   "m2_mean": -0.08146215684068095,
+   "gap": 2.384787298519237,
+   "top25_gap": 1.2726177800946128,
    "m1_teams": 70,
    "m2_teams": 181,
    "games": 65,
@@ -397,10 +397,10 @@
   {
    "season": "2023-24",
    "anchored": true,
-   "m1_mean": 2.2115812399408075,
-   "m2_mean": 0.039977966896927425,
-   "gap": 2.82160327304388,
-   "top25_gap": 1.2612397875536905,
+   "m1_mean": 2.2115812399408066,
+   "m2_mean": 0.039977966896927085,
+   "gap": 2.8216032730438796,
+   "top25_gap": 1.2612397875536887,
    "m1_teams": 72,
    "m2_teams": 183,
    "games": 50,
@@ -408,13 +408,13 @@
    "m2_l": 34,
    "m2_t": 0,
    "m2_win_rate": 0.32,
-   "m1_lean": 0.0919832034189339
+   "m1_lean": 0.09198320341893396
   },
   {
    "season": "2024-25",
    "anchored": true,
    "m1_mean": 2.6981482542341486,
-   "m2_mean": 0.22419027918862708,
+   "m2_mean": 0.224190279188627,
    "gap": 3.1239579750455215,
    "top25_gap": 1.888992693888936,
    "m1_teams": 73,
@@ -424,15 +424,15 @@
    "m2_l": 45,
    "m2_t": 0,
    "m2_win_rate": 0.3382352941176471,
-   "m1_lean": 0.00010279510130100627
+   "m1_lean": 0.00010279510130102179
   },
   {
    "season": "2025-26",
    "anchored": true,
-   "m1_mean": 3.067206497978259,
-   "m2_mean": 0.21073218051119566,
-   "gap": 3.5064743174670636,
-   "top25_gap": 2.393364206602919,
+   "m1_mean": 3.0672064979782596,
+   "m2_mean": 0.2107321805111955,
+   "gap": 3.506474317467064,
+   "top25_gap": 2.3933642066029197,
    "m1_teams": 81,
    "m2_teams": 189,
    "games": 91,
@@ -440,15 +440,15 @@
    "m2_l": 57,
    "m2_t": 1,
    "m2_win_rate": 0.36813186813186816,
-   "m1_lean": -0.0220424939626619
+   "m1_lean": -0.022042493962661915
   },
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.1853359600628015,
-   "m2_mean": 0.3260935224415222,
-   "gap": 3.509242437621279,
-   "top25_gap": 2.045668633300203,
+   "m1_mean": 3.186262106806961,
+   "m2_mean": 0.32948478886798227,
+   "gap": 3.5067773179389787,
+   "top25_gap": 2.037072434138411,
    "m1_teams": 81,
    "m2_teams": 187,
    "games": 52,
@@ -456,7 +456,7 @@
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.042669180659636104
+   "m1_lean": -0.042689637444551495
   }
  ],
  "projection": {
@@ -469,15 +469,15 @@
     "home": true,
     "venue": "Boone Pickens Stadium",
     "opp_m1_rank": 54,
-    "margin": 5.206,
-    "p": 0.957,
-    "p_lo": 0.908,
+    "margin": 5.202,
+    "p": 0.956,
+    "p_lo": 0.907,
     "p_hi": 0.982,
-    "reg_w": 0.942,
+    "reg_w": 0.941,
     "ot": 0.03,
     "reg_l": 0.029,
-    "gf": 6.745,
-    "ga": 1.539
+    "gf": 6.744,
+    "ga": 1.542
    },
    {
     "id": "35126",
@@ -487,15 +487,15 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.605,
+    "margin": 2.6,
     "p": 0.804,
     "p_lo": 0.685,
-    "p_hi": 0.891,
-    "reg_w": 0.759,
+    "p_hi": 0.89,
+    "reg_w": 0.758,
     "ot": 0.091,
-    "reg_l": 0.15,
-    "gf": 5.235,
-    "ga": 2.629
+    "reg_l": 0.151,
+    "gf": 5.233,
+    "ga": 2.633
    },
    {
     "id": "35127",
@@ -505,15 +505,15 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.605,
+    "margin": 2.6,
     "p": 0.804,
     "p_lo": 0.685,
-    "p_hi": 0.891,
-    "reg_w": 0.759,
+    "p_hi": 0.89,
+    "reg_w": 0.758,
     "ot": 0.091,
-    "reg_l": 0.15,
-    "gf": 5.235,
-    "ga": 2.629
+    "reg_l": 0.151,
+    "gf": 5.233,
+    "ga": 2.633
    }
   ],
   "series": [
@@ -546,11 +546,11 @@
     "outcomes": [
      {
       "wins": 2,
-      "p": 0.655
+      "p": 0.654
      },
      {
       "wins": 1,
-      "p": 0.299
+      "p": 0.3
      },
      {
       "wins": 0,
@@ -579,7 +579,7 @@
     {
      "w": 13,
      "l": 3,
-     "p": 0.312
+     "p": 0.313
     },
     {
      "w": 14,
@@ -595,7 +595,7 @@
     "opponent": "Oklahoma",
     "m1_rank": 54,
     "record": "4-10-3",
-    "strength": 3.07,
+    "strength": 3.06,
     "stats": {
      "games": 17,
      "gf": 3.7058823529411766,
@@ -862,7 +862,7 @@
    "rank": 7,
    "team": "Niagara",
    "div": 1,
-   "strength": 7.54,
+   "strength": 7.55,
    "gp": 19,
    "div_rank": 5
   },
@@ -926,7 +926,7 @@
    "rank": 15,
    "team": "West Chester",
    "div": 1,
-   "strength": 6.13,
+   "strength": 6.14,
    "gp": 17,
    "div_rank": 13
   },
@@ -934,7 +934,7 @@
    "rank": 16,
    "team": "Lindenwood",
    "div": 2,
-   "strength": 5.9,
+   "strength": 5.88,
    "gp": 22,
    "region": "Central",
    "div_rank": 1,
@@ -952,7 +952,7 @@
    "rank": 18,
    "team": "Arizona",
    "div": 1,
-   "strength": 5.81,
+   "strength": 5.8,
    "gp": 15,
    "div_rank": 16
   },

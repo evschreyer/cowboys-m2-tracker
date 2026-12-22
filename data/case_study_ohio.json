@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T12:02",
+ "generated_at": "2026-12-22T06:59",
  "model": {
   "params": {
    "k": 2,
@@ -861,7 +861,7 @@
   }
  },
  "standing": {
-  "osu_strength": 7.937797468522384,
+  "osu_strength": 7.937103199642357,
   "m1_scale_rank": 4,
   "m1_teams": 81,
   "m1_top": [
@@ -891,7 +891,7 @@
    },
    {
     "team": "Jamestown",
-    "strength": 7.13
+    "strength": 7.12
    },
    {
     "team": "Calvin",
@@ -899,7 +899,7 @@
    },
    {
     "team": "Utah",
-    "strength": 6.82
+    "strength": 6.81
    },
    {
     "team": "Adrian",

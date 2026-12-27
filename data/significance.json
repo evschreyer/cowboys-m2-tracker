@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T05:54",
+ "generated_at": "2026-12-27T05:45",
  "ladder": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "strength": 7.938,
   "sd": 0.6,
   "gp": 23,
@@ -43,7 +43,7 @@
     "label": "The best previous M2 team-season (Lindenwood 2025-26)",
     "benchmark": 6.998,
     "z": 1.565,
-    "p": 0.05874382146935608,
+    "p": 0.05874382146935564,
     "verdict": "Likely"
    }
   ]
@@ -246,6 +246,19 @@
   },
   {
    "date": "2026-12-27",
+   "strength": 7.938,
+   "sd": 0.6,
+   "gp": 23,
+   "z": {
+    "avg_m1": 6.836,
+    "m1_25": 4.963,
+    "typical_best_m2": 3.084,
+    "m1_10": 1.878,
+    "best_prev_m2": 1.565
+   }
+  },
+  {
+   "date": "2026-12-28",
    "strength": 7.938,
    "sd": 0.6,
    "gp": 23,

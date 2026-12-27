@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:45",
+ "generated_at": "2026-12-27T09:32",
  "ladder": {
   "date": "2026-12-28",
   "strength": 7.938,
@@ -43,7 +43,7 @@
     "label": "The best previous M2 team-season (Lindenwood 2025-26)",
     "benchmark": 6.998,
     "z": 1.565,
-    "p": 0.05874382146935564,
+    "p": 0.05874382146935608,
     "verdict": "Likely"
    }
   ]
@@ -1005,8 +1005,8 @@
     7,
     0
    ],
-   "title": 0.1347,
-   "nationals": 0.9957,
+   "title": 0.1237,
+   "nationals": 0.9953,
    "h2h": [
     {
      "date": "2026-10-02",
@@ -1051,7 +1051,7 @@
     4,
     0
    ],
-   "title": 0.099,
+   "title": 0.1043,
    "nationals": 0.999,
    "h2h": [],
    "upcoming": [],
@@ -1072,7 +1072,7 @@
     0
    ],
    "title": 0.057,
-   "nationals": 0.949,
+   "nationals": 0.9403,
    "h2h": [],
    "upcoming": [],
    "common": 1,
@@ -1091,8 +1091,8 @@
     8,
     0
    ],
-   "title": 0.029,
-   "nationals": 0.9353,
+   "title": 0.0317,
+   "nationals": 0.9447,
    "h2h": [],
    "upcoming": [],
    "common": 1,
@@ -1100,23 +1100,43 @@
    "kind": "Title contender"
   },
   {
-   "team": "Weber State",
-   "region": "West",
-   "strength": 4.21,
-   "sd": 0.59,
+   "team": "Army (West Point)",
+   "region": "Northeast",
+   "strength": 3.92,
+   "sd": 0.64,
    "p_osu_stronger": 1.0,
-   "p_osu_neutral": 0.881,
+   "p_osu_neutral": 0.898,
    "record": [
-    18,
+    14,
     6,
     0
    ],
-   "title": 0.0173,
-   "nationals": 0.711,
+   "title": 0.0123,
+   "nationals": 0.9423,
    "h2h": [],
    "upcoming": [],
-   "common": 1,
-   "common_margin": 7.34,
+   "common": 0,
+   "common_margin": null,
+   "kind": "Title contender"
+  },
+  {
+   "team": "Niagara",
+   "region": "Northeast",
+   "strength": 3.93,
+   "sd": 0.64,
+   "p_osu_stronger": 1.0,
+   "p_osu_neutral": 0.897,
+   "record": [
+    18,
+    2,
+    0
+   ],
+   "title": 0.012,
+   "nationals": 0.8127,
+   "h2h": [],
+   "upcoming": [],
+   "common": 0,
+   "common_margin": null,
    "kind": "Title contender"
   },
   {
@@ -1131,8 +1151,8 @@
     6,
     0
    ],
-   "title": 0.0127,
-   "nationals": 0.7257,
+   "title": 0.0117,
+   "nationals": 0.7083,
    "h2h": [],
    "upcoming": [],
    "common": 0,
@@ -1140,35 +1160,24 @@
    "kind": "Title contender"
   },
   {
-   "team": "Tampa",
-   "region": "Southeast",
-   "strength": 4.14,
-   "sd": 0.73,
+   "team": "Weber State",
+   "region": "West",
+   "strength": 4.21,
+   "sd": 0.59,
    "p_osu_stronger": 1.0,
-   "p_osu_neutral": 0.883,
+   "p_osu_neutral": 0.881,
    "record": [
-    10,
-    5,
+    18,
+    6,
     0
    ],
-   "title": 0.0123,
-   "nationals": 0.4367,
+   "title": 0.0107,
+   "nationals": 0.71,
    "h2h": [],
-   "upcoming": [
-    {
-     "date": "2027-02-05",
-     "osu_home": false,
-     "p_osu": 0.873
-    },
-    {
-     "date": "2027-02-06",
-     "osu_home": false,
-     "p_osu": 0.873
-    }
-   ],
+   "upcoming": [],
    "common": 1,
-   "common_margin": 3.23,
-   "kind": "Title contender"
+   "common_margin": 7.34,
+   "kind": "West chaser"
   },
   {
    "team": "Colorado",
@@ -1182,8 +1191,8 @@
     1,
     0
    ],
-   "title": 0.0047,
-   "nationals": 0.3597,
+   "title": 0.0033,
+   "nationals": 0.3483,
    "h2h": [],
    "upcoming": [],
    "common": 0,
@@ -1199,9 +1208,9 @@
   "regionals": 0.0,
   "regional_title": 0.0,
   "nationals": 1.0,
-  "semis": 0.8066666666666666,
-  "final": 0.707,
-  "champion": 0.5516666666666666,
+  "semis": 0.803,
+  "final": 0.709,
+  "champion": 0.5586666666666666,
   "eligible": true,
   "scheduled_m2": 16
  },
@@ -1210,126 +1219,126 @@
    {
     "team": "Florida Gulf Coast",
     "region": "Southeast",
-    "p": 0.801
+    "p": 0.8213
    },
    {
     "team": "Arkansas",
     "region": "Central",
-    "p": 0.2623
+    "p": 0.2507
    },
    {
     "team": "Sault",
     "region": "Central",
-    "p": 0.205
+    "p": 0.1943
    },
    {
     "team": "West Chester",
     "region": "Northeast",
-    "p": 0.1533
-   },
-   {
-    "team": "Boston",
-    "region": "Northeast",
-    "p": 0.1483
+    "p": 0.1503
    },
    {
     "team": "Massachusetts-Amherst",
     "region": "Northeast",
-    "p": 0.1267
-   },
-   {
-    "team": "South Carolina",
-    "region": "Southeast",
-    "p": 0.1237
+    "p": 0.13
    },
    {
     "team": "Boston",
     "region": "Northeast",
-    "p": 0.0947
-   }
-  ],
-  "semi": [
-   {
-    "team": "Wisconsin",
-    "region": "Central",
-    "p": 0.0883
-   },
-   {
-    "team": "Army (West Point)",
-    "region": "Northeast",
-    "p": 0.0777
-   },
-   {
-    "team": "Niagara",
-    "region": "Northeast",
-    "p": 0.0737
-   },
-   {
-    "team": "Montana State",
-    "region": "West",
-    "p": 0.0497
-   },
-   {
-    "team": "Weber State",
-    "region": "West",
-    "p": 0.048
-   },
-   {
-    "team": "Bentley",
-    "region": "Northeast",
-    "p": 0.048
-   },
-   {
-    "team": "Tampa",
-    "region": "Southeast",
-    "p": 0.0407
+    "p": 0.1297
    },
    {
     "team": "South Carolina",
     "region": "Southeast",
-    "p": 0.034
+    "p": 0.1093
+   },
+   {
+    "team": "South Dakota State",
+    "region": "Central",
+    "p": 0.1067
+   }
+  ],
+  "semi": [
+   {
+    "team": "Army (West Point)",
+    "region": "Northeast",
+    "p": 0.087
+   },
+   {
+    "team": "Niagara",
+    "region": "Northeast",
+    "p": 0.0823
+   },
+   {
+    "team": "Wisconsin",
+    "region": "Central",
+    "p": 0.079
+   },
+   {
+    "team": "Bentley",
+    "region": "Northeast",
+    "p": 0.0547
+   },
+   {
+    "team": "Montana State",
+    "region": "West",
+    "p": 0.0483
+   },
+   {
+    "team": "Tampa",
+    "region": "Southeast",
+    "p": 0.0417
+   },
+   {
+    "team": "Weber State",
+    "region": "West",
+    "p": 0.0377
+   },
+   {
+    "team": "South Carolina",
+    "region": "Southeast",
+    "p": 0.03
    }
   ],
   "final": [
    {
     "team": "Lindenwood",
     "region": "Central",
-    "p": 0.236
+    "p": 0.2197
    },
    {
     "team": "Liberty",
     "region": "Southeast",
-    "p": 0.189
+    "p": 0.1883
    },
    {
     "team": "Wisconsin",
     "region": "Central",
-    "p": 0.099
+    "p": 0.098
    },
    {
     "team": "Montana State",
     "region": "West",
-    "p": 0.0263
+    "p": 0.025
    },
    {
     "team": "Weber State",
     "region": "West",
-    "p": 0.0237
-   },
-   {
-    "team": "Army (West Point)",
-    "region": "Northeast",
-    "p": 0.0217
+    "p": 0.0233
    },
    {
     "team": "South Carolina",
     "region": "Southeast",
-    "p": 0.02
+    "p": 0.0187
+   },
+   {
+    "team": "Army (West Point)",
+    "region": "Northeast",
+    "p": 0.0187
    },
    {
     "team": "Tampa",
     "region": "Southeast",
-    "p": 0.013
+    "p": 0.0167
    }
   ]
  },

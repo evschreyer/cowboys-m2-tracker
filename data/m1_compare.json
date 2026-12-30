@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-29T08:00",
+ "generated_at": "2026-12-30T11:16",
  "model": {
   "gap_12": 0.65,
   "home_edge": 0.328,
   "sigma": 3.0
  },
  "osu": {
-  "strength": 7.934690797477525,
+  "strength": 7.9486630060847,
   "gp": 23
  },
  "m1_scale": {
@@ -16,7 +16,7 @@
   "p90": 9,
   "p025": 1,
   "p975": 11,
-  "p_top10": 0.963,
+  "p_top10": 0.96375,
   "top": [
    {
     "team": "Drury",
@@ -35,22 +35,22 @@
    },
    {
     "team": "Minot State",
-    "strength": 7.78,
+    "strength": 7.79,
     "m1_rank": 3
    },
    {
     "team": "Liberty",
-    "strength": 7.61,
+    "strength": 7.62,
     "m1_rank": 6
    },
    {
     "team": "Niagara",
-    "strength": 7.54,
+    "strength": 7.55,
     "m1_rank": 5
    },
    {
     "team": "Jamestown",
-    "strength": 7.12,
+    "strength": 7.13,
     "m1_rank": 7
    },
    {
@@ -60,7 +60,7 @@
    },
    {
     "team": "Utah",
-    "strength": 6.81,
+    "strength": 6.82,
     "m1_rank": 8
    },
    {
@@ -107,7 +107,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 20,
-   "p_osu": 0.6022,
+   "p_osu": 0.6029,
    "surprise_bits": 0.73,
    "shots_for": 67,
    "shots_against": 25,
@@ -124,7 +124,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 20,
-   "p_osu": 0.7651,
+   "p_osu": 0.7654,
    "surprise_bits": 0.39,
    "shots_for": 45,
    "shots_against": 23,
@@ -141,8 +141,8 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 14,
-   "p_osu": 0.6084,
-   "surprise_bits": 0.72,
+   "p_osu": 0.6097,
+   "surprise_bits": 0.71,
    "shots_for": 35,
    "shots_against": 27,
    "pp": "2/6",
@@ -158,7 +158,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 14,
-   "p_osu": 0.6497,
+   "p_osu": 0.65,
    "surprise_bits": 0.62,
    "shots_for": 47,
    "shots_against": 28,
@@ -175,7 +175,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 4,
-   "p_osu": 0.2499,
+   "p_osu": 0.2503,
    "surprise_bits": 2.0,
    "shots_for": 30,
    "shots_against": 36,
@@ -192,7 +192,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 4,
-   "p_osu": 0.2737,
+   "p_osu": 0.274,
    "surprise_bits": 1.87,
    "shots_for": 27,
    "shots_against": 34,
@@ -209,7 +209,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 46,
-   "p_osu": 0.7869,
+   "p_osu": 0.7873,
    "surprise_bits": 0.35,
    "shots_for": 51,
    "shots_against": 33,
@@ -226,7 +226,7 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 46,
-   "p_osu": 0.8322,
+   "p_osu": 0.8324,
    "surprise_bits": 0.26,
    "shots_for": 54,
    "shots_against": 30,
@@ -243,8 +243,8 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 3,
-   "p_osu": 0.431,
-   "surprise_bits": 0.81,
+   "p_osu": 0.432,
+   "surprise_bits": 0.82,
    "shots_for": 34,
    "shots_against": 26,
    "pp": "0/5",
@@ -260,8 +260,8 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 3,
-   "p_osu": 0.4234,
-   "surprise_bits": 1.24,
+   "p_osu": 0.4249,
+   "surprise_bits": 1.23,
    "shots_for": 40,
    "shots_against": 26,
    "pp": "2/6",
@@ -277,8 +277,8 @@
    "ot": false,
    "result": "W",
    "opp_m1_rank": 2,
-   "p_osu": 0.4368,
-   "surprise_bits": 1.2,
+   "p_osu": 0.4382,
+   "surprise_bits": 1.19,
    "shots_for": 44,
    "shots_against": 29,
    "pp": "2/5",
@@ -294,8 +294,8 @@
    "ot": true,
    "result": "L",
    "opp_m1_rank": 2,
-   "p_osu": 0.4732,
-   "surprise_bits": 0.92,
+   "p_osu": 0.4745,
+   "surprise_bits": 0.93,
    "shots_for": null,
    "shots_against": null,
    "pp": "1/2",
@@ -445,18 +445,18 @@
   {
    "season": "2026-27",
    "anchored": true,
-   "m1_mean": 3.184770860165307,
-   "m2_mean": 0.33726854596473815,
-   "gap": 3.4975023142005686,
-   "top25_gap": 2.037794908102223,
+   "m1_mean": 3.1869293007304065,
+   "m2_mean": 0.33401382025080445,
+   "gap": 3.502915480479602,
+   "top25_gap": 2.017841367960148,
    "m1_teams": 81,
-   "m2_teams": 187,
+   "m2_teams": 188,
    "games": 52,
    "m2_w": 20,
    "m2_l": 32,
    "m2_t": 0,
    "m2_win_rate": 0.38461538461538464,
-   "m1_lean": -0.04264814928306154
+   "m1_lean": -0.04279795417812743
   }
  ],
  "projection": {
@@ -469,15 +469,15 @@
     "home": true,
     "venue": "Boone Pickens Stadium",
     "opp_m1_rank": 54,
-    "margin": 5.208,
+    "margin": 5.207,
     "p": 0.957,
     "p_lo": 0.908,
     "p_hi": 0.982,
     "reg_w": 0.942,
     "ot": 0.03,
     "reg_l": 0.029,
-    "gf": 6.752,
-    "ga": 1.545
+    "gf": 6.759,
+    "ga": 1.551
    },
    {
     "id": "35126",
@@ -487,15 +487,15 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.599,
+    "margin": 2.609,
     "p": 0.804,
-    "p_lo": 0.684,
-    "p_hi": 0.89,
-    "reg_w": 0.758,
+    "p_lo": 0.686,
+    "p_hi": 0.891,
+    "reg_w": 0.759,
     "ot": 0.091,
-    "reg_l": 0.151,
-    "gf": 5.238,
-    "ga": 2.639
+    "reg_l": 0.15,
+    "gf": 5.249,
+    "ga": 2.64
    },
    {
     "id": "35127",
@@ -505,15 +505,15 @@
     "home": true,
     "venue": "We Street Ice Center",
     "opp_m1_rank": 14,
-    "margin": 2.599,
+    "margin": 2.609,
     "p": 0.804,
-    "p_lo": 0.684,
-    "p_hi": 0.89,
-    "reg_w": 0.758,
+    "p_lo": 0.686,
+    "p_hi": 0.891,
+    "reg_w": 0.759,
     "ot": 0.091,
-    "reg_l": 0.151,
-    "gf": 5.238,
-    "ga": 2.639
+    "reg_l": 0.15,
+    "gf": 5.249,
+    "ga": 2.64
    }
   ],
   "series": [
@@ -546,11 +546,11 @@
     "outcomes": [
      {
       "wins": 2,
-      "p": 0.654
+      "p": 0.655
      },
      {
       "wins": 1,
-      "p": 0.3
+      "p": 0.299
      },
      {
       "wins": 0,
@@ -564,7 +564,7 @@
    "l": 2,
    "t": 0,
    "left": 3,
-   "exp_w": 13.56,
+   "exp_w": 13.57,
    "dist": [
     {
      "w": 11,
@@ -579,12 +579,12 @@
     {
      "w": 13,
      "l": 3,
-     "p": 0.313
+     "p": 0.312
     },
     {
      "w": 14,
      "l": 2,
-     "p": 0.626
+     "p": 0.628
     }
    ],
    "lo": 13,
@@ -595,7 +595,7 @@
     "opponent": "Oklahoma",
     "m1_rank": 54,
     "record": "4-10-3",
-    "strength": 3.05,
+    "strength": 3.07,
     "stats": {
      "games": 17,
      "gf": 3.7058823529411766,
@@ -671,7 +671,7 @@
     "opponent": "Midland",
     "m1_rank": 14,
     "record": "9-8-2",
-    "strength": 5.66,
+    "strength": 5.67,
     "stats": {
      "games": 19,
      "gf": 3.473684210526316,
@@ -836,7 +836,7 @@
    "rank": 4,
    "team": "Oklahoma State",
    "div": 2,
-   "strength": 7.93,
+   "strength": 7.95,
    "gp": 23,
    "region": "West",
    "div_rank": 1,
@@ -846,7 +846,7 @@
    "rank": 5,
    "team": "Minot State",
    "div": 1,
-   "strength": 7.78,
+   "strength": 7.79,
    "gp": 22,
    "div_rank": 3
   },
@@ -854,7 +854,7 @@
    "rank": 6,
    "team": "Liberty",
    "div": 1,
-   "strength": 7.61,
+   "strength": 7.62,
    "gp": 18,
    "div_rank": 6
   },
@@ -862,7 +862,7 @@
    "rank": 7,
    "team": "Niagara",
    "div": 1,
-   "strength": 7.54,
+   "strength": 7.55,
    "gp": 19,
    "div_rank": 5
   },
@@ -870,7 +870,7 @@
    "rank": 8,
    "team": "Jamestown",
    "div": 1,
-   "strength": 7.12,
+   "strength": 7.13,
    "gp": 18,
    "div_rank": 7
   },
@@ -886,7 +886,7 @@
    "rank": 10,
    "team": "Utah",
    "div": 1,
-   "strength": 6.81,
+   "strength": 6.82,
    "gp": 18,
    "div_rank": 8
   },
@@ -902,7 +902,7 @@
    "rank": 12,
    "team": "Maryville",
    "div": 1,
-   "strength": 6.74,
+   "strength": 6.75,
    "gp": 15,
    "div_rank": 11
   },
@@ -934,7 +934,7 @@
    "rank": 16,
    "team": "Lindenwood",
    "div": 2,
-   "strength": 5.88,
+   "strength": 5.9,
    "gp": 22,
    "region": "Central",
    "div_rank": 1,
@@ -952,7 +952,7 @@
    "rank": 18,
    "team": "Arizona",
    "div": 1,
-   "strength": 5.8,
+   "strength": 5.81,
    "gp": 15,
    "div_rank": 16
   },
@@ -960,7 +960,7 @@
    "rank": 19,
    "team": "Midland",
    "div": 1,
-   "strength": 5.66,
+   "strength": 5.67,
    "gp": 19,
    "div_rank": 14
   },
@@ -976,7 +976,7 @@
    "rank": 21,
    "team": "Liberty",
    "div": 2,
-   "strength": 5.57,
+   "strength": 5.58,
    "gp": 16,
    "region": "Southeast",
    "div_rank": 1,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:37",
+ "generated_at": "2027-01-02T09:39",
  "ladder": {
   "date": "2027-01-03",
   "strength": 7.949,
@@ -27,7 +27,7 @@
     "label": "A typical season-best M2 team (2022-23 to 2025-26)",
     "benchmark": 6.088,
     "z": 3.102,
-    "p": 0.00096144548553323,
+    "p": 0.000961445485533341,
     "verdict": "Proven"
    },
    {
@@ -35,7 +35,7 @@
     "label": "M1's No. 10 team",
     "benchmark": 6.811,
     "z": 1.896,
-    "p": 0.028955396995796523,
+    "p": 0.02895539699579719,
     "verdict": "Likely"
    },
    {
@@ -43,7 +43,7 @@
     "label": "The best previous M2 team-season (Lindenwood 2025-26)",
     "benchmark": 6.998,
     "z": 1.584,
-    "p": 0.05662032100078629,
+    "p": 0.05662032100078673,
     "verdict": "Likely"
    }
   ]
